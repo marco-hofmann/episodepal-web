@@ -113,6 +113,24 @@
       "claimToken": "ba71340b383b0ac6f0965c0fc7c376f68a0dc4a0eb190863f2d5e61ed3ab9d7a",
       "claimUrl": "https://here.now/claim?slug=lunar-orbit-n3nm&token=ba71340b383b0ac6f0965c0fc7c376f68a0dc4a0eb190863f2d5e61ed3ab9d7a",
       "expiresAt": "2026-03-11T17:13:34.886Z"
+    },
+    "steady-sprout-cm8q": {
+      "siteUrl": "https://steady-sprout-cm8q.here.now/",
+      "claimToken": "1125b77dd6f89addd214f8aa599723194e696126c503959cf8682e74ee36bc33",
+      "claimUrl": "https://here.now/claim?slug=steady-sprout-cm8q&token=1125b77dd6f89addd214f8aa599723194e696126c503959cf8682e74ee36bc33",
+      "expiresAt": "2026-03-11T18:57:26.828Z"
+    },
+    "united-coral-67eq": {
+      "siteUrl": "https://united-coral-67eq.here.now/",
+      "claimToken": "148b9a112c7c901fa97365617fe3a58e628339e657f593acdf179c2f92556249",
+      "claimUrl": "https://here.now/claim?slug=united-coral-67eq&token=148b9a112c7c901fa97365617fe3a58e628339e657f593acdf179c2f92556249",
+      "expiresAt": "2026-03-11T19:05:38.263Z"
+    },
+    "cosmic-willow-w4t9": {
+      "siteUrl": "https://cosmic-willow-w4t9.here.now/",
+      "claimToken": "dc7bb7e7980b7ea511c9d69eb6d4d28b65c6032c8585bf9af876139f4810ccaf",
+      "claimUrl": "https://here.now/claim?slug=cosmic-willow-w4t9&token=dc7bb7e7980b7ea511c9d69eb6d4d28b65c6032c8585bf9af876139f4810ccaf",
+      "expiresAt": "2026-03-11T19:10:48.452Z"
     }
   }
 }
