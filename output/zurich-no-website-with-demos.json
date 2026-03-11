@@ -1,0 +1,90 @@
+[
+  {
+    "name": "ATHON",
+    "address": "Mutschellenstrasse 197, 8038 Zürich, Switzerland",
+    "place_id": "ChIJJwduPygJkEcRUQOOqpTd60k",
+    "types": [
+      "clothing_store",
+      "store",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": null,
+    "phone": "078 818 15 05",
+    "no_website": true,
+    "demo_site": "https://dusty-arbor-998z.here.now/"
+  },
+  {
+    "name": "Altha Cisse Cafe",
+    "address": "Seestrasse 67, 8002 Zürich, Switzerland",
+    "place_id": "ChIJhW2qGX0JkEcR3iKEJgeljGA",
+    "types": [
+      "cafe",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": null,
+    "phone": null,
+    "no_website": true,
+    "demo_site": "https://amber-temple-pw8a.here.now/"
+  },
+  {
+    "name": "Amaia Candles",
+    "address": "Albisstrasse 33, 8038 Zürich, Switzerland",
+    "place_id": "ChIJI6kgGsYJkEcRr9oXHxu07Fg",
+    "types": [
+      "home_goods_store",
+      "store",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": null,
+    "phone": "077 995 35 28",
+    "no_website": true,
+    "demo_site": "https://happy-falcon-5ynt.here.now/"
+  },
+  {
+    "name": "Amarrar",
+    "address": "Lessingstrasse 13, 8002 Zürich, Switzerland",
+    "place_id": "ChIJ8yrXjtcJkEcRWM9Gtqh5ujU",
+    "types": [
+      "clothing_store",
+      "store",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": null,
+    "phone": "079 550 54 66",
+    "no_website": true,
+    "demo_site": "https://hollow-ribbon-2eez.here.now/"
+  },
+  {
+    "name": "Anisa",
+    "address": "Uetlibergstrasse 125, 8045 Zürich, Switzerland",
+    "place_id": "ChIJl8jgxKUJkEcRHL_HKFmfhcE",
+    "types": [
+      "jewelry_store",
+      "store",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": null,
+    "phone": "079 284 89 15",
+    "no_website": true,
+    "demo_site": "https://wintry-echo-thw7.here.now/"
+  },
+  {
+    "name": "Atelier Raum 9005",
+    "address": "Lessingstrasse 13, 8002 Zürich, Switzerland",
+    "place_id": "ChIJxUXnHvAJkEcRdhAEfVzgS-0",
+    "types": [
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": null,
+    "phone": "043 222 48 68",
+    "no_website": true,
+    "demo_site": "https://mantra-salmon-dw4y.here.now/"
+  }
+]

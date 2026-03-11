@@ -1,0 +1,354 @@
+[
+  {
+    "name": "ANOUK",
+    "address": "Kalanderpl. 1, 8045 Zürich, Switzerland",
+    "place_id": "ChIJV8jJ2e8JkEcRtMq5SVJfvvk",
+    "types": [
+      "womens_clothing_store",
+      "shopping_mall",
+      "clothing_store",
+      "store",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": "http://www.anoukfashion.com/",
+    "phone": "043 243 08 13"
+  },
+  {
+    "name": "ATELIER VERTO",
+    "address": "In Gassen 6, 8001 Zürich, Switzerland",
+    "place_id": "ChIJo4wjqEYLkEcRwCis7kcZIMI",
+    "types": [
+      "clothing_store",
+      "tailor",
+      "service",
+      "point_of_interest",
+      "store",
+      "establishment"
+    ],
+    "website": "https://www.atelier-verto.com/",
+    "phone": "044 223 98 39"
+  },
+  {
+    "name": "ATHON",
+    "address": "Mutschellenstrasse 197, 8038 Zürich, Switzerland",
+    "place_id": "ChIJJwduPygJkEcRUQOOqpTd60k",
+    "types": [
+      "clothing_store",
+      "store",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": null,
+    "phone": "078 818 15 05",
+    "no_website": true
+  },
+  {
+    "name": "AVAN Barber",
+    "address": "Albisstrasse 40, 8038 Zürich, Switzerland",
+    "place_id": "ChIJCcHxPVAJkEcRjEJY2qbBkNM",
+    "types": [
+      "hair_salon",
+      "hair_care",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "website": "https://omarshadi02.wixsite.com/avan",
+    "phone": "044 482 11 67"
+  },
+  {
+    "name": "Akim Style",
+    "address": "Renggerstrasse 60, 8038 Zürich, Switzerland",
+    "place_id": "ChIJE0aZkGOnmkcRRDmQ49_1QWY",
+    "types": [
+      "hair_salon",
+      "hair_care",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": "https://akim-style.ch/",
+    "phone": "044 201 44 55"
+  },
+  {
+    "name": "Akris Second Season Boutique Zürich",
+    "address": "Seestrasse 463, 8038 Zürich, Switzerland",
+    "place_id": "ChIJwZ5UgmOnmkcRgqsxZvG7PYQ",
+    "types": [
+      "clothing_store",
+      "store",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": "https://de.akris.com/",
+    "phone": "044 480 16 17"
+  },
+  {
+    "name": "Altha Cisse Cafe",
+    "address": "Seestrasse 67, 8002 Zürich, Switzerland",
+    "place_id": "ChIJhW2qGX0JkEcR3iKEJgeljGA",
+    "types": [
+      "cafe",
+      "food",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": null,
+    "phone": null,
+    "no_website": true
+  },
+  {
+    "name": "Amaia Candles",
+    "address": "Albisstrasse 33, 8038 Zürich, Switzerland",
+    "place_id": "ChIJI6kgGsYJkEcRr9oXHxu07Fg",
+    "types": [
+      "home_goods_store",
+      "store",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": null,
+    "phone": "077 995 35 28",
+    "no_website": true
+  },
+  {
+    "name": "Amarrar",
+    "address": "Lessingstrasse 13, 8002 Zürich, Switzerland",
+    "place_id": "ChIJ8yrXjtcJkEcRWM9Gtqh5ujU",
+    "types": [
+      "clothing_store",
+      "store",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": null,
+    "phone": "079 550 54 66",
+    "no_website": true
+  },
+  {
+    "name": "Anisa",
+    "address": "Uetlibergstrasse 125, 8045 Zürich, Switzerland",
+    "place_id": "ChIJl8jgxKUJkEcRHL_HKFmfhcE",
+    "types": [
+      "jewelry_store",
+      "store",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": null,
+    "phone": "079 284 89 15",
+    "no_website": true
+  },
+  {
+    "name": "Annex Zürich",
+    "address": "8001, Augustinergasse 52, 8001 Zürich, Switzerland",
+    "place_id": "ChIJEZCR2wYKkEcR04sSr1IQdXA",
+    "types": [
+      "tailor",
+      "clothing_store",
+      "store",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": "https://annex.ch/",
+    "phone": "044 221 09 79"
+  },
+  {
+    "name": "Armando's pane e vino WEINBAR",
+    "address": "Kalanderpl. 4, 8045 Zürich, Switzerland",
+    "place_id": "ChIJw1t40zIJkEcRhVdABEf-W6Q",
+    "types": [
+      "bar",
+      "sandwich_shop",
+      "liquor_store",
+      "cafe",
+      "event_venue",
+      "restaurant",
+      "food",
+      "store",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "website": "http://armandos.ch/",
+    "phone": "043 344 99 18"
+  },
+  {
+    "name": "Art of Flowers AG",
+    "address": "Alfred-Escher-Strasse 27, 8002 Zürich, Switzerland",
+    "place_id": "ChIJw1jLicUJkEcRq1zVj64qSv0",
+    "types": [
+      "florist",
+      "market",
+      "service",
+      "store",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": "http://www.artofflowers.ch/",
+    "phone": "079 906 90 00"
+  },
+  {
+    "name": "Atelier Feldegg",
+    "address": "Seefeldstrasse 94, 8008 Zürich, Switzerland",
+    "place_id": "ChIJDwZxMianmkcRaprqt19Smqw",
+    "types": [
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": "https://www.atelier-feldegg.ch/",
+    "phone": "077 244 39 16"
+  },
+  {
+    "name": "Atelier Kobo",
+    "address": "Manessestrasse 170, 8045 Zürich, Switzerland",
+    "place_id": "ChIJmWQF0XkJkEcRxt6wUDYAVE8",
+    "types": [
+      "art_studio",
+      "educational_institution",
+      "store",
+      "manufacturer",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": "http://www.atelierkobo.ch/",
+    "phone": null
+  },
+  {
+    "name": "Atelier Leporelle",
+    "address": "Seebahnstrasse 221, 8004 Zürich, Switzerland",
+    "place_id": "ChIJzVoW95cLkEcRVJO4KphG92I",
+    "types": [
+      "art_studio",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": "http://www.atelierleporelle.com/",
+    "phone": null
+  },
+  {
+    "name": "Atelier Nicole Sacher",
+    "address": "Grubenstrasse 19, Atelier 214/3. OG, 8045 Zürich, Switzerland",
+    "place_id": "ChIJ35Fb7u6pmkcRV3ZJfnkFjBA",
+    "types": [
+      "art_studio",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": "http://www.nicolesacher.ch/",
+    "phone": null
+  },
+  {
+    "name": "Atelier Raum 9005",
+    "address": "Lessingstrasse 13, 8002 Zürich, Switzerland",
+    "place_id": "ChIJxUXnHvAJkEcRdhAEfVzgS-0",
+    "types": [
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": null,
+    "phone": "043 222 48 68",
+    "no_website": true
+  },
+  {
+    "name": "Atelier Yogart - Kunsttherapie, Malatelier, Yoga - Sandrine Grossenbacher",
+    "address": "Uetlibergstrasse 111b, 8045 Zürich, Switzerland",
+    "place_id": "ChIJWYASeBMJkEcRKOgfXgR9fLE",
+    "types": [
+      "yoga_studio",
+      "fitness_center",
+      "sports_complex",
+      "gym",
+      "sports_activity_location",
+      "sports_school",
+      "health",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "website": "http://www.atelieryogart.com/",
+    "phone": "044 545 29 77"
+  },
+  {
+    "name": "Atelier Yvonne Meier",
+    "address": "Eingang Ost, Binzstrasse 23/Eingang West, 8045 Zürich, Switzerland",
+    "place_id": "ChIJbXCxSvMJkEcRSRiRxkLfHWI",
+    "types": [
+      "tailor",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": "http://www.yvonnemeier.com/kontakt",
+    "phone": "078 737 07 86"
+  },
+  {
+    "name": "Atelier Zenzero - Kunsttherapie am Helvetiaplatz",
+    "address": "Langstrasse 62, 8004 Zürich, Switzerland",
+    "place_id": "ChIJFZzmZTALkEcRj-T5EQBEjYU",
+    "types": [
+      "consultant",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "website": "http://www.zairarickenbach.com/",
+    "phone": "076 700 29 77"
+  },
+  {
+    "name": "Atelier | Sylvie Renggli",
+    "address": "Waffenplatzstrasse 18, 8002 Zürich, Switzerland",
+    "place_id": "ChIJc7OxgNQLkEcRgmAumshjdZY",
+    "types": [
+      "art_studio",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": "https://www.atelier-renggli.ch/",
+    "phone": "079 625 49 38"
+  },
+  {
+    "name": "Avins coiffeur barber & Friseur",
+    "address": "Giesshübelstrasse 65, 8045 Zürich, Switzerland",
+    "place_id": "ChIJUQP4NuUJkEcR_2QH_Jo00xs",
+    "types": [
+      "hair_salon",
+      "service",
+      "hair_care",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": "https://www.avins-hair.com/",
+    "phone": null
+  },
+  {
+    "name": "BAYARD CO LTD WOMEN Sihlcity",
+    "address": "Kalanderpl. 1, 8045 Zürich, Switzerland",
+    "place_id": "ChIJ-wfUeKcJkEcR52bSnRirisk",
+    "types": [
+      "clothing_store",
+      "womens_clothing_store",
+      "store",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": "https://modebayard.ch/de/places/6028",
+    "phone": "044 295 11 60"
+  },
+  {
+    "name": "BLOEM",
+    "address": "Mutschellenstrasse 111, 8038 Zürich, Switzerland",
+    "place_id": "ChIJj3SyWu8JkEcRPjJcpjAltYQ",
+    "types": [
+      "florist",
+      "store",
+      "point_of_interest",
+      "establishment"
+    ],
+    "website": "http://www.bloem.io/",
+    "phone": "076 217 09 79"
+  }
+]
