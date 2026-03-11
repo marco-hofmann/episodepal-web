@@ -1,25 +1,54 @@
-<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
-<title>Amaia Swiss Candles — Mockup</title>
+<!doctype html><html lang='de'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Amaia Swiss Candles — Brand Mockup</title>
 <style>
-body{margin:0;font-family:Inter,system-ui;background:#111;color:#f6f1e8} .hero{min-height:72vh;display:grid;place-items:center;padding:40px;background:linear-gradient(120deg,#24190f,#111 55%,#5b3a1f)}
-.wrap{max-width:1050px;margin:auto;padding:26px} h1{font-size:56px;line-height:1.05;margin:0 0 12px} .k{color:#e6b77c}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:#1b1b1b;border:1px solid #3b2a1b;border-radius:16px;overflow:hidden}
-.card img{width:100%;height:220px;object-fit:cover}.card div{padding:12px}
-.btn{display:inline-block;background:#e6b77c;color:#18120d;padding:11px 16px;border-radius:10px;text-decoration:none;font-weight:700}
-@media(max-width:900px){h1{font-size:38px}.grid{grid-template-columns:1fr}}
-</style></head><body>
-<section class='hero'><div class='wrap'>
-<p style='letter-spacing:.15em;text-transform:uppercase;color:#d8b78d'>Instagram-inspired concept</p>
-<h1>Amaia Swiss <span class='k'>Candles</span></h1>
-<p>Hand-poured pieces with warm, minimal visuals and gift-ready collections. This mockup is built to reflect the moody, artisanal tone of the brand.</p>
-<a class='btn' href='#shop'>Explore collection</a>
-</div></section>
-<div class='wrap'>
-<h2 id='shop'>Featured scents</h2>
-<div class='grid'>
-  <article class='card'><img src='https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1200&q=80'><div><strong>Amber Night</strong><p>Smoky amber, cedar, and vanilla.</p></div></article>
-  <article class='card'><img src='https://images.unsplash.com/photo-1634141510639-d691d86f47be?auto=format&fit=crop&w=1200&q=80'><div><strong>Alpine Cotton</strong><p>Fresh linen with soft white musk.</p></div></article>
-  <article class='card'><img src='https://images.unsplash.com/photo-1603712725038-e9334ae8f39f?auto=format&fit=crop&w=1200&q=80'><div><strong>Wild Fig</strong><p>Green fig, leaves, and warm wood.</p></div></article>
-</div>
-<p style='opacity:.8;margin-top:22px'>Next step: replace stock imagery with approved Instagram product shots + add Shopify checkout.</p>
+:root{--bg:#0f0c0a;--bg2:#1c140f;--gold:#d2aa6d;--text:#f3ece2;--muted:#c8b9a7}
+*{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,Arial;background:radial-gradient(circle at 10% 0%,#2a1d14,var(--bg) 56%);color:var(--text)}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 20px 64px}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:12px}.logo img{width:46px;height:46px;border-radius:50%;border:2px solid #ffffff29;object-fit:cover}
+.logo b{letter-spacing:.06em}
+.badge{border:1px solid #ffffff2a;padding:6px 10px;border-radius:999px;color:var(--muted);font-size:12px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center;padding:36px 0 24px}
+.hero h1{font-size:58px;line-height:1.02;margin:.2em 0}.hero p{color:var(--muted);font-size:18px;line-height:1.6}
+.cta{display:inline-block;text-decoration:none;background:var(--gold);color:#20150e;font-weight:700;padding:12px 17px;border-radius:11px}
+.frame{background:linear-gradient(180deg,#251b14,#17110d);border:1px solid #ffffff24;border-radius:20px;padding:12px;box-shadow:0 14px 45px #0008}
+.frame img{width:100%;height:520px;object-fit:cover;border-radius:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.card{background:#16120f;border:1px solid #ffffff1c;border-radius:14px;overflow:hidden}.card img{width:100%;height:250px;object-fit:cover}
+.card .p{padding:12px}.card .p b{display:block;margin-bottom:5px}
+.footer{margin-top:28px;color:#9f8d79;font-size:13px}
+@media(max-width:940px){.hero{grid-template-columns:1fr}.hero h1{font-size:40px}.frame img{height:380px}.grid{grid-template-columns:1fr}}
+</style></head>
+<body><div class='wrap'>
+  <div class='nav'>
+    <div class='logo'>
+      <img src='assets/avatar.jpeg' alt='Amaia logo/avatar'>
+      <b>AMAIA SWISS CANDLES</b>
+    </div>
+    <span class='badge'>Mockup · Instagram-basierte Bilder</span>
+  </div>
+
+  <section class='hero'>
+    <div>
+      <h1>Handgegossene Kerzen mit <span style='color:var(--gold)'>Charakter</span></h1>
+      <p>Luxuriöse, warme Produktwelt mit Fokus auf Materialität und Mood. Dieses Konzept verwendet deine bereitgestellten Instagram-Bilder und das Avatar als Logo.</p>
+      <a class='cta' href='#kollektion'>Zur Kollektion</a>
+    </div>
+    <div class='frame'><img src='assets/SaveClip.App_361928446_1459656268141722_3517133389027441693_n.jpeg' alt='Hero candle'></div>
+  </section>
+
+  <h2 id='kollektion'>Featured Pieces</h2>
+  <section class='grid'>
+    <article class='card'><img src='assets/SaveClip.App_361594975_3469483999989793_3966199205477628962_n.jpeg'><div class='p'><b>Studio Edition</b><span>Minimal forms, warm wax tones.</span></div></article>
+    <article class='card'><img src='assets/SaveClip.App_361269112_679178737014508_2661879564351227851_n.jpeg'><div class='p'><b>Gift Line</b><span>Elegant set for modern homes.</span></div></article>
+    <article class='card'><img src='assets/SaveClip.App_333496884_3284013288515456_983019433064280267_n.jpeg'><div class='p'><b>Signature Burn</b><span>Clean aesthetic, premium finish.</span></div></article>
+  </section>
+
+  <section class='grid' style='margin-top:14px'>
+    <article class='card'><img src='assets/SaveClip.App_649212507_17999989601911576_1648504556522327743_n.jpeg'><div class='p'><b>Seasonal Mood</b><span>Campaign-ready visuals.</span></div></article>
+    <article class='card'><img src='assets/avatar.jpeg'><div class='p'><b>Brand Identity</b><span>Avatar integrated as logo anchor.</span></div></article>
+    <article class='card'><img src='assets/SaveClip.App_361928446_1459656268141722_3517133389027441693_n.jpeg'><div class='p'><b>Landing Hero</b><span>Strong first-screen impact.</span></div></article>
+  </section>
+
+  <p class='footer'>Nächster Schritt: Produkttexte/Preise einpflegen + Shop/Checkout verknüpfen.</p>
 </div></body></html>
