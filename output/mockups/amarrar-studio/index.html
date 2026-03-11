@@ -1,25 +1,79 @@
-<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
-<title>Studio Amarrar — Mockup</title>
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Studio Amarrar</title>
 <style>
-body{margin:0;font-family:ui-sans-serif,system-ui;background:#f8f7f3;color:#171717}.wrap{max-width:1100px;margin:auto;padding:28px}
-.hero{padding:70px 0;border-bottom:1px solid #ddd;background:linear-gradient(#f8f7f3,#eeece5)}
-h1{font-size:60px;margin:0;letter-spacing:-.03em}.sub{font-size:20px;max-width:760px;color:#444}
-.grid{display:grid;grid-template-columns:2fr 1fr;gap:20px;margin-top:24px}.tile{background:#fff;border:1px solid #ddd;border-radius:16px;overflow:hidden}
-.tile img{width:100%;height:360px;object-fit:cover}.tile .p{padding:16px}.mini img{height:170px}
-.tag{display:inline-block;border:1px solid #aaa;border-radius:999px;padding:5px 10px;margin:4px;font-size:12px}
-@media(max-width:900px){h1{font-size:42px}.grid{grid-template-columns:1fr}}
-</style></head><body>
-<section class='hero'><div class='wrap'>
-  <h1>amarrar</h1>
-  <p class='sub'>Visual diary of textures, travels and objects. Analog photography • flora • fauna • oddities • future garments. Zürich based.</p>
-  <div><span class='tag'>analog</span><span class='tag'>flora</span><span class='tag'>fauna</span><span class='tag'>garments</span></div>
-</div></section>
-<div class='wrap grid'>
-  <article class='tile'><img src='https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=1400&q=80'><div class='p'><strong>Travel texture log</strong><p>Editorial story pages with vertical image stacks and handwritten captions.</p></div></article>
-  <aside style='display:grid;gap:20px'>
-    <article class='tile mini'><img src='https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1200&q=80'><div class='p'>Fauna studies</div></article>
-    <article class='tile mini'><img src='https://images.unsplash.com/photo-1515569067071-ec3b51335dd0?auto=format&fit=crop&w=1200&q=80'><div class='p'>Future object sketches</div></article>
-  </aside>
-</div>
-<div class='wrap'><p style='opacity:.8'>Next step: replace stock images with selected Instagram/portfolio frames and connect contact + shop modules.</p></div>
-</body></html>
+:root{
+  --bg:oklch(0.97 0.005 95);
+  --ink:oklch(0.2 0.01 260);
+  --muted:oklch(0.45 0.01 260);
+  --card:oklch(1 0 0);
+  --line:oklch(0.85 0.01 80);
+  --accent:oklch(0.62 0.11 50);
+}
+*{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+.container{max-width:1180px;margin:auto;padding:24px}
+header{display:flex;justify-content:space-between;align-items:center;padding:10px 0 18px}
+.brand{font-weight:700;letter-spacing:.08em;text-transform:uppercase}.nav{display:flex;gap:18px;color:var(--muted);font-size:14px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:stretch}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px}
+.kicker{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:6px 10px;font-size:12px;color:var(--muted)}
+h1{font-size:64px;line-height:1.02;letter-spacing:-.03em;margin:14px 0 14px}
+.lead{font-size:19px;line-height:1.58;color:var(--muted);max-width:54ch}
+.cta{display:inline-block;margin-top:16px;background:var(--ink);color:#fff;text-decoration:none;border-radius:12px;padding:11px 15px;font-weight:600}
+.hero-image{overflow:hidden;border-radius:20px;border:1px solid var(--line);height:100%}
+.hero-image img{width:100%;height:100%;object-fit:cover;display:block}
+.section{margin-top:20px}
+.grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.card img{width:100%;height:250px;object-fit:cover;display:block}
+.card.tall img{height:514px}
+.cap{padding:12px 13px}.title{font-weight:600}.sub{font-size:14px;color:var(--muted);margin-top:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.footer{margin:28px 0 8px;color:var(--muted);font-size:13px}
+@media (max-width:980px){
+  h1{font-size:42px}
+  .hero{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  .card.tall img{height:280px}
+  .two{grid-template-columns:1fr}
+}
+</style></head>
+<body><div class='container'>
+<header>
+  <div class='brand'>Studio Amarrar</div>
+  <nav class='nav'><span>Journal</span><span>Objects</span><span>Contact</span></nav>
+</header>
+
+<section class='hero'>
+  <div class='panel'>
+    <span class='kicker'>Visual Diary · Zürich</span>
+    <h1>Textures, travels and crafted objects.</h1>
+    <p class='lead'>A calm editorial space for analog moments, flora, fauna and future garments. Designed to feel tactile, intimate and curated.</p>
+    <a class='cta' href='#works'>View selected works</a>
+  </div>
+  <div class='hero-image'>
+    <img src='assets/SaveClip.App_646013146_17959938552061627_5326436538071638727_n.jpeg' alt='hero'>
+  </div>
+</section>
+
+<section id='works' class='section grid'>
+  <article class='card tall'>
+    <img src='assets/SaveClip.App_642513297_17959072590061627_4766690037565737814_n.jpeg' alt='texture'>
+    <div class='cap'><div class='title'>Field Texture Study</div><div class='sub'>Organic surfaces and travel traces.</div></div>
+  </article>
+  <article class='card'>
+    <img src='assets/SaveClip.App_649231169_17960649849061627_314818934846395858_n.jpeg' alt='flora'>
+    <div class='cap'><div class='title'>Flora Fragments</div><div class='sub'>Botanical micro-observations.</div></div>
+  </article>
+  <article class='card'>
+    <img src='assets/SaveClip.App_649246826_17960649858061627_3281609572533493434_n.jpeg' alt='object'>
+    <div class='cap'><div class='title'>Future Objects</div><div class='sub'>Soft prototypes and odd forms.</div></div>
+  </article>
+</section>
+
+<section class='two'>
+  <article class='card'><img src='assets/SaveClip.App_641669377_17958750702061627_5078461002064944409_n.jpeg' alt='frame'><div class='cap'><div class='title'>Analog Glimpses</div><div class='sub'>Light, grain and memory.</div></div></article>
+  <article class='card'><img src='assets/SaveClip.App_645818662_17959562265061627_4813951295536323176_n.jpeg' alt='frame'><div class='cap'><div class='title'>Garment Notes</div><div class='sub'>Material direction and silhouette sketches.</div></div></article>
+</section>
+
+<p class='footer'>Concept mockup — premium editorial direction ready for final content integration.</p>
+</div></body></html>
