@@ -1,54 +1,72 @@
 <!doctype html><html lang='de'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
-<title>Amaia Swiss Candles — Brand Mockup</title>
+<title>Amaia Swiss Candles</title>
 <style>
-:root{--bg:#0f0c0a;--bg2:#1c140f;--gold:#d2aa6d;--text:#f3ece2;--muted:#c8b9a7}
-*{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,Arial;background:radial-gradient(circle at 10% 0%,#2a1d14,var(--bg) 56%);color:var(--text)}
-.wrap{max-width:1120px;margin:0 auto;padding:28px 20px 64px}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.logo{display:flex;align-items:center;gap:12px}.logo img{width:46px;height:46px;border-radius:50%;border:2px solid #ffffff29;object-fit:cover}
-.logo b{letter-spacing:.06em}
-.badge{border:1px solid #ffffff2a;padding:6px 10px;border-radius:999px;color:var(--muted);font-size:12px}
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center;padding:36px 0 24px}
-.hero h1{font-size:58px;line-height:1.02;margin:.2em 0}.hero p{color:var(--muted);font-size:18px;line-height:1.6}
-.cta{display:inline-block;text-decoration:none;background:var(--gold);color:#20150e;font-weight:700;padding:12px 17px;border-radius:11px}
-.frame{background:linear-gradient(180deg,#251b14,#17110d);border:1px solid #ffffff24;border-radius:20px;padding:12px;box-shadow:0 14px 45px #0008}
-.frame img{width:100%;height:520px;object-fit:cover;border-radius:14px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
-.card{background:#16120f;border:1px solid #ffffff1c;border-radius:14px;overflow:hidden}.card img{width:100%;height:250px;object-fit:cover}
-.card .p{padding:12px}.card .p b{display:block;margin-bottom:5px}
-.footer{margin-top:28px;color:#9f8d79;font-size:13px}
-@media(max-width:940px){.hero{grid-template-columns:1fr}.hero h1{font-size:40px}.frame img{height:380px}.grid{grid-template-columns:1fr}}
+:root{--bg:#0b0b0d;--panel:#131418;--soft:#1c1e24;--gold:#d8b27a;--text:#f5f2ec;--muted:#b7aea2}
+*{box-sizing:border-box} body{margin:0;font-family:Inter,ui-sans-serif,system-ui;background:radial-gradient(1200px 600px at 80% -10%,#2a2230 0%,var(--bg) 60%);color:var(--text)}
+.wrap{max-width:1140px;margin:0 auto;padding:24px}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:10px 0 24px}
+.brand{display:flex;gap:12px;align-items:center;font-weight:700;letter-spacing:.04em}
+.brand img{width:42px;height:42px;border-radius:50%;border:1px solid #ffffff33;object-fit:cover}
+.menu{display:flex;gap:18px;color:var(--muted);font-size:14px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.heroCard{background:linear-gradient(180deg,var(--panel),#0f1014);border:1px solid #ffffff1c;border-radius:24px;padding:26px;box-shadow:0 20px 60px #0007}
+.kicker{display:inline-block;border:1px solid #ffffff2a;border-radius:999px;padding:6px 10px;color:var(--muted);font-size:12px}
+h1{font-size:58px;line-height:1.02;margin:14px 0 12px;letter-spacing:-.03em}
+.lead{color:var(--muted);font-size:18px;line-height:1.6;max-width:52ch}
+.ctaRow{display:flex;gap:10px;margin-top:20px}
+.btn{padding:12px 16px;border-radius:12px;text-decoration:none;font-weight:700;display:inline-block}
+.btn.primary{background:var(--gold);color:#22170f}.btn.ghost{border:1px solid #ffffff2c;color:var(--text)}
+.mainImage{background:linear-gradient(180deg,#1a1210,#121216);border:1px solid #ffffff1f;border-radius:24px;padding:14px}
+.mainImage img{width:100%;height:560px;object-fit:cover;border-radius:18px}
+.section{margin-top:26px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:var(--soft);border:1px solid #ffffff1a;border-radius:16px;overflow:hidden}
+.card img{width:100%;height:220px;object-fit:cover}.card .p{padding:12px}.card .t{font-weight:600}.card .s{color:var(--muted);font-size:14px;margin-top:5px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+.stat{background:#121319;border:1px solid #ffffff1f;padding:14px;border-radius:14px}.stat b{font-size:24px}
+footer{margin:34px 0 8px;color:#8f877b;font-size:13px}
+@media(max-width:980px){.hero{grid-template-columns:1fr}h1{font-size:40px}.mainImage img{height:420px}.grid{grid-template-columns:1fr}}
 </style></head>
 <body><div class='wrap'>
-  <div class='nav'>
-    <div class='logo'>
-      <img src='assets/avatar.jpeg' alt='Amaia logo/avatar'>
-      <b>AMAIA SWISS CANDLES</b>
-    </div>
-    <span class='badge'>Mockup · Instagram-basierte Bilder</span>
-  </div>
+  <nav class='nav'>
+    <div class='brand'><img src='assets/avatar.jpeg' alt='Amaia logo'><span>AMAIA SWISS CANDLES</span></div>
+    <div class='menu'><span>Kollektion</span><span>Über</span><span>Kontakt</span></div>
+  </nav>
 
   <section class='hero'>
-    <div>
-      <h1>Handgegossene Kerzen mit <span style='color:var(--gold)'>Charakter</span></h1>
-      <p>Luxuriöse, warme Produktwelt mit Fokus auf Materialität und Mood. Dieses Konzept verwendet deine bereitgestellten Instagram-Bilder und das Avatar als Logo.</p>
-      <a class='cta' href='#kollektion'>Zur Kollektion</a>
+    <div class='heroCard'>
+      <span class='kicker'>Zeitlos · Elegant · Handcrafted</span>
+      <h1>Kerzen mit ruhiger, moderner Ästhetik.</h1>
+      <p class='lead'>Ein klarer, hochwertiger Auftritt für eine Marke, die Wärme, Form und Atmosphäre verbindet. Reduziertes Design, starker Fokus auf Produktwirkung.</p>
+      <div class='ctaRow'>
+        <a class='btn primary' href='#shop'>Kollektion ansehen</a>
+        <a class='btn ghost' href='#story'>Markenstory</a>
+      </div>
+      <div class='stats'>
+        <div class='stat'><b>100%</b><div style='color:var(--muted)'>Fokus auf Produkt</div></div>
+        <div class='stat'><b>Mobile</b><div style='color:var(--muted)'>optimiert</div></div>
+        <div class='stat'><b>Premium</b><div style='color:var(--muted)'>Look & Feel</div></div>
+      </div>
     </div>
-    <div class='frame'><img src='assets/SaveClip.App_361928446_1459656268141722_3517133389027441693_n.jpeg' alt='Hero candle'></div>
+    <div class='mainImage'>
+      <img src='assets/avatar.jpeg' alt='Amaia Hauptbild'>
+    </div>
   </section>
 
-  <h2 id='kollektion'>Featured Pieces</h2>
-  <section class='grid'>
-    <article class='card'><img src='assets/SaveClip.App_361594975_3469483999989793_3966199205477628962_n.jpeg'><div class='p'><b>Studio Edition</b><span>Minimal forms, warm wax tones.</span></div></article>
-    <article class='card'><img src='assets/SaveClip.App_361269112_679178737014508_2661879564351227851_n.jpeg'><div class='p'><b>Gift Line</b><span>Elegant set for modern homes.</span></div></article>
-    <article class='card'><img src='assets/SaveClip.App_333496884_3284013288515456_983019433064280267_n.jpeg'><div class='p'><b>Signature Burn</b><span>Clean aesthetic, premium finish.</span></div></article>
+  <section id='shop' class='section'>
+    <div class='grid'>
+      <article class='card'><img src='assets/SaveClip.App_361928446_1459656268141722_3517133389027441693_n.jpeg'><div class='p'><div class='t'>Signature Candle</div><div class='s'>Warme Noten, ruhige Präsenz, klares Finish.</div></div></article>
+      <article class='card'><img src='assets/SaveClip.App_361269112_679178737014508_2661879564351227851_n.jpeg'><div class='p'><div class='t'>Gift Edition</div><div class='s'>Für besondere Momente und stilvolle Räume.</div></div></article>
+      <article class='card'><img src='assets/SaveClip.App_333496884_3284013288515456_983019433064280267_n.jpeg'><div class='p'><div class='t'>Studio Collection</div><div class='s'>Minimales Design mit hochwertiger Wirkung.</div></div></article>
+    </div>
   </section>
 
-  <section class='grid' style='margin-top:14px'>
-    <article class='card'><img src='assets/SaveClip.App_649212507_17999989601911576_1648504556522327743_n.jpeg'><div class='p'><b>Seasonal Mood</b><span>Campaign-ready visuals.</span></div></article>
-    <article class='card'><img src='assets/avatar.jpeg'><div class='p'><b>Brand Identity</b><span>Avatar integrated as logo anchor.</span></div></article>
-    <article class='card'><img src='assets/SaveClip.App_361928446_1459656268141722_3517133389027441693_n.jpeg'><div class='p'><b>Landing Hero</b><span>Strong first-screen impact.</span></div></article>
+  <section id='story' class='section'>
+    <div class='heroCard'>
+      <h2 style='margin:0 0 8px'>Über die Marke</h2>
+      <p class='lead' style='margin:0'>Amaia Swiss Candles steht für moderne Handwerksqualität, reduzierte Formen und eine hochwertige Markenwelt. Dieses Layout ist als ruhige, elegante Basis für den finalen Live-Auftritt gedacht.</p>
+    </div>
   </section>
 
-  <p class='footer'>Nächster Schritt: Produkttexte/Preise einpflegen + Shop/Checkout verknüpfen.</p>
+  <footer>© Amaia Swiss Candles — Konzeptseite</footer>
 </div></body></html>
