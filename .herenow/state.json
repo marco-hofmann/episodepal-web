@@ -212,6 +212,30 @@
       "claimToken": "f3d4c4b3bbfea0b5521e54e4abd789ae7142b721a7ff31b190d58e0d30ba2c61",
       "claimUrl": "https://here.now/claim?slug=tidal-rafter-kdba&token=f3d4c4b3bbfea0b5521e54e4abd789ae7142b721a7ff31b190d58e0d30ba2c61",
       "expiresAt": "2026-03-12T20:54:26.497Z"
+    },
+    "whimsy-dune-qeg5": {
+      "siteUrl": "https://whimsy-dune-qeg5.here.now/",
+      "claimToken": "d782163d5049edca2a39d6bac6302c65cbc2f52e25695d82c45af265fae40c8d",
+      "claimUrl": "https://here.now/claim?slug=whimsy-dune-qeg5&token=d782163d5049edca2a39d6bac6302c65cbc2f52e25695d82c45af265fae40c8d",
+      "expiresAt": "2026-03-13T18:53:48.554Z"
+    },
+    "tidal-urchin-bktw": {
+      "siteUrl": "https://tidal-urchin-bktw.here.now/",
+      "claimToken": "461c1fa0ae0f320f5238d4d1e094c258612bd354d29ace5ba1160e62b180a8da",
+      "claimUrl": "https://here.now/claim?slug=tidal-urchin-bktw&token=461c1fa0ae0f320f5238d4d1e094c258612bd354d29ace5ba1160e62b180a8da",
+      "expiresAt": "2026-03-13T18:54:04.984Z"
+    },
+    "steady-buddha-zm98": {
+      "siteUrl": "https://steady-buddha-zm98.here.now/",
+      "claimToken": "d6ccec37188541de0a66b72ab1680e8b2bcbd85c7e205320f0318ce8363d4ec4",
+      "claimUrl": "https://here.now/claim?slug=steady-buddha-zm98&token=d6ccec37188541de0a66b72ab1680e8b2bcbd85c7e205320f0318ce8363d4ec4",
+      "expiresAt": "2026-03-13T18:55:23.382Z"
+    },
+    "dapper-desert-4w3t": {
+      "siteUrl": "https://dapper-desert-4w3t.here.now/",
+      "claimToken": "3ca4889447d3277777c241a98b24c6260d7dc58eba9b01be70d8104a37f92bfd",
+      "claimUrl": "https://here.now/claim?slug=dapper-desert-4w3t&token=3ca4889447d3277777c241a98b24c6260d7dc58eba9b01be70d8104a37f92bfd",
+      "expiresAt": "2026-03-13T18:55:29.955Z"
     }
   }
 }

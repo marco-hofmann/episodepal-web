@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bäckerei Caffè Latte | Frische Backwaren in Zürich Wollishofen</title>
+    <meta name="description" content="Traditionelle Bäckerei in Zürich Wollishofen. Frische Brote, krosse Croissants und feinste Konditorei. Täglich frisch gebacken.">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #faf7f2;
+            --coffee: #3d2b1f;
+            --coffee-light: #6b5344;
+            --warm: #c4a77d;
+            --gold: #d4af37;
+            --border: #e8e0d5;
+            --shadow: 0 4px 20px rgba(61,43,31,0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--cream);
+            color: var(--coffee);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+
+        /* Header */
+        header {
+            background: var(--coffee);
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        header h1 { font-size: 1.8rem; margin-bottom: 0.25rem; }
+
+        header p { opacity: 0.8; font-size: 0.9rem; }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(rgba(61,43,31,0.6), rgba(61,43,31,0.6)), 
+                        url('https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200') center/cover;
+            color: white;
+            padding: 6rem 1.5rem;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            opacity: 0.95;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--coffee);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        /* Products */
+        .products {
+            padding: 4rem 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 3rem;
+            color: var(--coffee);
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-img {
+            height: 200px;
+            background: var(--cream);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+        }
+
+        .product-info h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-info p {
+            color: var(--coffee-light);
+            font-size: 0.95rem;
+        }
+
+        .price {
+            color: var(--gold);
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-top: 0.5rem;
+        }
+
+        /* About */
+        .about {
+            background: white;
+            padding: 4rem 1.5rem;
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about p {
+            color: var(--coffee-light);
+            margin-bottom: 1rem;
+        }
+
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .feature {
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Hours */
+        .hours {
+            background: var(--cream);
+            padding: 4rem 1.5rem;
+        }
+
+        .hours-content {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+        }
+
+        .hours h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .hour-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .hour-row:last-child { border-bottom: none; }
+
+        /* Contact */
+        .contact {
+            background: var(--coffee);
+            color: white;
+            padding: 4rem 1.5rem;
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .contact-item a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+
+        footer {
+            background: var(--coffee);
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Bäckerei Caffè Latte</h1>
+        <p>Albisstrasse 52, 8038 Zürich</p>
+    </header>
+
+    <section class="hero">
+        <h2>Täglich frisch gebacken</h2>
+        <p>Entdecken Sie die Kunst des traditionellen Brotbackens und geniessen Sie unsere hausgemachten Konditorei-Spezialitäten in entspannter Atmosphäre.</p>
+        <a href="#contact" class="cta-btn">Jetzt vorbeikommen</a>
+    </section>
+
+    <section class="products">
+        <h2 class="section-title">Unsere Spezialitäten</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-img">🥖</div>
+                <div class="product-info">
+                    <h3>Dinkelbaguette</h3>
+                    <p>Knusprig ausserhalb, fluffig innen – mit bestem Dinkelmehl.</p>
+                    <div class="price">CHF 4.50</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">🥐</div>
+                <div class="product-info">
+                    <h3>Buttercroissant</h3>
+                    <p>In Handarbeit geschichtet, mit finestem französischen Butter.</p>
+                    <div class="price">CHF 3.50</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">🍰</div>
+                <div class="product-info">
+                    <h3>Tarte du Jour</h3>
+                    <p>Täglich wechselnde frische Torten mit saisonalen Früchten.</p>
+                    <div class="price">CHF 6.50</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">☕</div>
+                <div class="product-info">
+                    <h3>Caffè Latte</h3>
+                    <p>Unser Hauskaffee – perfekt für den gemütlichen Moment.</p>
+                    <div class="price">CHF 5.00</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="about-content">
+            <h2>Familientradition seit 1985</h2>
+            <p>In der Bäckerei Caffè Latte verbinden wir traditionelles Handwerk mit modernem Geschmack. Jedes Brot, jede Torte wird mit Liebe und Sorgfalt in unserem Backhaus in Wollishofen hergestellt.</p>
+            <p>Wir legen Wert auf regionale Zutaten, Nachhaltigkeit und den persönlichen Kontakt zu unseren Kunden.</p>
+            
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">🌾</div>
+                    <p>Regionales Mehl</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🌱</div>
+                    <p>Bio-zertifiziert</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">❤️</div>
+                    <p>Mit Liebe gebacken</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="hours">
+        <div class="hours-content">
+            <h2>Öffnungszeiten</h2>
+            <div class="hour-row"><span>Montag – Freitag</span><span>06:00 – 19:00</span></div>
+            <div class="hour-row"><span>Samstag</span><span>06:00 – 18:00</span></div>
+            <div class="hour-row"><span>Sonntag</span><span>07:00 – 17:00</span></div>
+            <div class="hour-row"><span>Feiertage</span><span>07:00 – 16:00</span></div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Besuchen Sie uns</h2>
+        <div class="contact-info">
+            <div class="contact-item">📍 Albisstrasse 52, 8038 Zürich</div>
+            <div class="contact-item">📞 <a href="tel:0445558020">044 555 80 20</a></div>
+            <div class="contact-item">📧 <a href="mailto:info@backerei-caffe-latte.ch">info@backerei-caffe-latte.ch</a></div>
+        </div>
+        <a href="tel:0445558020" class="cta-btn">Anrufen</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Bäckerei Caffè Latte – Traditionsbäckerei in Zürich Wollishofen</p>
+    </footer>
+</body>
+</html>
