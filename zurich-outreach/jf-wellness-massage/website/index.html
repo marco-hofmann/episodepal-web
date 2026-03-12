@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JF Wellness Massage | Professionelle Massagetherapie in Zürich</title>
-    <meta name="description" content="Professionelle Massagetherapie in Zürich. Entspannung, Schmerzlinderung und Wohlbefinden. Jetzt Termin vereinbaren.">
+    <title>JF Wellness | Massage & Entspannung in Zürich Sihlcity</title>
+    <meta name="description" content="JF Wellness in Zürich Sihlcity - Professionelle Massagen in warmem, liebevoll gestaltetem Ambiente. Jetzt Termin bei Jana vereinbaren.">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -21,11 +21,7 @@
             --shadow-hover: 0 8px 30px rgba(0,0,0,0.12);
         }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
 
         body {
             font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
@@ -35,7 +31,8 @@
             overflow-x: hidden;
         }
 
-        /* Navigation */
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+
         nav {
             position: fixed;
             top: 0;
@@ -77,11 +74,8 @@
             transition: color 0.2s;
         }
 
-        .nav-links a:hover {
-            color: var(--primary);
-        }
+        .nav-links a:hover { color: var(--primary); }
 
-        /* Hero Section */
         .hero {
             min-height: 100vh;
             display: flex;
@@ -90,17 +84,6 @@
             background: linear-gradient(135deg, var(--primary-light) 0%, var(--background) 100%);
             position: relative;
             overflow: hidden;
-        }
-
-        .hero::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            right: -20%;
-            width: 600px;
-            height: 600px;
-            background: radial-gradient(circle, var(--primary-light) 0%, transparent 70%);
-            opacity: 0.5;
         }
 
         .hero-container {
@@ -117,12 +100,9 @@
             font-weight: 700;
             line-height: 1.1;
             margin-bottom: 1.5rem;
-            color: var(--foreground);
         }
 
-        .hero-content h1 span {
-            color: var(--primary);
-        }
+        .hero-content h1 span { color: var(--primary); }
 
         .hero-content p {
             font-size: 1.25rem;
@@ -170,10 +150,6 @@
             color: var(--primary);
         }
 
-        .hero-image {
-            position: relative;
-        }
-
         .hero-image img {
             width: 100%;
             height: 500px;
@@ -182,7 +158,6 @@
             box-shadow: var(--shadow-hover);
         }
 
-        /* Services Section */
         .services {
             padding: 6rem 1.5rem;
             background: white;
@@ -252,13 +227,6 @@
             color: var(--muted);
         }
 
-        .service-price {
-            margin-top: 1rem;
-            font-weight: 600;
-            color: var(--primary);
-        }
-
-        /* About Section */
         .about {
             padding: 6rem 1.5rem;
             background: var(--secondary);
@@ -315,7 +283,6 @@
             font-size: 0.875rem;
         }
 
-        /* Testimonials */
         .testimonials {
             padding: 6rem 1.5rem;
             background: white;
@@ -369,7 +336,6 @@
             font-size: 0.875rem;
         }
 
-        /* Contact Section */
         .contact {
             padding: 6rem 1.5rem;
             background: var(--primary);
@@ -434,7 +400,6 @@
             box-shadow: 0 8px 20px rgba(0,0,0,0.2);
         }
 
-        /* Footer */
         footer {
             padding: 3rem 1.5rem;
             background: var(--foreground);
@@ -446,7 +411,19 @@
             opacity: 0.7;
         }
 
-        /* Responsive */
+        .location-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: var(--primary-light);
+            color: var(--primary);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
         @media (max-width: 768px) {
             .hero-container,
             .about-grid {
@@ -487,7 +464,7 @@
             <a href="#" class="logo">JF Wellness</a>
             <ul class="nav-links">
                 <li><a href="#services">Leistungen</a></li>
-                <li><a href="#about">Über mich</a></li>
+                <li><a href="#about">Über uns</a></li>
                 <li><a href="#contact">Kontakt</a></li>
             </ul>
         </div>
@@ -496,15 +473,16 @@
     <section class="hero">
         <div class="hero-container">
             <div class="hero-content">
-                <h1>Entspannung und <span>Wohlbefinden</span> in Zürich</h1>
-                <p>Professionelle Massagetherapie für Körper und Geist. Lassen Sie den Stress des Alltags hinter sich und finden Sie zu neuer Energie.</p>
+                <div class="location-badge">📍 Sihlcity, Zürich</div>
+                <h1>Willkommen bei <span>JF Wellness</span></h1>
+                <p>Mein Massage-Raum ist ein warmer, ruhiger und liebevoll gestalteter Raum für tiefe Entspannung. Sanfte Beleuchtung, natürliche Materialien und angenehme Düfte schaffen eine harmonische Atmosphäre, in der Sie komplett loslassen können.</p>
                 <div class="cta-group">
                     <a href="#contact" class="btn btn-primary">Termin vereinbaren</a>
                     <a href="#services" class="btn btn-secondary">Leistungen ansehen</a>
                 </div>
             </div>
             <div class="hero-image">
-                <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800" alt="Wellness Massage">
+                <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800" alt="JF Wellness Massage Zürich">
             </div>
         </div>
     </section>
@@ -513,32 +491,28 @@
         <div class="section-container">
             <div class="section-header">
                 <h2>Massageangebote</h2>
-                <p>Entdecken Sie meine vielfältigen Massageangebote für Ihr Wohlbefinden</p>
+                <p>Jede Behandlung wird individuell auf Ihre Bedürfnisse abgestimmt – mit viel Sorgfalt und persönlicher Aufmerksamkeit</p>
             </div>
             <div class="services-grid">
                 <div class="service-card">
                     <div class="service-icon">✨</div>
                     <h3>Entspannungsmassage</h3>
                     <p>Ganzkörpermassage zur tiefen Entspannung und Stressreduktion. Ideal nach einem anstrengenden Tag.</p>
-                    <div class="service-price">ab CHF 90 / 60 Min</div>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">🎯</div>
                     <h3>Triggerpunkttherapie</h3>
                     <p>Gezielte Behandlung von Verspannungen und Schmerzpunkten. Wirkt präventiv und schmerzlindernd.</p>
-                    <div class="service-price">ab CHF 100 / 60 Min</div>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">🌿</div>
                     <h3>Aromatherapie-Massage</h3>
                     <p>Massage mit ätherischen Ölen für Körper und Seele. Entspannend und revitalisierend.</p>
-                    <div class="service-price">ab CHF 110 / 75 Min</div>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">💪</div>
                     <h3>Sportmassage</h3>
                     <p>Regenerative Massage für aktive Menschen. Fördert die Durchblutung und Muskelregeneration.</p>
-                    <div class="service-price">ab CHF 95 / 60 Min</div>
                 </div>
             </div>
         </div>
@@ -548,12 +522,12 @@
         <div class="section-container">
             <div class="about-grid">
                 <div class="about-image">
-                    <img src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?w=800" alt="Massage Studio">
+                    <img src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?w=800" alt="JF Wellness Team">
                 </div>
                 <div class="about-content">
                     <h2>Ihr Wohlbefinden ist meine Mission</h2>
-                    <p>Als diplomierte Massagetherapeutin mit über 10 Jahren Erfahrung biete ich Ihnen professionelle Behandlungen in entspannter Atmosphäre.</p>
-                    <p>In meinem Studio in der Staffelstrasse in Zürich Enge verwöhne ich Sie mit verschiedenen Massagetechniken, die auf Ihre individuellen Bedürfnisse abgestimmt sind.</p>
+                    <p>Mein Name ist <strong>Jana</strong> und ich freue mich, Sie in meinem Massage-Studio in der Sihlcity willkommen zu heissen. Mit meiner freundlichen und einfühlsamen Art fällt es Ihnen leicht, sich sofort wohlzufühlen.</p>
+                    <p>Mit meiner Erfahrung und Expertise kann ich wirksam Ihre Verspannungen lösen und Ihnen so zu mehr Wohlbefinden verhelfen. Neben Deutsch spreche ich auch Englisch.</p>
                     <div class="features">
                         <div class="feature">
                             <div class="feature-check">✓</div>
@@ -561,15 +535,15 @@
                         </div>
                         <div class="feature">
                             <div class="feature-check">✓</div>
-                            <span>Flexible Termine</span>
+                            <span>Zentral in Sihlcity</span>
                         </div>
                         <div class="feature">
                             <div class="feature-check">✓</div>
-                            <span>Zentrale Lage</span>
+                            <span>Nahe bei Zürich Enge</span>
                         </div>
                         <div class="feature">
                             <div class="feature-check">✓</div>
-                            <span>Krankenkassenanerkannt</span>
+                            <span>Deutsch &amp; Englisch</span>
                         </div>
                     </div>
                 </div>
@@ -581,11 +555,11 @@
         <div class="section-container">
             <div class="section-header">
                 <h2>Das sagen meine Kunden</h2>
-                <p>Erfahren Sie, was andere über ihre Massage-Erfahrung berichten</p>
+                <p>Erfahren Sie, was andere über ihre Massage-Erfahrung bei JF Wellness berichten</p>
             </div>
             <div class="testimonials-grid">
                 <div class="testimonial-card">
-                    <p class="testimonial-text">"Die beste Massage, die ich je hatte! JF Wellness hat meine Rückenschmerzen wirklich gelindert. Ich komme definitiv wieder."</p>
+                    <p class="testimonial-text">"Ein wunderbarer Ort zum Entspannen. Jana hat ein fantastisches Gespür für die richtige Massage-Intensität. Ich komme definitiv wieder!"</p>
                     <div class="testimonial-author">
                         <div class="author-avatar">MK</div>
                         <div class="author-info">
@@ -595,22 +569,22 @@
                     </div>
                 </div>
                 <div class="testimonial-card">
-                    <p class="testimonial-text">"Professionell, entspannend und sehr angenehme Atmosphäre. Ich fühle mich nach jeder Massage wie neu geboren."</p>
+                    <p class="testimonial-text">"Professionell, entspannend und sehr angenehme Atmosphäre. Der Raum ist wunderschön gestaltet – ich fühle mich nach jeder Massage wie neu geboren."</p>
                     <div class="testimonial-author">
                         <div class="author-avatar">SB</div>
                         <div class="author-info">
                             <h4>Sarah B.</h4>
-                            <p>Wollishofen</p>
+                            <p>Zürich Enge</p>
                         </div>
                     </div>
                 </div>
                 <div class="testimonial-card">
-                    <p class="testimonial-text">"Seit meiner Sportmassage hier laufe ich wieder beschwerdefrei. Sehr empfehlenswert für alle Sportler!"</p>
+                    <p class="testimonial-text">"Seit meiner Sportmassage hier laufe ich wieder beschwerdefrei. Sehr empfehlenswert für alle, die auf Qualität Wert legen!"</p>
                     <div class="testimonial-author">
                         <div class="author-avatar">TH</div>
                         <div class="author-info">
                             <h4>Thomas H.</h4>
-                            <p>Zürich</p>
+                            <p>Sihlcity</p>
                         </div>
                     </div>
                 </div>
@@ -621,19 +595,19 @@
     <section id="contact" class="contact">
         <div class="contact-container">
             <h2>Bereit für Ihre Massage?</h2>
-            <p>Vereinbaren Sie jetzt Ihren Termin und erleben Sie pure Entspannung</p>
+            <p>Vereinbaren Sie jetzt Ihren Termin bei JF Wellness in der Sihlcity und erleben Sie pure Entspannung</p>
             <div class="contact-info">
                 <div class="contact-item">
                     <span>📍</span>
-                    <span>Staffelstrasse, 8002 Zürich</span>
+                    <span>Sihlcity, Zürich</span>
+                </div>
+                <div class="contact-item">
+                    <span>🚇</span>
+                    <span>Nahe Zürich Enge</span>
                 </div>
                 <div class="contact-item">
                     <span>📞</span>
                     <a href="tel:0792809582">079 280 95 82</a>
-                </div>
-                <div class="contact-item">
-                    <span>✉️</span>
-                    <a href="mailto:info@jfwellness.ch">info@jfwellness.ch</a>
                 </div>
             </div>
             <a href="tel:0792809582" class="btn-light">Jetzt anrufen</a>
@@ -641,7 +615,7 @@
     </section>
 
     <footer>
-        <p>&copy; 2026 JF Wellness Massage. Alle Rechte vorbehalten.</p>
+        <p>&copy; 2026 JF Wellness. Alle Rechte vorbehalten.</p>
     </footer>
 </body>
 </html>
