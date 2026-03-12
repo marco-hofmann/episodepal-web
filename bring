@@ -1,0 +1,153 @@
+#!/usr/bin/env node
+/**
+ * Bring! Shopping List CLI Wrapper
+ * Uses the bring-shopping npm package
+ */
+
+// Set NODE_PATH to find globally installed modules
+const path = require('path');
+const os = require('os');
+process.env.NODE_PATH = path.join(os.homedir(), '.npm-global', 'lib', 'node_modules');
+require('module').Module._initPaths();
+
+const Bring = require('bring-shopping');
+const fs = require('fs');
+
+const CONFIG_DIR = path.join(os.homedir(), '.openclaw', 'bring');
+const CONFIG_FILE = path.join(CONFIG_DIR, 'config.json');
+
+function loadConfig() {
+  if (!fs.existsSync(CONFIG_FILE)) {
+    console.error('Bring not configured. Run: ./bring configure <email> <password>');
+    process.exit(1);
+  }
+  return JSON.parse(fs.readFileSync(CONFIG_FILE, 'utf8'));
+}
+
+function saveConfig(config) {
+  if (!fs.existsSync(CONFIG_DIR)) {
+    fs.mkdirSync(CONFIG_DIR, { recursive: true });
+  }
+  fs.writeFileSync(CONFIG_FILE, JSON.stringify(config, null, 2));
+}
+
+async function main() {
+  const args = process.argv.slice(2);
+  const command = args[0];
+
+  if (command === 'configure') {
+    const email = args[1];
+    const password = args[2];
+    if (!email || !password) {
+      console.error('Usage: ./bring configure <email> <password>');
+      process.exit(1);
+    }
+    saveConfig({ email, password });
+    console.log('Configuration saved.');
+    return;
+  }
+
+  const config = loadConfig();
+  const bring = new Bring(config.email, config.password);
+  await bring.login();
+
+  switch (command) {
+    case 'lists': {
+      const lists = await bring.getLists();
+      console.log(JSON.stringify(lists, null, 2));
+      break;
+    }
+    case 'findlist': {
+      const search = args[1];
+      const lists = await bring.getLists();
+      const matches = lists.filter(l => l.name.toLowerCase().includes(search.toLowerCase()));
+      console.log(JSON.stringify(matches, null, 2));
+      break;
+    }
+    case 'items': {
+      const listUuid = args[1] || config.defaultListUuid;
+      if (!listUuid) {
+        console.error('No list UUID provided and no default set');
+        process.exit(1);
+      }
+      const items = await bring.getItems(listUuid);
+      console.log(JSON.stringify(items, null, 2));
+      break;
+    }
+    case 'add': {
+      let listUuid = config.defaultListUuid;
+      let itemName = args[1];
+      let itemNote = args[2] || '';
+      
+      // Check if first arg looks like a UUID
+      const uuidPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+      if (args[1] && uuidPattern.test(args[1])) {
+        listUuid = args[1];
+        itemName = args[2];
+        itemNote = args[3] || '';
+      }
+      
+      if (!listUuid) {
+        console.error('No list UUID provided and no default set');
+        process.exit(1);
+      }
+      if (!itemName) {
+        console.error('Usage: ./bring add [listUuid] "<item-name>" ["<note>"]');
+        process.exit(1);
+      }
+      
+      await bring.saveItem(listUuid, itemName, itemNote);
+      console.log(`Added: ${itemName}`);
+      break;
+    }
+    case 'remove': {
+      let listUuid = config.defaultListUuid;
+      let itemName = args[1];
+      
+      const uuidPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+      if (args[1] && uuidPattern.test(args[1])) {
+        listUuid = args[1];
+        itemName = args[2];
+      }
+      
+      if (!listUuid) {
+        console.error('No list UUID provided and no default set');
+        process.exit(1);
+      }
+      if (!itemName) {
+        console.error('Usage: ./bring remove [listUuid] "<item-name>"');
+        process.exit(1);
+      }
+      
+      await bring.removeItem(listUuid, itemName);
+      console.log(`Removed: ${itemName}`);
+      break;
+    }
+    case 'setdefault': {
+      const uuid = args[1];
+      if (!uuid) {
+        console.error('Usage: ./bring setdefault <listUuid>');
+        process.exit(1);
+      }
+      config.defaultListUuid = uuid;
+      saveConfig(config);
+      console.log(`Default list set to: ${uuid}`);
+      break;
+    }
+    default:
+      console.log(`Usage: ./bring <command> [args]
+Commands:
+  configure <email> <password>
+  lists
+  findlist <name>
+  items [listUuid]
+  add [listUuid] "<item>" ["<note>"]
+  remove [listUuid] "<item>"
+  setdefault <listUuid>`);
+  }
+}
+
+main().catch(err => {
+  console.error('Error:', err.message);
+  process.exit(1);
+});
