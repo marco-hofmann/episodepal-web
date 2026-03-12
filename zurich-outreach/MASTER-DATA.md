@@ -11,10 +11,10 @@
 
 | # | Business Name | Type | Address | Phone | Mockup URL | Status |
 |---|---------------|------|---------|-------|------------|--------|
-| 1 | **JF Wellness Massage** | Massage/Wellness | Staffelstrasse, 8002 Zürich | 079 280 95 82 | [Live](https://whimsy-dune-qeg5.here.now/) | 🟡 Ready for outreach |
-| 2 | **Bäckerei Caffè Latte** | Bakery/Café | Albisstrasse 52, 8038 Zürich | 044 555 80 20 | [Live](https://tidal-urchin-bktw.here.now/) | 🟡 Ready for outreach |
-| 3 | **HWP Handwerkprofis** | Handyman/Contractor | Im Sydefädeli 42, 8037 Zürich | 077 959 05 44 | [Live](https://steady-buddha-zm98.here.now/) | 🟡 Ready for outreach |
-| 4 | **Rüetex Textilreinigung** | Dry Cleaning | Waffenplatzstrasse 49, 8002 Zürich | 044 201 41 50 | [Live](https://dapper-desert-4w3t.here.now/) | 🟡 Ready for outreach |
+| 1 | **JF Wellness Massage** | Massage/Wellness | Staffelstrasse, 8002 Zürich | 079 280 95 82 | [tinyurl.com/jf-wellness-zurich](https://tinyurl.com/jf-wellness-zurich) | 🟡 Ready for outreach |
+| 2 | **Bäckerei Caffè Latte** | Bakery/Café | Albisstrasse 52, 8038 Zürich | 044 555 80 20 | [tinyurl.com/baeckerei-caffe-latte](https://tinyurl.com/baeckerei-caffe-latte) | 🟡 Ready for outreach |
+| 3 | **HWP Handwerkprofis** | Handyman/Contractor | Im Sydefädeli 42, 8037 Zürich | 077 959 05 44 | [tinyurl.com/hwp-zurich-handwerk](https://tinyurl.com/hwp-zurich-handwerk) | 🟡 Ready for outreach |
+| 4 | **Rüetex Textilreinigung** | Dry Cleaning | Waffenplatzstrasse 49, 8002 Zürich | 044 201 41 50 | [tinyurl.com/ruetex-zurich](https://tinyurl.com/ruetex-zurich) | 🟡 Ready for outreach |
 
 ---
 
@@ -47,7 +47,7 @@
 - Located in residential area (Enge)
 
 **Mockup Details**
-- **Live URL:** https://whimsy-dune-qeg5.here.now/
+- **Live URL:** https://tinyurl.com/jf-wellness-zurich
 - **Local File:** `zurich-outreach/jf-wellness-massage/website/index.html`
 - **Design Theme:** Modern wellness/spa
 - **Colors:** Green/cream (calming)
