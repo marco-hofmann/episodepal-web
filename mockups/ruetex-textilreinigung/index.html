@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rüetex Textilreinigung | Professionelle Reinigung in Zürich</title>
+    <meta name="description" content="Professionelle Textilreinigung und Wäscheservice in Zürich. Qualität seit über 20 Jahren. Hemden, Anzüge, Vorhänge, Leder & mehr.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a365d;
+            --primary-light: #2c5282;
+            --accent: #3182ce;
+            --background: #f7fafc;
+            --surface: #ffffff;
+            --text: #2d3748;
+            --text-muted: #718096;
+            --border: #e2e8f0;
+            --success: #38a169;
+            --radius: 12px;
+            --shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 { font-family: 'DM Sans', sans-serif; font-weight: 700; }
+
+        /* Header */
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+
+        header h1 { 
+            font-size: 2rem; 
+            margin-bottom: 0.25rem;
+            letter-spacing: -0.5px;
+        }
+
+        header p { 
+            opacity: 0.9; 
+            font-size: 0.95rem;
+            font-weight: 300;
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            padding: 5rem 1.5rem;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: clamp(1.8rem, 4vw, 2.8rem);
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .cta-group {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            border-radius: var(--radius);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: white;
+            color: var(--primary);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid rgba(255,255,255,0.5);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255,255,255,0.1);
+        }
+
+        /* Services */
+        .services {
+            padding: 4rem 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-size: 2rem;
+            margin-bottom: 0.75rem;
+            color: var(--primary);
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .service-card {
+            background: var(--surface);
+            padding: 2rem;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        .service-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .service-price {
+            margin-top: 1rem;
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        /* Process */
+        .process {
+            background: var(--surface);
+            padding: 4rem 1.5rem;
+        }
+
+        .process-content {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .process h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 3rem;
+            color: var(--primary);
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+
+        .step {
+            text-align: center;
+            position: relative;
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin: 0 auto 1rem;
+        }
+
+        .step h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .step p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Trust */
+        .trust {
+            background: var(--primary);
+            color: white;
+            padding: 4rem 1.5rem;
+        }
+
+        .trust-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .trust h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .trust-items {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .trust-item {
+            text-align: center;
+        }
+
+        .trust-number {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .trust-label {
+            opacity: 0.9;
+        }
+
+        /* Contact */
+        .contact {
+            padding: 4rem 1.5rem;
+            background: var(--surface);
+        }
+
+        .contact-content {
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .contact h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .contact-info {
+            margin: 2rem 0;
+            text-align: left;
+            background: var(--background);
+            padding: 2rem;
+            border-radius: var(--radius);
+        }
+
+        .contact-row {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .contact-row:last-child {
+            border-bottom: none;
+        }
+
+        .contact-row span:first-child {
+            font-size: 1.3rem;
+        }
+
+        .contact-row a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-row a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 2rem 1.5rem;
+        }
+
+        footer p {
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Rüetex Textilreinigung</h1>
+        <p>Ihr Partner für professionelle Textilpflege in Zürich</p>
+    </header>
+
+    <section class="hero">
+        <h2>Frisch. Sauber. Professionell.</h2>
+        <p>Seit über 20 Jahren Ihr zuverlässiger Partner für Textilreinigung in Zürich. Wir kümmern uns um Ihre Kleidung, als wäre es unsere eigene.</p>
+        <div class="cta-group">
+            <a href="#contact" class="btn btn-primary">Jetzt vorbeibringen</a>
+            <a href="#services" class="btn btn-secondary">Leistungen</a>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="section-header">
+            <h2>Unsere Leistungen</h2>
+            <p>Von der Hemdenwäsche bis zur Lederpflege – wir bieten den kompletten Service für Ihre Textilien</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">👔</div>
+                <h3>Hemden-Service</h3>
+                <p>Professionell gewaschen, gebügelt und auf Bügeln gelegt. Perfekt für Business-Kunden.</p>
+                <div class="service-price">ab CHF 3.50/Stück</div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🧥</div>
+                <h3>Anzug-Reinigung</h3>
+                <p>Schonende Trockenreinigung für Ihre Anzüge und Blazer. Inklusive Fleckenentfernung.</p>
+                <div class="service-price">ab CHF 25.00/Teil</div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">👗</div>
+                <h3>Kleider & Röcke</h3>
+                <p>Individuelle Behandlung für empfindliche Stoffe wie Seide, Wolle und Synthetik.</p>
+                <div class="service-price">ab CHF 18.00/Stück</div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🪟</div>
+                <h3>Vorhang-Service</h3>
+                <p>Reinigung und Pflege von Gardinen und Vorhängen aller Grössen. Abholung möglich.</p>
+                <div class="service-price">ab CHF 12.00/lfm</div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🛏️</div>
+                <h3>Bettwäsche & Decken</h3>
+                <p>Hygienische Reinigung von Bettwäsche, Decken und Kissenbezügen.</p>
+                <div class="service-price">ab CHF 15.00/kg</div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🧤</div>
+                <h3>Leder & Pelz</h3>
+                <p>Spezialreinigung für Lederjacken, -taschen und Pelzwaren. Experten-Behandlung.</p>
+                <div class="service-price">ab CHF 45.00/Teil</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="process">
+        <div class="process-content">
+            <h2>So funktioniert's</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Abgeben</h3>
+                    <p>Bringen Sie Ihre Textilien bei uns vorbei oder nutzen Sie unseren Abholservice</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Reinigung</h3>
+                    <p>Wir reinigen Ihre Textilien fachgerecht mit modernster Technologie</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Qualitätskontrolle</h3>
+                    <p>Jedes Teil wird vor der Rückgabe auf Qualität geprüft</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Abholen</h3>
+                    <p>Holen Sie Ihre frisch gereinigten Textilien bei uns ab – oder wir liefern</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="trust">
+        <div class="trust-content">
+            <h2>Warum Kunden uns vertrauen</h2>
+            <div class="trust-items">
+                <div class="trust-item">
+                    <div class="trust-number">20+</div>
+                    <div class="trust-label">Jahre Erfahrung</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-number">5000+</div>
+                    <div class="trust-label">Zufriedene Kunden</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-number">48h</div>
+                    <div class="trust-label">Express-Service</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-content">
+            <h2>Besuchen Sie uns</h2>
+            <p>Wir freuen uns auf Ihren Besuch in unserer Filiale an der Waffenplatzstrasse</p>
+            
+            <div class="contact-info">
+                <div class="contact-row">
+                    <span>📍</span>
+                    <div>
+                        <strong>Adresse</strong><br>
+                        Waffenplatzstrasse 49<br>
+                        8002 Zürich
+                    </div>
+                </div>
+                <div class="contact-row">
+                    <span>📞</span>
+                    <div>
+                        <strong>Telefon</strong><br>
+                        <a href="tel:0442014150">044 201 41 50</a>
+                    </div>
+                </div>
+                <div class="contact-row">
+                    <span>🕐</span>
+                    <div>
+                        <strong>Öffnungszeiten</strong><br>
+                        Mo–Fr: 07:00–18:30<br>
+                        Sa: 08:00–14:00
+                    </div>
+                </div>
+            </div>
+            
+            <a href="tel:0442014150" class="btn btn-primary">Jetzt anrufen</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Rüetex Textilreinigung – Professionelle Textilpflege in Zürich</p>
+    </footer>
+</body>
+</html>

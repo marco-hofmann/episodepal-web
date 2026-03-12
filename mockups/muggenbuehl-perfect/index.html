@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant Muggenbühl Zürich</title>
+  <meta name="description" content="Restaurant Muggenbühl in Zürich – zeitlose Küche, Gartenatmosphäre, Events und Reservation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="#top" class="brand"><img src="assets/Logo_Muggenbuehl.png" alt="Muggenbühl"></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menü</button>
+      <nav id="menu" class="menu">
+        <a href="#about">Über uns</a>
+        <a href="#menu-section">Speisekarte</a>
+        <a href="#events">Events</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-bg" src="assets/muggenbuehl-aussen.png" alt="Restaurant Muggenbühl Gartenansicht">
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner">
+        <p class="label">Restaurant Muggenbühl · Zürich</p>
+        <h1>Eine neue Website.<br>Mit echter Handschrift.</h1>
+        <p class="hero-text">Feine Küche, warme Atmosphäre und ein Ort, an dem Lunch, Dinner und Feste selbstverständlich schön sind.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#contact">Jetzt reservieren</a>
+          <a class="btn" href="#menu-section">Speisekarte ansehen</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section container two-col reveal">
+      <div>
+        <p class="label dark">Über Muggenbühl</p>
+        <h2>Elegant, aber nicht steif.</h2>
+        <p>Das neue Erscheinungsbild kombiniert klassische Gastronomie-Qualität mit moderner, ruhiger Gestaltung. Viel Raum, klare Typografie und hochwertige Bildflächen schaffen sofort Vertrauen.</p>
+      </div>
+      <figure class="frame">
+        <img src="assets/restaurant.png" alt="Innenansicht Restaurant Muggenbühl">
+      </figure>
+    </section>
+
+    <section id="menu-section" class="section dark">
+      <div class="container cards reveal">
+        <article class="card">
+          <h3>Aktuelle Speisekarte</h3>
+          <p>Saisonale Gerichte und Klassiker aus der Küche.</p>
+          <a href="assets/Scan.pdf" target="_blank" rel="noopener">PDF öffnen</a>
+        </article>
+        <article class="card">
+          <h3>Kalbs Cordon bleu</h3>
+          <p>Februar 2026 Edition als separates PDF.</p>
+          <a href="assets/Kalbs_Cordon_bleu_Februar_2026.pdf" target="_blank" rel="noopener">PDF öffnen</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="events" class="section container grid reveal">
+      <article>
+        <img src="assets/events.png" alt="Event Bereich">
+        <h3>Events & Bankette</h3>
+        <p>Massgeschneiderte Anlässe für Business und privat.</p>
+      </article>
+      <article>
+        <img src="assets/pavillion.png" alt="Pavillon">
+        <h3>Pavillon</h3>
+        <p>Exklusiver Rahmen für kleine Gesellschaften.</p>
+      </article>
+      <article>
+        <img src="assets/ueber-uns.png" alt="Ambiente">
+        <h3>Atmosphäre</h3>
+        <p>Warme Materialien, Tageslicht und Gartenblick.</p>
+      </article>
+    </section>
+
+    <section id="contact" class="section contact reveal">
+      <div class="container contact-box">
+        <div>
+          <p class="label dark">Reservation & Kontakt</p>
+          <h2>Wir freuen uns auf Sie.</h2>
+          <p>Muggenbühlstrasse 15, 8038 Zürich<br>täglich geöffnet ab 9.00 Uhr</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn primary" href="tel:+41444821145">044 482 11 45</a>
+          <a class="btn" href="mailto:info@muggenbuehl.ch">info@muggenbuehl.ch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

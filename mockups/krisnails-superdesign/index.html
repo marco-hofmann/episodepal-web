@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KrisNails — Atelier for Signature Nails</title>
+    <meta
+      name="description"
+      content="KrisNails is a premium nail atelier in Switzerland focused on sculpted elegance, precision care, and trend-forward artistry."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!--
+    ASCII WIREFRAME (KRISNAILS SINGLE PAGE)
+    ┌──────────────────────────────────────────────────────────┐
+    │ HEADER: LOGO | NAV | BOOK CTA                            │
+    ├──────────────────────────────────────────────────────────┤
+    │ HERO: EYEBROW + H1 + COPY + CTA + STATS      VISUAL CARD│
+    ├──────────────────────────────────────────────────────────┤
+    │ BRAND STRIP / TRUST BADGES                               │
+    ├──────────────────────────────────────────────────────────┤
+    │ SERVICES: 3 PREMIUM CARDS                                │
+    ├──────────────────────────────────────────────────────────┤
+    │ ABOUT ATELIER: STORY + VALUES + SMALL DETAIL CARD        │
+    ├──────────────────────────────────────────────────────────┤
+    │ INSTAGRAM SHOWCASE: 3 EMBEDS + FOLLOW CTA                │
+    ├──────────────────────────────────────────────────────────┤
+    │ CONTACT CTA / BOOKING                                    │
+    └──────────────────────────────────────────────────────────┘
+    -->
+
+    <header class="site-header" aria-label="Primary">
+      <div class="container nav-wrap">
+        <p class="brand" aria-label="KrisNails logo">KrisNails</p>
+        <nav>
+          <ul class="nav-list">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#atelier">Atelier</a></li>
+            <li><a href="#instagram">Instagram</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-primary" href="#contact">Book session</a>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section reveal">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Swiss premium nail atelier</p>
+            <h1>Signature nail artistry, built with precision.</h1>
+            <p class="hero-copy">
+              KrisNails creates modern sculpted sets, minimalist luxury manicures, and high-end detail work with a clean, editorial aesthetic.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contact">Reserve your slot</a>
+              <a class="btn btn-ghost" href="#instagram">View latest work</a>
+            </div>
+            <ul class="stats" aria-label="KrisNails highlights">
+              <li><strong>500+</strong><span>custom sets</span></li>
+              <li><strong>Top rated</strong><span>local clients</span></li>
+              <li><strong>1:1 care</strong><span>appointment only</span></li>
+            </ul>
+          </div>
+          <article class="hero-card" aria-label="Featured look">
+            <p class="card-label">Featured style</p>
+            <h2>Chrome almond with pearl linework</h2>
+            <p>
+              Elevated neutrals with mirror depth, ultra-clean cuticle prep, and long-wear finishing.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="brand-strip" aria-label="Brand values">
+        <div class="container strip-grid">
+          <p>Precision shaping</p>
+          <p>Hygiene-first workflow</p>
+          <p>Trend-forward detail</p>
+          <p>Luxury retention</p>
+        </div>
+      </section>
+
+      <section id="services" class="section reveal">
+        <div class="container">
+          <h2>Services</h2>
+          <div class="cards-3">
+            <article class="service-card interactive-card">
+              <h3>Signature Gel Sculpt</h3>
+              <p>Architected extensions with balanced apex and thin, elegant structure.</p>
+            </article>
+            <article class="service-card interactive-card">
+              <h3>Luxury Natural Overlay</h3>
+              <p>Strength and shine for natural nails with tailored contour and finish.</p>
+            </article>
+            <article class="service-card interactive-card">
+              <h3>Editorial Nail Art</h3>
+              <p>Chrome, micro-line accents, gemstones, and seasonal couture concepts.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="atelier" class="section reveal">
+        <div class="container split">
+          <article>
+            <h2>The KrisNails atelier</h2>
+            <p>
+              Designed for clients who want refined, expressive nails without compromise. Every appointment is built around structure,
+              skin tone harmony, and lifestyle wearability.
+            </p>
+            <p>
+              From shape planning to final gloss, the process is intentional: calm pace, sterile tools, and detail obsession.
+            </p>
+          </article>
+          <aside class="detail-panel" aria-label="Atelier philosophy">
+            <p class="eyebrow">Philosophy</p>
+            <p>Quiet luxury meets trend intelligence — nails that feel expensive, modern, and distinctly yours.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="instagram" class="section reveal">
+        <div class="container">
+          <h2>Recent work from @krisnails.ch</h2>
+          <p class="section-copy">Live embeds from Instagram for real, up-to-date KrisNails content.</p>
+          <div class="instagram-grid">
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/krisnails.ch/p/C9hYBy0NQ7A/" data-instgrm-version="14"></blockquote>
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/krisnails.ch/p/C-2_Lbqt6AV/" data-instgrm-version="14"></blockquote>
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/krisnails.ch/reel/DAF3H7Wt9Zf/" data-instgrm-version="14"></blockquote>
+          </div>
+          <p>
+            <a class="btn btn-ghost" href="https://www.instagram.com/krisnails.ch/" target="_blank" rel="noopener noreferrer">Follow KrisNails on Instagram</a>
+          </p>
+        </div>
+      </section>
+
+      <section id="contact" class="section reveal">
+        <div class="container contact-box">
+          <h2>Book your premium nail session</h2>
+          <p>DM via Instagram for current slots, pricing tiers, and custom concept requests.</p>
+          <a class="btn btn-primary" href="https://www.instagram.com/krisnails.ch/" target="_blank" rel="noopener noreferrer">Open Instagram</a>
+        </div>
+      </section>
+    </main>
+
+    <script async src="https://www.instagram.com/embed.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

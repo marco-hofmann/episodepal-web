@@ -131,6 +131,87 @@
       "claimToken": "dc7bb7e7980b7ea511c9d69eb6d4d28b65c6032c8585bf9af876139f4810ccaf",
       "claimUrl": "https://here.now/claim?slug=cosmic-willow-w4t9&token=dc7bb7e7980b7ea511c9d69eb6d4d28b65c6032c8585bf9af876139f4810ccaf",
       "expiresAt": "2026-03-11T19:10:48.452Z"
+    },
+    "onyx-zenith-3g76": {
+      "siteUrl": "https://onyx-zenith-3g76.here.now/",
+      "claimToken": "aaea1c0752b9f1b7d9fa684e081081fb0fca5aabb2d2cfb5ed7215647abb785e",
+      "claimUrl": "https://here.now/claim?slug=onyx-zenith-3g76&token=aaea1c0752b9f1b7d9fa684e081081fb0fca5aabb2d2cfb5ed7215647abb785e",
+      "expiresAt": "2026-03-11T19:15:02.254Z"
+    },
+    "amber-temple-pw8a": {
+      "siteUrl": "https://amber-temple-pw8a.here.now/",
+      "claimToken": "c7412ecde8bea828b09c37b0a96a8451ca6a7b2724059088fc8867977b0f2712",
+      "claimUrl": "https://here.now/claim?slug=amber-temple-pw8a&token=c7412ecde8bea828b09c37b0a96a8451ca6a7b2724059088fc8867977b0f2712",
+      "expiresAt": "2026-03-12T16:51:22.346Z"
+    },
+    "happy-falcon-5ynt": {
+      "siteUrl": "https://happy-falcon-5ynt.here.now/",
+      "claimToken": "778d6f101b3743575a228437a9f04a71fecea05a4c5ddaab155e1222c415d3c9",
+      "claimUrl": "https://here.now/claim?slug=happy-falcon-5ynt&token=778d6f101b3743575a228437a9f04a71fecea05a4c5ddaab155e1222c415d3c9",
+      "expiresAt": "2026-03-12T16:51:24.707Z"
+    },
+    "hollow-ribbon-2eez": {
+      "siteUrl": "https://hollow-ribbon-2eez.here.now/",
+      "claimToken": "f6d203fa9837645a04ad3f69a9ce86328d7bfef5630f40c26ef5ec7b3c3e7e56",
+      "claimUrl": "https://here.now/claim?slug=hollow-ribbon-2eez&token=f6d203fa9837645a04ad3f69a9ce86328d7bfef5630f40c26ef5ec7b3c3e7e56",
+      "expiresAt": "2026-03-12T16:51:26.813Z"
+    },
+    "wintry-echo-thw7": {
+      "siteUrl": "https://wintry-echo-thw7.here.now/",
+      "claimToken": "28f1a28e52a62206b6ae7830bf4c5404931af54baf0d0f10041018fd6d0ff10d",
+      "claimUrl": "https://here.now/claim?slug=wintry-echo-thw7&token=28f1a28e52a62206b6ae7830bf4c5404931af54baf0d0f10041018fd6d0ff10d",
+      "expiresAt": "2026-03-12T16:51:28.604Z"
+    },
+    "mantra-salmon-dw4y": {
+      "siteUrl": "https://mantra-salmon-dw4y.here.now/",
+      "claimToken": "7e68891bb00239c0ce5bcd20b77fcc3c68e0d73c0c355c6f2603b8737bd7056e",
+      "claimUrl": "https://here.now/claim?slug=mantra-salmon-dw4y&token=7e68891bb00239c0ce5bcd20b77fcc3c68e0d73c0c355c6f2603b8737bd7056e",
+      "expiresAt": "2026-03-12T16:51:31.145Z"
+    },
+    "dusty-arbor-998z": {
+      "siteUrl": "https://dusty-arbor-998z.here.now/",
+      "claimToken": "55e99fd053135bed225e63859111c3dfc37bc55387d946f296ba3397afd99926",
+      "claimUrl": "https://here.now/claim?slug=dusty-arbor-998z&token=55e99fd053135bed225e63859111c3dfc37bc55387d946f296ba3397afd99926",
+      "expiresAt": "2026-03-12T16:51:33.147Z"
+    },
+    "subtle-savoy-pd33": {
+      "siteUrl": "https://subtle-savoy-pd33.here.now/",
+      "claimToken": "939195b5629400f6fc2df7c9674b80e35d10da37d6f385e0377a1e04b5150030",
+      "claimUrl": "https://here.now/claim?slug=subtle-savoy-pd33&token=939195b5629400f6fc2df7c9674b80e35d10da37d6f385e0377a1e04b5150030",
+      "expiresAt": "2026-03-12T17:59:15.199Z"
+    },
+    "bitter-donkey-sxfr": {
+      "siteUrl": "https://bitter-donkey-sxfr.here.now/",
+      "claimToken": "f09fbace2cd531083db3ab7e2029e04ba98a583639280268148ae22ea0b90bfb",
+      "claimUrl": "https://here.now/claim?slug=bitter-donkey-sxfr&token=f09fbace2cd531083db3ab7e2029e04ba98a583639280268148ae22ea0b90bfb",
+      "expiresAt": "2026-03-12T17:59:17.355Z"
+    },
+    "pure-linden-nvwf": {
+      "siteUrl": "https://pure-linden-nvwf.here.now/",
+      "claimToken": "69a4435e15a86f672cd810caf67209fb46cf450ec551946d232fa4db5d1b86be",
+      "claimUrl": "https://here.now/claim?slug=pure-linden-nvwf&token=69a4435e15a86f672cd810caf67209fb46cf450ec551946d232fa4db5d1b86be",
+      "expiresAt": "2026-03-12T18:08:41.348Z"
+    },
+    "crisp-aura-4pd8": {
+      "siteUrl": "https://crisp-aura-4pd8.here.now/",
+      "claimToken": "fc8c119040d97737b1d8e1b856e5f682a9a7c15cb181bc5f921f5329a7e8a9fa",
+      "claimUrl": "https://here.now/claim?slug=crisp-aura-4pd8&token=fc8c119040d97737b1d8e1b856e5f682a9a7c15cb181bc5f921f5329a7e8a9fa",
+      "expiresAt": "2026-03-12T18:11:36.724Z"
+    },
+    "silken-violet-zbfh": {
+      "siteUrl": "https://silken-violet-zbfh.here.now/",
+      "claimToken": "0cf4f693d0293ab2cbf37049993277d08e8c41c3e385c6529f7f38659c009d99",
+      "claimUrl": "https://here.now/claim?slug=silken-violet-zbfh&token=0cf4f693d0293ab2cbf37049993277d08e8c41c3e385c6529f7f38659c009d99",
+      "expiresAt": "2026-03-12T18:23:46.357Z"
+    },
+    "turbo-aura-jkcs": {
+      "siteUrl": "https://turbo-aura-jkcs.here.now/"
+    },
+    "tidal-rafter-kdba": {
+      "siteUrl": "https://tidal-rafter-kdba.here.now/",
+      "claimToken": "f3d4c4b3bbfea0b5521e54e4abd789ae7142b721a7ff31b190d58e0d30ba2c61",
+      "claimUrl": "https://here.now/claim?slug=tidal-rafter-kdba&token=f3d4c4b3bbfea0b5521e54e4abd789ae7142b721a7ff31b190d58e0d30ba2c61",
+      "expiresAt": "2026-03-12T20:54:26.497Z"
     }
   }
 }

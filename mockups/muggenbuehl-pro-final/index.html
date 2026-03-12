@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Restaurant Muggenbühl – Zürich</title>
+  <meta name="description" content="Restaurant Muggenbühl in Zürich: Speisekarte, Reservation, Öffnungszeiten, Events & Bankette, Galerie und Lage." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Startseite Restaurant Muggenbühl">
+        <img src="assets/Logo_Muggenbuehl.png" alt="Restaurant Muggenbühl" width="156" height="58" />
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Navigation öffnen">
+        Menü
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Hauptnavigation">
+        <a href="#hero">Hero</a>
+        <a href="#speisekarte">Speisekarte</a>
+        <a href="#reservation">Reservation</a>
+        <a href="#oeffnungszeiten">Öffnungszeiten</a>
+        <a href="#google-map">Google Map</a>
+        <a href="#events-bankette">Events/Bankette</a>
+        <a href="#galerie">Galerie</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="hero" class="hero" aria-label="Hero mit Gartenbild">
+      <img class="hero-image" src="assets/muggenbuehl-aussen.png" alt="Grosser Garten des Restaurant Muggenbühl" fetchpriority="high" />
+      <div class="hero-overlay"></div>
+      <div class="container hero-content reveal">
+        <p class="eyebrow">Restaurant Muggenbühl · Zürich</p>
+        <h1>Willkommen im Muggenbühl</h1>
+        <p>Schweizer Gastfreundschaft in ruhiger Lage – stilvoll, herzlich und zeitlos.</p>
+        <a class="btn btn-primary" href="#reservation">Jetzt reservieren</a>
+      </div>
+    </section>
+
+    <section id="speisekarte" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Speisekarte</p>
+          <h2>Unsere aktuellen Karten</h2>
+        </div>
+        <div class="cards two-col">
+          <article class="card reveal">
+            <img src="assets/restaurant.png" alt="Speisekarte Kalbs Cordon bleu" loading="lazy" />
+            <div class="card-body">
+              <h3>Kalbs Cordon bleu Februar 2026</h3>
+              <a href="assets/menu/Kalbs_Cordon_bleu_Februar_2026.pdf" target="_blank" rel="noopener">PDF öffnen</a>
+            </div>
+          </article>
+          <article class="card reveal">
+            <img src="assets/Screenshot_2.png" alt="Speisekarte Scan" loading="lazy" />
+            <div class="card-body">
+              <h3>Speisekarte Scan</h3>
+              <a href="assets/menu/Scan.pdf" target="_blank" rel="noopener">PDF öffnen</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reservation" class="section section-soft">
+      <div class="container split reveal">
+        <div>
+          <p class="eyebrow">Reservation</p>
+          <h2>Tisch reservieren</h2>
+          <p>Für Mittagessen, Abendessen und Gesellschaften. Wir freuen uns auf Ihre Anfrage.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="tel:+41444821145">T: 044 482 11 45</a>
+          <a class="btn btn-secondary" href="#google-map">Anfahrt ansehen</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="oeffnungszeiten" class="section">
+      <div class="container reveal">
+        <p class="eyebrow">Öffnungszeiten</p>
+        <h2>täglich geöffnet ab 9.00 Uhr</h2>
+      </div>
+    </section>
+
+    <section id="google-map" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Google Map</p>
+          <h2>Lage & Kontakt</h2>
+        </div>
+        <div class="cards two-col align-start">
+          <article class="card reveal contact-card">
+            <div class="card-body">
+              <h3>Kontakt</h3>
+              <p>Ernst Bachmann<br />Muggenbühlstrasse 15<br />8038 Zürich<br />T: 044 482 11 45<br />F: 044 482 84 54</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Muggenb%C3%BChlstrasse+15,+8038+Z%C3%BCrich" target="_blank" rel="noopener">In Google Maps öffnen</a>
+            </div>
+          </article>
+          <div class="map-wrap reveal">
+            <iframe title="Google Map Muggenbühl" loading="lazy" src="https://www.google.com/maps?q=Muggenb%C3%BChlstrasse+15,+8038+Z%C3%BCrich&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="events-bankette" class="section section-soft">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Events/Bankette</p>
+          <h2>Stilvoll feiern im Muggenbühl</h2>
+        </div>
+        <div class="cards three-col">
+          <article class="card reveal">
+            <img src="assets/events.png" alt="Bankettraum" loading="lazy" />
+            <div class="card-body">
+              <h3>Bankette</h3>
+              <p>Feiern mit persönlicher Betreuung und klassischem Ambiente.</p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <img src="assets/pavillion.png" alt="Pavillon im Grünen" loading="lazy" />
+            <div class="card-body">
+              <h3>Apéros & Empfänge</h3>
+              <p>Empfänge im Garten oder im Pavillon – elegant und unkompliziert.</p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <img src="assets/kegelbahn.png" alt="Kegelbahn" loading="lazy" />
+            <div class="card-body">
+              <h3>Gesellschaften</h3>
+              <p>Passende Räume für Firmen, Vereine und private Anlässe.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="galerie" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Galerie</p>
+          <h2>Impressionen</h2>
+        </div>
+        <div class="gallery reveal" aria-label="Galerie Restaurant Muggenbühl">
+          <img src="assets/muggenbuehl-aussen.png" alt="Gartenansicht" loading="lazy" />
+          <img src="assets/restaurant.png" alt="Restaurant innen" loading="lazy" />
+          <img src="assets/ueber-uns.png" alt="Stube" loading="lazy" />
+          <img src="assets/Screenshot_2.png" alt="Tischgedeck" loading="lazy" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Ernst Bachmann, Muggenbühlstrasse 15, 8038 Zürich, T: 044 482 11 45, F: 044 482 84 54</p>
+      <a href="#top">Nach oben</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

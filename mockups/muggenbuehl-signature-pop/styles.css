@@ -1,0 +1,16 @@
+*{box-sizing:border-box}body{margin:0;font-family:Manrope,sans-serif;background:#120f0d;color:#f5efe6}
+.topbar{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 22px;background:rgba(10,8,7,.6);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.12)}
+.logo{height:34px}.pill{padding:.5rem .9rem;border:1px solid rgba(255,255,255,.4);color:#f5efe6;text-decoration:none}
+.hero{min-height:100vh;position:relative;display:grid;align-items:end}.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(110deg,rgba(0,0,0,.7),rgba(0,0,0,.25) 55%,rgba(0,0,0,.65))}
+.hero-card{position:relative;z-index:1;max-width:760px;margin:0 0 8vh 6vw;padding:2rem;border:1px solid rgba(214,169,92,.45);background:rgba(18,15,13,.75);box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.kicker{letter-spacing:.18em;font-size:.72rem;color:#d6a95c}.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,6vw,4.8rem);line-height:1.02;margin:.3rem 0 1rem}
+.hero p{max-width:58ch;color:#e8dcc9}
+.actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}.btn{text-decoration:none;padding:.75rem 1rem;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem}
+.btn.gold{background:#d6a95c;color:#1a1410}.btn.ghost{border:1px solid rgba(255,255,255,.4);color:#f5efe6}
+.band{display:grid;grid-template-columns:1fr 1fr;gap:1rem;padding:5rem 5vw;background:linear-gradient(135deg,#2d1e17,#1a1410)}
+.band article{border:1px solid rgba(214,169,92,.35);padding:1.4rem}.band h2{font-family:'Playfair Display',serif;font-size:2rem;margin:.2rem 0}.band a{color:#d6a95c}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem;padding:2rem 5vw;background:#161210}.grid2 img{width:100%;aspect-ratio:16/10;object-fit:cover}.grid2 h3{font-family:'Playfair Display',serif;font-size:1.6rem}
+.cta{text-align:center;padding:4rem 1rem 5rem;background:#0f0c0a}.cta h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.5rem);margin:0}
+.cta p{color:#c9baa4}
+@media (max-width:900px){.band,.grid2{grid-template-columns:1fr}.hero-card{margin:0 1rem 2rem}}

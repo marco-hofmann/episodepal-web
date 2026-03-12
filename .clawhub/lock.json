@@ -8,6 +8,30 @@
     "tavily-search": {
       "version": "1.0.0",
       "installedAt": 1773047163834
+    },
+    "goplaces": {
+      "version": "1.0.0",
+      "installedAt": 1773048181266
+    },
+    "web": {
+      "version": "1.0.0",
+      "installedAt": 1773068381123
+    },
+    "superdesign": {
+      "version": "1.0.0",
+      "installedAt": 1773082210159
+    },
+    "bring": {
+      "version": "1.0.0",
+      "installedAt": 1773082634300
+    },
+    "ui-ux-design": {
+      "version": "1.0.0",
+      "installedAt": 1773093304996
+    },
+    "perplexity": {
+      "version": "1.0.0",
+      "installedAt": 1773263715319
     }
   }
 }
