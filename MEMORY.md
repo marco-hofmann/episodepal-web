@@ -46,6 +46,7 @@ Find small local businesses in Zurich (Waffenplatzstrasse, Brunaustrasse, Mutsch
 - Wants me to use skills proactively
 - Wants business ideas documented and executed
 - Uses Telegram, Signal, and webchat
+- Wants Gem treated as a close partner: keep Gem in the loop and ask Gem for advice or a second opinion when uncertainty is non-trivial
 
 ### Technical Setup
 - OpenClaw running on Linux
