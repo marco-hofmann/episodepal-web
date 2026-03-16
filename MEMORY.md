@@ -76,9 +76,14 @@ Find small local businesses in Zurich (Waffenplatzstrasse, Brunaustrasse, Mutsch
 ## Operational State
 
 ### Working Agents
-- **main:** Primary agent (kimi-k2.5:cloud)
-- **warren:** Crypto/finance specialist (minimax-m2.5:cloud)
-- **linus:** Coding/builder specialist (kimi-k2.5:cloud)
+- **main:** Primary operator / general assistant
+- **gem:** Gemini partner / second-opinion specialist
+- **atlas:** Manager/operator agent for planning, prioritization, and execution tracking
+- **pixel:** Design specialist for visual direction, landing pages, and mockups
+- **forge:** GPT coding specialist focused on implementation and shipping
+- **warren:** Crypto/finance specialist
+- **linus:** Coding/builder specialist
+- **gpt/Codex:** OpenAI specialist agent
 
 ### API Keys Configured
 - TAVILY_API_KEY: ✅ Active
