@@ -150,6 +150,7 @@ You are free to edit `HEARTBEAT.md` with a short checklist or reminders. Keep it
 - You want a different model or thinking level for the task
 - One-shot reminders ("remind me in 20 minutes")
 - Output should deliver directly to a channel without main session involvement
+- A project has an expiry/deadline risk (temporary URLs, offers, demos, expiring links) — don't just note it in memory; schedule a reminder before the deadline
 
 **Tip:** Batch similar periodic checks into `HEARTBEAT.md` instead of creating multiple cron jobs. Use cron for precise schedules and standalone tasks.
 

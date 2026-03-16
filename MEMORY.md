@@ -52,6 +52,7 @@ Find small local businesses in Zurich (Waffenplatzstrasse, Brunaustrasse, Mutsch
 - Agents: main, warren (crypto), linus (coding)
 - Preferred models: kimi-k2.5:cloud, minimax-m2.5:cloud
 - Skills: bring, goplaces, tavily-search, perplexity, web, ui-ux-design, superdesign
+- Prefer GitHub-backed coding by default: use repos, commits, and pushes rather than keeping work only local
 
 ---
 
@@ -67,6 +68,7 @@ Find small local businesses in Zurich (Waffenplatzstrasse, Brunaustrasse, Mutsch
 - Use NO_REPLY for casual chatter
 - Use emoji reactions where appropriate
 - Don't dominate conversations
+- **Validated pattern** (Mar 11-13): NO_REPLY in classifieds traffic preserves trust and avoids noise
 
 ---
 
@@ -105,4 +107,45 @@ Find small local businesses in Zurich (Waffenplatzstrasse, Brunaustrasse, Mutsch
 
 ---
 
-*Last Updated: 2026-03-12*
+### GitHub-First Workflow (Active)
+**Date:** 2026-03-15
+**Policy:** All coding work should be GitHub-backed by default
+
+- Prefer repos/commits/pushes over purely local changes
+- Create repositories for projects that will last more than a day
+- Document setup in project READMEs
+
+---
+
+## Project Status
+
+### LokalDigital (Stalled — Mockups Expired)
+**Date:** 2026-03-13 launched, 2026-03-14 expired
+**Status:** Needs recovery action
+
+**What happened:**
+- 9 professional mockups created for Zurich businesses without websites
+- All expired 2026-03-14 at ~10:00 UTC (24h here.now limit)
+- Outreach never happened before expiry
+
+**Recovery Options:**
+1. Re-publish mockups (requires re-running here.now)
+2. Pivot to different approach (PDF mockups, screenshots, etc.)
+3. Archive project and document lessons
+
+**Files:**
+- Pipeline: `/lokaldigital/pipeline.md`
+- Leads: `/lokaldigital/leads_export.csv`
+
+---
+
+## Operational Patterns
+
+### Expiring Resource Tracking
+**Rule:** Track all time-sensitive resources (here.now URLs, cron outputs, temporary files)
+**Method:** Check during heartbeats, escalate before expiry
+**Failure:** LokalDigital mockups expired without warning — don't repeat
+
+---
+
+*Last Updated: 2026-03-16*

@@ -27,6 +27,35 @@ After any policy-sensitive, multi-step, or ambiguous interaction, log a short `C
 
 ---
 
+## [LRN-20260316-001] best_practice
+
+**Logged**: 2026-03-16T07:18:00Z
+**Priority**: high
+**Status**: promoted
+**Area**: docs
+
+### Summary
+When work has a real expiry or deadline, convert it into a cron reminder immediately instead of relying on memory notes or heartbeat checks.
+
+### Details
+The LokalDigital mockups expired even though the expiry risk was known. The failure was not awareness; it was lack of a concrete timed trigger. Memory files and heartbeat intentions are too weak for precise, deadline-bound follow-through. The durable fix is to treat expiring URLs, temporary demos, and similar deadlines as cron-worthy by default.
+
+### Suggested Action
+For any temporary link, demo, offer, or deadline-sensitive project asset, create a reminder before expiry at the moment the risk is discovered.
+
+### Metadata
+- Source: conversation
+- Related Files: AGENTS.md, MEMORY.md, memory/2026-03-16.md
+- Tags: deadlines, cron, follow-through, projects
+- See Also: LRN-20260312-001
+- Pattern-Key: deadlines.schedule_real_reminders
+- Recurrence-Count: 1
+- First-Seen: 2026-03-16
+- Last-Seen: 2026-03-16
+- Promoted: AGENTS.md
+
+---
+
 ## [LRN-20260312-002] best_practice
 
 **Logged**: 2026-03-12T15:10:30Z
