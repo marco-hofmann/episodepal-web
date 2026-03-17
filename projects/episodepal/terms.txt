@@ -1,0 +1,161 @@
+Terms of Service
+
+Last updated: March 14, 2026
+
+1. Agreement Overview
+
+By accessing or using EpisodePal, you agree to be bound by these Terms of Service (“Terms”). Please read them carefully. If you do not agree to these Terms, you may not use the service.
+
+2. Description of Service
+
+EpisodePal is a TV show tracking application that allows users to:
+	•	Track TV shows and episodes they have watched
+	•	Discover new shows and episodes
+	•	Receive notifications about episode releases
+	•	Sync watchlists across multiple devices
+	•	View statistics about their viewing habits
+
+We may update, modify, or discontinue features of the service at any time.
+
+⸻
+
+3. Account Terms
+
+To use EpisodePal, you must:
+	•	Be at least 16 years old, or have parental consent where required by applicable law
+	•	Provide accurate and complete registration information
+	•	Maintain the security of your account credentials
+	•	Be responsible for all activity that occurs under your account
+
+3.1 Account Security
+
+You are responsible for maintaining the confidentiality of your account password and login credentials. You must notify us immediately if you suspect unauthorized access to your account.
+
+⸻
+
+4. Acceptable Use
+
+You agree not to:
+	•	Use the service for any illegal purpose
+	•	Attempt to gain unauthorized access to any part of the service
+	•	Interfere with or disrupt the service, servers, or networks
+	•	Use automated systems or scripts to access the service without permission
+	•	Upload viruses, malware, or malicious code
+	•	Harvest or collect user data without consent
+
+We reserve the right to suspend or terminate accounts that violate these rules.
+
+⸻
+
+5. Content and Data
+
+5.1 Your Content
+
+You retain ownership of the data you provide to EpisodePal, including your watchlists, ratings, and preferences.
+
+By using EpisodePal, you grant us a limited license to store, process, and synchronize this data in order to provide the service.
+
+5.2 Third-Party Content
+
+EpisodePal uses third-party data sources to provide information about TV shows, including titles, descriptions, artwork, and air dates.
+
+We do not guarantee the accuracy, completeness, or availability of this information.
+
+5.3 Third-Party Services
+
+EpisodePal may rely on third-party APIs and services to provide show metadata and other functionality. These services operate under their own terms and policies, and we are not responsible for their content or availability.
+
+⸻
+
+6. Service Availability
+
+We strive to maintain high service availability. However:
+	•	The service may be unavailable due to maintenance or updates
+	•	Features may change, be modified, or be discontinued
+	•	We do not guarantee uninterrupted or error-free operation
+
+⸻
+
+7. Intellectual Property
+
+EpisodePal, including its software, design, branding, and content created by us, is protected by copyright, trademark, and other intellectual property laws.
+
+You may not copy, reproduce, modify, distribute, or create derivative works from our software or service without prior written permission.
+
+⸻
+
+8. Termination
+
+We may suspend or terminate your account if you:
+	•	Violate these Terms
+	•	Engage in fraudulent or abusive behavior
+	•	Infringe upon the rights of others
+
+You may delete your account at any time. Upon termination, your access to the service will cease.
+
+When an account is deleted, associated personal data will be deleted or anonymized within a reasonable period, unless we are legally required to retain certain information.
+
+⸻
+
+9. Disclaimer of Warranties
+
+THE SERVICE IS PROVIDED “AS IS” AND “AS AVAILABLE” WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS OR IMPLIED.
+
+WE DO NOT WARRANT THAT:
+	•	THE SERVICE WILL BE UNINTERRUPTED
+	•	THE SERVICE WILL BE ERROR-FREE
+	•	THE SERVICE WILL BE COMPLETELY SECURE
+
+YOUR USE OF THE SERVICE IS AT YOUR OWN RISK.
+
+⸻
+
+10. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, EPISODEPAL SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING FROM YOUR USE OF THE SERVICE.
+
+NOTHING IN THESE TERMS SHALL EXCLUDE LIABILITY FOR:
+	•	INTENTIONAL MISCONDUCT
+	•	GROSS NEGLIGENCE
+	•	ANY LIABILITY THAT CANNOT BE EXCLUDED UNDER APPLICABLE LAW
+
+⸻
+
+11. Force Majeure
+
+We are not responsible for delays or failures in performance caused by events beyond our reasonable control, including but not limited to:
+	•	Natural disasters
+	•	Internet outages
+	•	Infrastructure failures
+	•	Government actions
+	•	Third-party service disruptions
+
+⸻
+
+12. Changes to These Terms
+
+We may update or modify these Terms from time to time. When significant changes are made, we will provide notice through the service or by other reasonable means.
+
+Continued use of the service after changes take effect constitutes acceptance of the updated Terms.
+
+⸻
+
+13. Privacy
+
+Your privacy is important to us. Our collection and use of personal data is governed by our Privacy Policy, which explains how we collect, use, and protect your information.
+
+⸻
+
+14. Governing Law
+
+These Terms are governed by the laws of Switzerland, without regard to conflict-of-law principles.
+
+Any disputes arising from or relating to these Terms or the use of EpisodePal shall be resolved in the courts of Zurich, Switzerland.
+
+⸻
+
+15. Contact
+
+If you have questions about these Terms, you can contact us at:
+
+legal@episodepal.app

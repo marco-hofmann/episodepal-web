@@ -1,0 +1,203 @@
+Privacy Policy
+
+Last updated: March 14, 2026
+
+1. Overview
+
+EpisodePal is designed with privacy in mind. We collect only the information necessary to provide the service, store it securely, and do not sell your personal data.
+
+This Privacy Policy explains how we collect, use, store, and protect your information when you use the EpisodePal application and related services.
+
+By using EpisodePal, you agree to the collection and use of information in accordance with this policy.
+
+⸻
+
+2. Data Controller
+
+The data controller responsible for the processing of personal data in connection with EpisodePal is:
+
+EpisodePal
+Zurich, Switzerland
+privacy@episodepal.app
+
+⸻
+
+3. Information We Collect
+
+3.1 Information You Provide
+
+Account Information
+
+When you create an account, we collect:
+	•	your email address
+	•	a securely stored password hash
+
+Watchlist Data
+
+Information you add to the service, including:
+	•	TV shows and episodes you track
+	•	watch progress
+	•	personal ratings or preferences
+
+Preferences
+	•	app settings
+	•	notification preferences
+	•	display preferences
+
+⸻
+
+3.2 Information Collected Automatically
+
+Device Information
+
+To ensure compatibility and improve performance, we may collect limited technical information such as:
+	•	device type
+	•	operating system version
+	•	app version
+
+Usage Data
+
+Anonymous or aggregated analytics data about how features are used within the app.
+
+Crash Logs
+
+Technical diagnostic data generated if the app crashes or experiences errors.
+
+⸻
+
+4. How We Use Your Information
+
+We use collected information to:
+	•	provide and maintain the EpisodePal service
+	•	sync watchlists across devices
+	•	send episode release notifications (if enabled)
+	•	improve application functionality and user experience
+	•	diagnose technical problems and fix bugs
+	•	provide customer support
+
+We do not sell or rent your personal data to third parties.
+
+⸻
+
+5. Legal Basis for Processing (EU / Switzerland)
+
+If you are located in the European Economic Area (EEA) or Switzerland, we process your personal data based on the following legal grounds:
+	•	contractual necessity – to provide the EpisodePal service
+	•	legitimate interests – to improve service reliability and functionality
+	•	user consent – for optional features such as notifications or analytics
+
+You may withdraw consent for optional features at any time through the app settings.
+
+⸻
+
+6. Data Storage and Security
+
+6.1 Security Measures
+
+We take reasonable technical and organizational measures to protect your data, including:
+	•	encryption in transit using TLS 1.3
+	•	encryption at rest using AES-256
+	•	secure authentication and authorization systems
+	•	regular security updates and monitoring
+
+Despite these safeguards, no system can guarantee absolute security.
+
+⸻
+
+6.2 Data Retention
+
+We retain personal data only as long as necessary to provide the service.
+
+If you delete your account:
+	•	your personal data will be deleted or anonymized within 30 days, unless retention is required by law.
+
+⸻
+
+7. Third-Party Services
+
+EpisodePal relies on certain third-party services to operate.
+
+These may include:
+
+Cloud Infrastructure
+
+Used for secure data storage and syncing between devices.
+
+TV Show Metadata Providers
+
+Used to retrieve show titles, descriptions, posters, and air dates.
+
+Analytics Services
+
+Used to collect anonymous usage statistics to improve the app.
+Where possible, analytics features can be disabled within the app settings.
+
+In-App Purchases
+
+EpisodePal offers optional in-app purchases. Payment processing and subscription management are handled by RevenueCat.
+
+When you make a purchase through the app:
+	•	transaction information may be processed by RevenueCat
+	•	payment processing is handled by the platform provider, such as the Apple App Store or Google Play
+	•	EpisodePal does not receive or store full payment details such as credit card numbers
+
+RevenueCat may process limited information necessary to manage subscriptions, such as:
+	•	purchase identifiers
+	•	subscription status
+	•	device or app identifiers
+
+RevenueCat processes this information on our behalf to provide subscription management services.
+
+For more information, please refer to the RevenueCat Privacy Policy:
+https://www.revenuecat.com/privacy
+
+⸻
+
+8. International Data Transfers
+
+Your information may be processed or stored in countries outside your country of residence.
+
+When this occurs, we take reasonable steps to ensure that appropriate safeguards are in place to protect your personal data in accordance with applicable privacy laws.
+
+⸻
+
+9. Your Rights
+
+Depending on your location, you may have the following rights regarding your personal data:
+	•	Access – request a copy of your personal data
+	•	Correction – update or correct inaccurate information
+	•	Deletion – request deletion of your personal data
+	•	Data Portability – export your watchlist data
+	•	Restriction or Objection – limit certain types of processing
+
+You may exercise these rights by contacting us using the details provided below.
+
+⸻
+
+10. Children’s Privacy
+
+EpisodePal is not intended for children under the age of 13.
+
+We do not knowingly collect personal information from children under 13. If we become aware that such information has been collected, we will take steps to delete it promptly.
+
+If you believe that a child has provided us with personal data, please contact us.
+
+⸻
+
+11. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time.
+
+When changes are made:
+	•	the Last updated date will be revised
+	•	significant changes may be communicated within the app
+
+Your continued use of EpisodePal after updates indicates acceptance of the revised policy.
+
+⸻
+
+12. Contact Us
+
+If you have questions about this Privacy Policy or how your data is handled, you can contact us at:
+
+privacy@episodepal.app

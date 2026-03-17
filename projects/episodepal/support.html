@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - EpisodePal</title>
+    <meta name="description" content="EpisodePal support page for account help, bug reports, feature requests, and general questions.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #080914;
+            --card: rgba(255,255,255,0.05);
+            --border: rgba(255,255,255,0.11);
+            --text: #f8faff;
+            --text-muted: rgba(248,250,255,0.72);
+            --primary: #7c82ff;
+            --accent: #ff6db2;
+            --gradient: linear-gradient(135deg, #7c82ff 0%, #9c6bff 45%, #ff6db2 100%);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            background:
+                radial-gradient(circle at top right, rgba(124,130,255,0.16), transparent 30%),
+                radial-gradient(circle at left bottom, rgba(255,109,178,0.12), transparent 28%),
+                var(--bg);
+            line-height: 1.7;
+            min-height: 100vh;
+            padding: 1.5rem;
+        }
+
+        a { color: #cbd2ff; }
+
+        .shell {
+            max-width: 1080px;
+            margin: 0 auto;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem 0 2rem;
+        }
+
+        .logo {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.7rem;
+            font-weight: 700;
+            text-decoration: none;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-link {
+            color: var(--text-muted);
+            text-decoration: none;
+            border: 1px solid var(--border);
+            padding: 0.8rem 1.1rem;
+            border-radius: 999px;
+            background: rgba(255,255,255,0.04);
+        }
+
+        .hero,
+        .grid-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 28px;
+            backdrop-filter: blur(16px);
+        }
+
+        .hero {
+            padding: 2.2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .eyebrow {
+            display: inline-block;
+            font-size: 0.82rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 0.9rem;
+        }
+
+        h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(2.3rem, 5vw, 4rem);
+            line-height: 1.05;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            color: var(--text-muted);
+            max-width: 44rem;
+            font-size: 1.05rem;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.9rem;
+            margin-top: 1.5rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            text-decoration: none;
+            padding: 0.95rem 1.2rem;
+            border-radius: 999px;
+            font-weight: 600;
+        }
+
+        .btn-primary {
+            background: var(--gradient);
+            color: white;
+        }
+
+        .btn-secondary {
+            border: 1px solid var(--border);
+            background: rgba(255,255,255,0.04);
+            color: var(--text);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .grid-card {
+            padding: 1.4rem;
+        }
+
+        .grid-card h2 {
+            font-size: 1.1rem;
+            margin-bottom: 0.55rem;
+        }
+
+        .grid-card p,
+        .grid-card li {
+            color: var(--text-muted);
+        }
+
+        .grid-card ul {
+            padding-left: 1.1rem;
+            margin-top: 0.75rem;
+        }
+
+        .contact-box {
+            padding: 1.5rem;
+            border-radius: 24px;
+            background: linear-gradient(135deg, rgba(124,130,255,0.14), rgba(255,109,178,0.10));
+            border: 1px solid var(--border);
+        }
+
+        .contact-box h2 {
+            margin-bottom: 0.6rem;
+        }
+
+        .contact-box p {
+            color: var(--text-muted);
+            margin-bottom: 0.75rem;
+        }
+
+        .contact-box a {
+            font-weight: 600;
+        }
+
+        .mini-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .mini-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+        }
+
+        .mini-links a:hover {
+            color: var(--text);
+            text-decoration: underline;
+        }
+
+        @media (max-width: 900px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 640px) {
+            body { padding: 1rem; }
+            nav {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .nav-link,
+            .btn {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="shell">
+        <nav>
+            <a href="index.html" class="logo">EpisodePal</a>
+            <a href="index.html" class="nav-link">← Back to home</a>
+        </nav>
+
+        <section class="hero">
+            <span class="eyebrow">Support URL</span>
+            <h1>Need help with EpisodePal?</h1>
+            <p>If you have trouble with your account, found a bug, want to request a feature, or just need a human to look at something, this is the right place.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="mailto:support@episodepal.app">Email support</a>
+                <a class="btn btn-secondary" href="mailto:feedback@episodepal.app">Send feedback</a>
+            </div>
+        </section>
+
+        <section class="grid">
+            <article class="grid-card">
+                <h2>Account help</h2>
+                <p>Contact support if you need help with:</p>
+                <ul>
+                    <li>sign-in problems</li>
+                    <li>account access issues</li>
+                    <li>sync problems across devices</li>
+                    <li>unexpected app behavior</li>
+                </ul>
+            </article>
+            <article class="grid-card">
+                <h2>Bug reports</h2>
+                <p>When reporting a bug, include:</p>
+                <ul>
+                    <li>device model</li>
+                    <li>OS version</li>
+                    <li>app version</li>
+                    <li>what happened and how to reproduce it</li>
+                </ul>
+            </article>
+            <article class="grid-card">
+                <h2>Feature requests</h2>
+                <p>Want EpisodePal to do something smarter? Send ideas for:</p>
+                <ul>
+                    <li>watchlist improvements</li>
+                    <li>notification controls</li>
+                    <li>discovery features</li>
+                    <li>interface and usability tweaks</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="contact-box">
+            <h2>Contact</h2>
+            <p>Support: <a href="mailto:support@episodepal.app">support@episodepal.app</a></p>
+            <p>Feedback: <a href="mailto:feedback@episodepal.app">feedback@episodepal.app</a></p>
+            <p>We’ll use reasonable efforts to respond as quickly as possible.</p>
+            <div class="mini-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="eula.html">EULA</a>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

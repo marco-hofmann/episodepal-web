@@ -1,0 +1,155 @@
+End-User License Agreement (EULA)
+
+Last updated: March 14, 2026
+
+This End-User License Agreement (“Agreement”) is a legal agreement between you (“User”, “you”) and EpisodePal (“we”, “our”, or “us”) governing your use of the EpisodePal mobile application and related software (the “App”).
+
+By downloading, installing, or using the App, you agree to be bound by this Agreement. If you do not agree to this Agreement, do not install or use the App.
+
+⸻
+
+1. License Grant
+
+Subject to this Agreement, EpisodePal grants you a limited, non-exclusive, non-transferable, revocable license to download, install, and use the App on devices that you own or control.
+
+The App is licensed to you for personal, non-commercial use only.
+
+This license does not grant you ownership of the App or any intellectual property contained within it.
+
+⸻
+
+2. Ownership
+
+The App, including its code, design, branding, trademarks, and all related intellectual property rights, is owned by EpisodePal and protected by copyright and other intellectual property laws.
+
+Except for the license granted in this Agreement, no rights are granted to you.
+
+⸻
+
+3. Restrictions
+
+You agree that you will not:
+	•	Copy, modify, or create derivative works of the App
+	•	Reverse engineer, decompile, disassemble, or attempt to extract the source code of the App
+	•	Remove copyright, trademark, or proprietary notices
+	•	Distribute, sublicense, rent, lease, lend, or sell the App
+	•	Use the App in any way that violates applicable laws or regulations
+
+⸻
+
+4. Prohibited Uses
+
+You may not use the App or service in a way that:
+	•	Uses automated systems such as bots, scrapers, or scripts to access the service without permission
+	•	Attempts to probe, scan, or test vulnerabilities in the service
+	•	Attempts to bypass authentication mechanisms, security measures, or usage limits
+	•	Interferes with or disrupts the operation of the service or its infrastructure
+	•	Collects, harvests, or extracts data from the service for commercial purposes without permission
+
+We reserve the right to restrict, suspend, or terminate access if such activity is detected.
+
+⸻
+
+5. Usage Limits
+
+To maintain system stability and fair usage, EpisodePal may implement technical usage limits, including request limits, rate limits, or other restrictions.
+
+We reserve the right to enforce these limits and restrict access if necessary to protect the service.
+
+⸻
+
+6. Updates
+
+We may periodically provide updates, bug fixes, or improvements to the App.
+
+These updates may be installed automatically or made available through the platform from which you downloaded the App.
+
+Some updates may be required to continue using the App.
+
+⸻
+
+7. Third-Party Services
+
+The App may rely on third-party services or APIs to provide functionality such as TV show metadata, infrastructure services, or analytics.
+
+These third-party services operate under their own terms and privacy policies, and EpisodePal is not responsible for their content, operation, or availability.
+
+⸻
+
+8. Termination
+
+This license remains effective until terminated.
+
+We may suspend or terminate your license if you violate this Agreement.
+
+Upon termination:
+	•	Your right to use the App will immediately cease
+	•	You must remove the App from your devices
+
+⸻
+
+9. Disclaimer of Warranties
+
+THE APP IS PROVIDED “AS IS” AND “AS AVAILABLE” WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS OR IMPLIED.
+
+WE DO NOT GUARANTEE THAT:
+	•	THE APP WILL BE AVAILABLE AT ALL TIMES
+	•	THE APP WILL OPERATE WITHOUT INTERRUPTION
+	•	THE APP WILL BE ERROR-FREE OR SECURE
+
+YOUR USE OF THE APP IS AT YOUR OWN RISK.
+
+⸻
+
+10. Data Loss Disclaimer
+
+While we strive to protect user data and maintain reliable service operation, EpisodePal does not guarantee that data stored within the service will never be lost, corrupted, or unavailable.
+
+Users are responsible for maintaining their own backups of important information where appropriate.
+
+⸻
+
+11. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, EPISODEPAL SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING FROM YOUR USE OF THE APP.
+
+NOTHING IN THIS AGREEMENT SHALL EXCLUDE LIABILITY FOR:
+	•	INTENTIONAL MISCONDUCT
+	•	GROSS NEGLIGENCE
+	•	ANY LIABILITY THAT CANNOT BE EXCLUDED UNDER APPLICABLE LAW
+
+⸻
+
+12. App Store Terms
+
+If you downloaded the App from the Apple App Store, the following terms apply:
+	•	This Agreement is between you and EpisodePal, not Apple Inc.
+	•	Apple is not responsible for the App or its content
+	•	Apple has no obligation to provide maintenance or support services for the App
+	•	Apple is a third-party beneficiary of this Agreement and may enforce its terms
+
+⸻
+
+13. Changes to This Agreement
+
+We may update this Agreement from time to time.
+
+When updates occur, the Last updated date will be revised.
+
+Continued use of the App after changes take effect constitutes acceptance of the updated Agreement.
+
+⸻
+
+14. Governing Law
+
+This Agreement is governed by the laws of Switzerland, without regard to conflict-of-law principles.
+
+Any disputes arising from this Agreement shall be resolved in the courts of Zurich, Switzerland.
+
+⸻
+
+15. Contact
+
+If you have questions about this Agreement, please contact:
+
+legal@episodepal.app
