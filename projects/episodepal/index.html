@@ -621,15 +621,6 @@
       transform: translateY(0);
     }
 
-    .explorer-caption {
-      display: flex;
-      justify-content: space-between;
-      gap: 1rem;
-      margin-top: 1rem;
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
     .support-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -845,7 +836,6 @@
       .explorer-image {
         inset: 0.7rem;
       }
-      .explorer-caption,
       .trust-row {
         grid-template-columns: 1fr;
         display: grid;
@@ -920,19 +910,16 @@
               <figure>
                 <img src="images/episode_pal_store_final_2.png" alt="EpisodePal episode tracking screen.">
               </figure>
-              <figcaption><span>Episode tracking</span><span>Progress, episode by episode</span></figcaption>
             </article>
             <article class="rail-card tall">
               <figure>
                 <img src="images/episode_pal_store_final_3.png" alt="EpisodePal show details screen.">
               </figure>
-              <figcaption><span>Show details</span><span>Everything in context</span></figcaption>
             </article>
             <article class="rail-card">
               <figure>
                 <img src="images/episode_pal_store_final_4.png" alt="EpisodePal watchlist screen.">
               </figure>
-              <figcaption><span>Watchlist</span><span>What to start next</span></figcaption>
             </article>
           </div>
         </div>
@@ -1084,10 +1071,6 @@
                 <div class="explorer-image"><img src="images/episode_pal_store_final_4.png" alt="EpisodePal watchlist screen."></div>
                 <div class="explorer-image"><img src="images/episode_pal_store_final_5.png" alt="EpisodePal statistics and settings screen."></div>
               </div>
-              <div class="explorer-caption">
-                <span id="explorerTitle">My Series — your watchlist and next episodes at a glance.</span>
-                <span id="explorerMeta">Focused, readable, and built for repeat use.</span>
-              </div>
             </div>
           </div>
         </div>
@@ -1208,8 +1191,6 @@
     const revealEls = document.querySelectorAll('.reveal');
     const explorerButtons = document.querySelectorAll('.explorer-button');
     const explorerImages = document.querySelectorAll('.explorer-image');
-    const explorerTitle = document.getElementById('explorerTitle');
-    const explorerMeta = document.getElementById('explorerMeta');
 
     const explorerContent = [
       {
@@ -1249,8 +1230,6 @@
         image.classList.toggle('active', i === index);
       });
 
-      explorerTitle.textContent = explorerContent[index].title;
-      explorerMeta.textContent = explorerContent[index].meta;
     }
 
     explorerButtons.forEach((button, index) => {
