@@ -336,6 +336,21 @@
       z-index: 2;
     }
 
+    .poster-inner img,
+    .rail-card figure img,
+    .chapter-media-inner img,
+    .explorer-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 28%;
+      display: block;
+      position: relative;
+      z-index: 1;
+      transform: scale(1.14);
+      transform-origin: center top;
+    }
+
     .poster-caption,
     .annotation {
       color: var(--muted);
@@ -627,13 +642,6 @@
       overflow: hidden;
     }
 
-    .poster-inner img,
-    .rail-card figure img,
-    .chapter-media-inner img,
-    .explorer-image img {
-      position: relative;
-      z-index: 1;
-    }
 
     .explorer-image {
       position: absolute;
