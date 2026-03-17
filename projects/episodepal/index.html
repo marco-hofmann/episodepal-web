@@ -1,942 +1,1263 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EpisodePal - Your TV Episode Companion</title>
-    <meta name="description" content="Track, discover, and organize your TV shows with EpisodePal. A cleaner, smarter way to stay on top of every episode.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg: #080914;
-            --bg-elevated: rgba(255,255,255,0.05);
-            --bg-glass: rgba(255,255,255,0.08);
-            --card: rgba(255,255,255,0.04);
-            --border: rgba(255,255,255,0.11);
-            --text: #f8faff;
-            --text-muted: rgba(248,250,255,0.72);
-            --text-dim: rgba(248,250,255,0.45);
-            --primary: #7c82ff;
-            --primary-2: #9c6bff;
-            --accent: #ff6db2;
-            --accent-2: #ff9365;
-            --success: #31d0aa;
-            --shadow: 0 30px 80px rgba(0,0,0,0.45);
-            --gradient-main: linear-gradient(135deg, #7c82ff 0%, #9c6bff 45%, #ff6db2 100%);
-            --gradient-soft: linear-gradient(180deg, rgba(124,130,255,0.10), rgba(255,109,178,0.04));
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-            background:
-                radial-gradient(circle at top left, rgba(124,130,255,0.18), transparent 35%),
-                radial-gradient(circle at 85% 15%, rgba(255,109,178,0.16), transparent 28%),
-                radial-gradient(circle at 20% 80%, rgba(49,208,170,0.10), transparent 25%),
-                var(--bg);
-            color: var(--text);
-            line-height: 1.6;
-            overflow-x: hidden;
-        }
-
-        a { color: inherit; }
-
-        .bg-mesh,
-        .bg-glow {
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        .bg-mesh {
-            background-image:
-                linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
-            background-size: 120px 120px;
-            mask-image: radial-gradient(circle at center, black 30%, transparent 85%);
-            opacity: 0.25;
-        }
-
-        .bg-glow::before,
-        .bg-glow::after {
-            content: "";
-            position: absolute;
-            width: 36rem;
-            height: 36rem;
-            border-radius: 50%;
-            filter: blur(120px);
-            opacity: 0.16;
-        }
-
-        .bg-glow::before {
-            background: #7c82ff;
-            top: -8rem;
-            right: -10rem;
-        }
-
-        .bg-glow::after {
-            background: #ff6db2;
-            bottom: -10rem;
-            left: -12rem;
-        }
-
-        nav {
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            padding: 1rem 1.5rem;
-            background: rgba(8,9,20,0.7);
-            backdrop-filter: blur(18px);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .nav-container,
-        .hero-container,
-        .section-shell,
-        .footer-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            position: relative;
-            z-index: 1;
-        }
-
-        .nav-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .logo {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.7rem;
-            font-weight: 700;
-            text-decoration: none;
-            background: var(--gradient-main);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .nav-links {
-            display: flex;
-            align-items: center;
-            gap: 1.25rem;
-            flex-wrap: wrap;
-            justify-content: flex-end;
-        }
-
-        .nav-links a {
-            color: var(--text-muted);
-            text-decoration: none;
-            font-size: 0.95rem;
-            font-weight: 500;
-            transition: 0.25s ease;
-        }
-
-        .nav-links a:hover {
-            color: var(--text);
-        }
-
-        .nav-cta,
-        .btn-primary,
-        .btn-secondary,
-        .support-chip {
-            border-radius: 999px;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.65rem;
-            text-decoration: none;
-            transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, border-color 0.25s ease;
-        }
-
-        .nav-cta,
-        .btn-primary {
-            background: var(--gradient-main);
-            color: white;
-            box-shadow: 0 18px 45px rgba(124,130,255,0.28);
-        }
-
-        .nav-cta {
-            padding: 0.8rem 1.35rem;
-            font-size: 0.92rem;
-            font-weight: 600;
-        }
-
-        .btn-primary,
-        .btn-secondary {
-            padding: 1rem 1.5rem;
-            font-weight: 600;
-        }
-
-        .btn-primary:hover,
-        .nav-cta:hover,
-        .support-chip:hover {
-            transform: translateY(-2px);
-        }
-
-        .btn-secondary,
-        .support-chip {
-            background: rgba(255,255,255,0.04);
-            color: var(--text);
-            border: 1px solid var(--border);
-            backdrop-filter: blur(12px);
-        }
-
-        .btn-secondary:hover {
-            background: rgba(255,255,255,0.08);
-            border-color: rgba(124,130,255,0.35);
-            transform: translateY(-2px);
-        }
-
-        .hero {
-            padding: 4rem 1.5rem 3rem;
-            position: relative;
-            z-index: 1;
-        }
-
-        .hero-container {
-            display: grid;
-            grid-template-columns: 1.05fr 0.95fr;
-            gap: 3rem;
-            align-items: center;
-        }
-
-        .eyebrow {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            padding: 0.5rem 0.85rem;
-            margin-bottom: 1.25rem;
-            border-radius: 999px;
-            background: rgba(255,255,255,0.06);
-            border: 1px solid var(--border);
-            color: var(--text-muted);
-            font-size: 0.85rem;
-        }
-
-        .eyebrow strong {
-            color: white;
-            font-weight: 700;
-        }
-
-        h1 {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: clamp(3rem, 6vw, 5.4rem);
-            line-height: 0.98;
-            letter-spacing: -0.04em;
-            margin-bottom: 1.25rem;
-            max-width: 9ch;
-        }
-
-        h1 .accent {
-            background: linear-gradient(135deg, #ff9f6d 0%, #ff6db2 55%, #a58bff 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .hero-description {
-            max-width: 38rem;
-            color: var(--text-muted);
-            font-size: 1.12rem;
-            line-height: 1.8;
-            margin-bottom: 1.75rem;
-        }
-
-        .hero-buttons {
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-            margin-bottom: 1.5rem;
-        }
-
-        .hero-meta {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.9rem;
-        }
-
-        .meta-pill {
-            padding: 0.8rem 1rem;
-            border-radius: 18px;
-            background: rgba(255,255,255,0.04);
-            border: 1px solid var(--border);
-            color: var(--text-muted);
-            font-size: 0.95rem;
-        }
-
-        .meta-pill strong {
-            color: white;
-        }
-
-        .hero-visual {
-            position: relative;
-        }
-
-        .visual-panel {
-            position: relative;
-            padding: 1.1rem;
-            border-radius: 34px;
-            background: linear-gradient(180deg, rgba(255,255,255,0.10), rgba(255,255,255,0.03));
-            border: 1px solid rgba(255,255,255,0.12);
-            box-shadow: var(--shadow);
-        }
-
-        .phone-mockup {
-            border-radius: 28px;
-            overflow: hidden;
-            background: #121526;
-            box-shadow: inset 0 0 0 1px rgba(255,255,255,0.05);
-        }
-
-        .phone-mockup img {
-            width: 100%;
-            display: block;
-        }
-
-        .floating-card {
-            position: absolute;
-            min-width: 190px;
-            padding: 1rem 1.1rem;
-            border-radius: 20px;
-            background: rgba(8,9,20,0.78);
-            border: 1px solid rgba(255,255,255,0.12);
-            backdrop-filter: blur(16px);
-            box-shadow: 0 18px 40px rgba(0,0,0,0.35);
-        }
-
-        .floating-card small {
-            display: block;
-            color: var(--text-dim);
-            margin-bottom: 0.3rem;
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-        }
-
-        .floating-card strong {
-            font-size: 1.05rem;
-        }
-
-        .card-1 { top: 8%; right: -4%; }
-        .card-2 { bottom: 9%; left: -8%; }
-
-        .section {
-            padding: 2rem 1.5rem 5rem;
-            position: relative;
-            z-index: 1;
-        }
-
-        .section-shell {
-            background: var(--gradient-soft);
-            border: 1px solid var(--border);
-            border-radius: 32px;
-            padding: 2rem;
-        }
-
-        .section-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: end;
-            gap: 1rem;
-            margin-bottom: 2rem;
-            flex-wrap: wrap;
-        }
-
-        .section-header h2 {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: clamp(2rem, 4vw, 3rem);
-            margin-bottom: 0.5rem;
-        }
-
-        .section-header p {
-            color: var(--text-muted);
-            max-width: 40rem;
-        }
-
-        .badge {
-            padding: 0.45rem 0.85rem;
-            border-radius: 999px;
-            background: rgba(255,255,255,0.06);
-            border: 1px solid var(--border);
-            color: var(--text-muted);
-            font-size: 0.85rem;
-        }
-
-        .features-grid,
-        .trust-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 1.2rem;
-        }
-
-        .feature-card,
-        .trust-card,
-        .support-card {
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: 24px;
-            padding: 1.5rem;
-            transition: 0.25s ease;
-        }
-
-        .feature-card:hover,
-        .trust-card:hover,
-        .support-card:hover,
-        .screenshot-shell:hover {
-            transform: translateY(-4px);
-            border-color: rgba(124,130,255,0.35);
-            background: rgba(255,255,255,0.06);
-        }
-
-        .feature-icon {
-            width: 3rem;
-            height: 3rem;
-            border-radius: 16px;
-            display: grid;
-            place-items: center;
-            margin-bottom: 1rem;
-            font-size: 1.35rem;
-            background: var(--gradient-main);
-            box-shadow: 0 12px 26px rgba(124,130,255,0.28);
-        }
-
-        .feature-card h3,
-        .trust-card h3,
-        .support-card h3 {
-            font-size: 1.1rem;
-            margin-bottom: 0.55rem;
-        }
-
-        .feature-card p,
-        .trust-card p,
-        .support-card p {
-            color: var(--text-muted);
-            font-size: 0.97rem;
-        }
-
-        .screens-grid {
-            display: grid;
-            grid-template-columns: minmax(0, 1fr) 340px;
-            gap: 1.5rem;
-            align-items: start;
-        }
-
-        .screenshot-shell {
-            background: rgba(255,255,255,0.04);
-            border: 1px solid var(--border);
-            border-radius: 28px;
-            padding: 1rem;
-            box-shadow: var(--shadow);
-            transition: 0.25s ease;
-        }
-
-        .carousel-wrapper {
-            overflow: hidden;
-            border-radius: 22px;
-            background: #10131f;
-        }
-
-        .carousel-track {
-            display: flex;
-            transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        .carousel-slide {
-            min-width: 100%;
-            flex-shrink: 0;
-        }
-
-        .carousel-slide img {
-            width: 100%;
-            display: block;
-        }
-
-        .carousel-toolbar {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 1rem;
-            margin-top: 1rem;
-            flex-wrap: wrap;
-        }
-
-        .carousel-info h4 {
-            font-size: 1.1rem;
-            margin-bottom: 0.25rem;
-        }
-
-        .carousel-info p,
-        .carousel-counter {
-            color: var(--text-muted);
-        }
-
-        .carousel-controls {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-        }
-
-        .carousel-btn {
-            width: 2.9rem;
-            height: 2.9rem;
-            border-radius: 999px;
-            border: 1px solid var(--border);
-            background: rgba(255,255,255,0.05);
-            color: white;
-            font-size: 1.25rem;
-            cursor: pointer;
-        }
-
-        .carousel-dots {
-            display: flex;
-            gap: 0.45rem;
-        }
-
-        .carousel-dot {
-            width: 0.65rem;
-            height: 0.65rem;
-            border-radius: 999px;
-            background: rgba(255,255,255,0.16);
-            cursor: pointer;
-            transition: 0.25s ease;
-        }
-
-        .carousel-dot.active {
-            width: 2rem;
-            background: var(--primary);
-        }
-
-        .support-stack {
-            display: grid;
-            gap: 1rem;
-        }
-
-        .support-card a {
-            color: #bfc7ff;
-            text-decoration: none;
-        }
-
-        .support-card a:hover {
-            text-decoration: underline;
-        }
-
-        .support-chip {
-            padding: 0.75rem 1rem;
-            width: fit-content;
-            margin-top: 1rem;
-        }
-
-        .trust-grid {
-            margin-top: 1.25rem;
-        }
-
-        footer {
-            padding: 0 1.5rem 2.5rem;
-            position: relative;
-            z-index: 1;
-        }
-
-        .footer-container {
-            padding: 2rem 0 0;
-            border-top: 1px solid var(--border);
-        }
-
-        .footer-top {
-            display: grid;
-            grid-template-columns: 1.6fr 1fr 1fr 1fr;
-            gap: 2rem;
-            margin-bottom: 2rem;
-        }
-
-        .footer-brand p,
-        .footer-links a,
-        .footer-bottom p {
-            color: var(--text-muted);
-        }
-
-        .footer-links h4 {
-            font-size: 0.82rem;
-            text-transform: uppercase;
-            letter-spacing: 0.12em;
-            margin-bottom: 1rem;
-            color: var(--text);
-        }
-
-        .footer-links ul {
-            list-style: none;
-        }
-
-        .footer-links li + li {
-            margin-top: 0.65rem;
-        }
-
-        .footer-links a {
-            text-decoration: none;
-        }
-
-        .footer-links a:hover {
-            color: white;
-        }
-
-        .footer-bottom {
-            border-top: 1px solid var(--border);
-            padding-top: 1.25rem;
-            display: flex;
-            justify-content: space-between;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        @media (max-width: 980px) {
-            .hero-container,
-            .screens-grid,
-            .footer-top {
-                grid-template-columns: 1fr;
-            }
-
-            .hero {
-                padding-top: 2.5rem;
-            }
-
-            .hero-content {
-                order: 1;
-            }
-
-            .hero-visual {
-                order: 2;
-            }
-
-            .card-1,
-            .card-2 {
-                position: static;
-                margin-top: 1rem;
-            }
-
-            .nav-links a:not(.nav-cta) {
-                display: none;
-            }
-        }
-
-        @media (max-width: 640px) {
-            nav,
-            .hero,
-            .section,
-            footer {
-                padding-left: 1rem;
-                padding-right: 1rem;
-            }
-
-            .section-shell {
-                padding: 1.25rem;
-                border-radius: 24px;
-            }
-
-            h1 {
-                font-size: 2.7rem;
-            }
-
-            .hero-buttons,
-            .hero-meta,
-            .carousel-toolbar,
-            .section-header {
-                flex-direction: column;
-                align-items: stretch;
-            }
-
-            .btn-primary,
-            .btn-secondary,
-            .nav-cta {
-                justify-content: center;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EpisodePal — A better memory for everything you watch</title>
+  <meta name="description" content="EpisodePal keeps your shows, seasons, and next episodes beautifully organized—so you always know where you left off, what just dropped, and what’s worth starting next.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --bg-soft: #12151b;
+      --panel: #171b22;
+      --panel-2: #1c2028;
+      --text: #f3efe6;
+      --muted: #b9b4aa;
+      --muted-2: rgba(243, 239, 230, 0.58);
+      --line: rgba(243, 239, 230, 0.12);
+      --line-strong: rgba(243, 239, 230, 0.2);
+      --mint: #67d7c4;
+      --mint-deep: #1d8f88;
+      --brass: #a98a52;
+      --shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      --radius: 1.5rem;
+      --max: 1200px;
+      --ease: 240ms ease;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background:
+        radial-gradient(circle at top center, rgba(103, 215, 196, 0.08), transparent 28%),
+        radial-gradient(circle at 85% 14%, rgba(169, 138, 82, 0.08), transparent 20%),
+        linear-gradient(180deg, #0a0c10 0%, #0b0d12 100%);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image: radial-gradient(rgba(255,255,255,0.03) 0.6px, transparent 0.6px);
+      background-size: 7px 7px;
+      opacity: 0.12;
+      mix-blend-mode: soft-light;
+      z-index: 0;
+    }
+
+    a { color: inherit; }
+    img { max-width: 100%; display: block; }
+    button { font: inherit; }
+
+    .page {
+      position: relative;
+      z-index: 1;
+    }
+
+    .container {
+      width: min(var(--max), calc(100% - 2rem));
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      font-size: 0.72rem;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 2.5rem;
+      height: 1px;
+      background: var(--line-strong);
+    }
+
+    .display {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 0.95;
+    }
+
+    .lede {
+      color: var(--muted);
+      font-size: 1.08rem;
+      max-width: 40rem;
+    }
+
+    .section {
+      padding: 5.5rem 0;
+      border-top: 1px solid var(--line);
+      position: relative;
+    }
+
+    .section:first-of-type {
+      border-top: 0;
+    }
+
+    .section-header {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 2rem;
+      align-items: end;
+      margin-bottom: 2.5rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(2.4rem, 5vw, 4.5rem);
+      margin-top: 0.9rem;
+    }
+
+    .side-note {
+      color: var(--muted-2);
+      font-size: 0.96rem;
+      border-left: 1px solid var(--line);
+      padding-left: 1.25rem;
+      max-width: 24rem;
+      justify-self: end;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      transition: background var(--ease), border-color var(--ease), backdrop-filter var(--ease), padding var(--ease);
+      padding: 1rem 0;
+      border-bottom: 1px solid transparent;
+    }
+
+    .site-header.scrolled {
+      background: rgba(11, 13, 18, 0.84);
+      backdrop-filter: blur(12px);
+      border-color: var(--line);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .wordmark {
+      text-decoration: none;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.1rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 0.74rem;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--text);
+    }
+
+    .button,
+    .button-ghost,
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform var(--ease), background var(--ease), color var(--ease), border-color var(--ease);
+    }
+
+    .button,
+    .button-ghost {
+      min-height: 46px;
+      padding: 0.9rem 1.2rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-weight: 600;
+    }
+
+    .button {
+      background: var(--text);
+      color: var(--bg);
+    }
+
+    .button:hover,
+    .button:focus-visible,
+    .button-ghost:hover,
+    .button-ghost:focus-visible {
+      transform: translateY(-1px);
+    }
+
+    .button-ghost {
+      border-color: var(--line-strong);
+      color: var(--text);
+      background: transparent;
+    }
+
+    .text-link {
+      color: var(--mint);
+      font-weight: 600;
+    }
+
+    .hero {
+      padding: 4rem 0 3rem;
+      min-height: calc(100vh - 90px);
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .hero-copy h1 {
+      font-size: clamp(4rem, 8vw, 7rem);
+      max-width: 8ch;
+      margin: 1rem 0 1.25rem;
+    }
+
+    .hero-copy p {
+      margin-bottom: 1.8rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-meta {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .hero-meta span {
+      position: relative;
+      padding-left: 1rem;
+    }
+
+    .hero-meta span::before {
+      content: "";
+      width: 0.35rem;
+      height: 0.35rem;
+      border-radius: 50%;
+      background: var(--mint);
+      position: absolute;
+      left: 0;
+      top: 0.5rem;
+    }
+
+    .hero-visual {
+      position: relative;
+      display: grid;
+      place-items: center;
+      min-height: 42rem;
+    }
+
+    .spotlight {
+      position: absolute;
+      inset: 6% 8%;
+      background: radial-gradient(circle, rgba(103, 215, 196, 0.16), transparent 58%);
+      filter: blur(10px);
+      pointer-events: none;
+    }
+
+    .poster-frame {
+      width: min(100%, 31rem);
+      padding: 0.9rem;
+      background: linear-gradient(180deg, rgba(243, 239, 230, 0.08), rgba(243, 239, 230, 0.02));
+      border: 1px solid rgba(243, 239, 230, 0.12);
+      box-shadow: var(--shadow);
+    }
+
+    .poster-inner {
+      background: #0f1319;
+      border: 1px solid rgba(243, 239, 230, 0.08);
+      padding: 0.8rem;
+    }
+
+    .poster-caption,
+    .annotation {
+      color: var(--muted);
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+    }
+
+    .poster-caption {
+      margin-top: 0.8rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      text-transform: uppercase;
+    }
+
+    .annotation {
+      position: absolute;
+      max-width: 11rem;
+      border-top: 1px solid var(--line-strong);
+      padding-top: 0.55rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      line-height: 1.5;
+    }
+
+    .annotation strong {
+      color: var(--text);
+      display: block;
+      font-size: 0.84rem;
+      letter-spacing: 0;
+      text-transform: none;
+      margin-top: 0.25rem;
+    }
+
+    .annotation-top {
+      top: 1rem;
+      left: 0;
+    }
+
+    .annotation-bottom {
+      right: 0;
+      bottom: 3rem;
+      text-align: right;
+    }
+
+    .gallery-rail {
+      display: grid;
+      grid-template-columns: 0.9fr 1.15fr 0.9fr;
+      gap: 1rem;
+      align-items: end;
+    }
+
+    .rail-card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+      border: 1px solid var(--line);
+      padding: 0.75rem;
+      transition: transform var(--ease), border-color var(--ease);
+    }
+
+    .rail-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--line-strong);
+    }
+
+    .rail-card.tall {
+      transform: translateY(-1rem);
+    }
+
+    .rail-card figure {
+      background: #0f1319;
+      border: 1px solid rgba(243,239,230,0.08);
+      padding: 0.5rem;
+    }
+
+    .rail-card figcaption {
+      padding-top: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.9rem;
+    }
+
+    .value-block {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    .value-copy h3 {
+      font-size: clamp(2.2rem, 4vw, 3.6rem);
+      margin: 0.9rem 0 1rem;
+    }
+
+    .value-columns {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 2.5rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .value-columns article {
+      padding-top: 1.3rem;
+      border-right: 1px solid var(--line);
+      padding-right: 1rem;
+    }
+
+    .value-columns article:last-child {
+      border-right: 0;
+      padding-right: 0;
+    }
+
+    .value-columns h4,
+    .chapter-label,
+    .support-list strong {
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-bottom: 0.8rem;
+    }
+
+    .value-columns p,
+    .chapter-copy p,
+    .support-card p,
+    .trust-panel p,
+    footer p {
+      color: var(--muted);
+    }
+
+    .chapters {
+      display: grid;
+      gap: 5rem;
+    }
+
+    .chapter {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .chapter:nth-child(even) .chapter-media {
+      order: 2;
+    }
+
+    .chapter:nth-child(even) .chapter-copy {
+      order: 1;
+    }
+
+    .chapter-number {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(4.5rem, 8vw, 7rem);
+      line-height: 0.8;
+      color: rgba(243, 239, 230, 0.18);
+      margin-bottom: 1rem;
+    }
+
+    .chapter-copy h3 {
+      font-size: clamp(2rem, 4vw, 3.3rem);
+      margin-bottom: 1rem;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 600;
+      line-height: 0.98;
+    }
+
+    .chapter-copy ul {
+      list-style: none;
+      margin-top: 1.5rem;
+      display: grid;
+      gap: 0.8rem;
+    }
+
+    .chapter-copy li {
+      color: var(--text);
+      padding-left: 1.2rem;
+      position: relative;
+    }
+
+    .chapter-copy li::before {
+      content: "";
+      width: 0.38rem;
+      height: 0.38rem;
+      border-radius: 50%;
+      background: var(--mint);
+      position: absolute;
+      left: 0;
+      top: 0.55rem;
+    }
+
+    .chapter-media {
+      background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02));
+      border: 1px solid var(--line);
+      padding: 1rem;
+      box-shadow: var(--shadow);
+    }
+
+    .chapter-media-inner {
+      background: #10141b;
+      border: 1px solid rgba(243,239,230,0.08);
+      padding: 0.75rem;
+    }
+
+    .explorer {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .explorer-menu {
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .explorer-button {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: 1px solid var(--line);
+      color: var(--text);
+      padding: 1rem 1.1rem;
+      cursor: pointer;
+      transition: border-color var(--ease), background var(--ease), transform var(--ease);
+    }
+
+    .explorer-button:hover,
+    .explorer-button:focus-visible {
+      border-color: var(--line-strong);
+      background: rgba(255,255,255,0.02);
+      transform: translateX(2px);
+    }
+
+    .explorer-button.active {
+      border-color: rgba(103, 215, 196, 0.5);
+      background: linear-gradient(90deg, rgba(103, 215, 196, 0.12), transparent 70%);
+    }
+
+    .explorer-button small {
+      display: block;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 0.68rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .explorer-button strong {
+      display: block;
+      font-size: 1.05rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .explorer-button span {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .explorer-display {
+      background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02));
+      border: 1px solid var(--line);
+      padding: 1rem;
+      box-shadow: var(--shadow);
+    }
+
+    .explorer-frame {
+      position: relative;
+      background: #0f1319;
+      border: 1px solid rgba(243,239,230,0.08);
+      padding: 0.9rem;
+      min-height: 40rem;
+      overflow: hidden;
+    }
+
+    .explorer-image {
+      position: absolute;
+      inset: 0.9rem;
+      opacity: 0;
+      transform: translateY(12px);
+      transition: opacity 260ms ease, transform 260ms ease;
+      display: grid;
+      place-items: center;
+    }
+
+    .explorer-image.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .explorer-caption {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-top: 1rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .support-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .support-card,
+    .trust-panel {
+      border: 1px solid var(--line);
+      padding: 1.5rem;
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+    }
+
+    .support-card h3,
+    .trust-panel h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 2rem;
+      margin: 0.6rem 0 0.9rem;
+      font-weight: 600;
+    }
+
+    .support-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin: 1.5rem 0 1.2rem;
+    }
+
+    .support-email {
+      color: var(--mint);
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    .support-list {
+      display: grid;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .trust-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 1rem;
+      padding: 1rem 0;
+      border-top: 1px solid var(--line);
+      align-items: start;
+    }
+
+    .trust-row:first-of-type {
+      margin-top: 0.5rem;
+    }
+
+    .trust-row a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .trust-row a:hover,
+    .trust-row a:focus-visible,
+    footer a:hover,
+    footer a:focus-visible {
+      color: var(--mint);
+    }
+
+    footer {
+      padding: 2.5rem 0 3rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    footer h4 {
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-bottom: 0.85rem;
+    }
+
+    footer ul {
+      list-style: none;
+      display: grid;
+      gap: 0.55rem;
+    }
+
+    footer a {
+      text-decoration: none;
+      color: var(--muted);
+    }
+
+    .footer-brand p {
+      max-width: 20rem;
+      margin-top: 0.8rem;
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted-2);
+      font-size: 0.92rem;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 480ms ease, transform 480ms ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .section-header,
+      .value-block,
+      .chapter,
+      .explorer,
+      .support-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .side-note {
+        justify-self: start;
+        max-width: none;
+      }
+
+      .hero-visual {
+        min-height: auto;
+      }
+
+      .annotation {
+        position: static;
+        margin-top: 1rem;
+        max-width: none;
+        text-align: left;
+      }
+
+      .gallery-rail {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .rail-card.tall {
+        transform: none;
+      }
+
+      .value-columns {
+        grid-template-columns: 1fr;
+      }
+
+      .value-columns article {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 1rem;
+      }
+
+      .value-columns article:last-child {
+        border-bottom: 0;
+        padding-bottom: 0;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .container { width: min(var(--max), calc(100% - 1.2rem)); }
+      .site-header { padding: 0.85rem 0; }
+      .nav { align-items: flex-start; }
+      .nav-links {
+        justify-content: flex-start;
+        gap: 0.75rem 1rem;
+      }
+      .nav-links a.button-ghost {
+        margin-top: 0.35rem;
+      }
+      .hero {
+        min-height: auto;
+        padding: 2rem 0 2.5rem;
+      }
+      .hero-copy h1 {
+        font-size: 3.5rem;
+      }
+      .hero-actions,
+      .hero-meta,
+      .support-actions,
+      .footer-bottom {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .gallery-rail {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        padding-bottom: 0.5rem;
+      }
+      .rail-card {
+        min-width: 72%;
+        scroll-snap-align: center;
+      }
+      .explorer-frame {
+        min-height: 28rem;
+      }
+      .explorer-image {
+        inset: 0.7rem;
+      }
+      .explorer-caption,
+      .trust-row {
+        grid-template-columns: 1fr;
+        display: grid;
+      }
+      .footer-grid {
+        gap: 1.8rem;
+      }
+    }
+  </style>
 </head>
 <body>
-    <div class="bg-mesh"></div>
-    <div class="bg-glow"></div>
-
-    <nav>
-        <div class="nav-container">
-            <a href="#top" class="logo">EpisodePal</a>
-            <div class="nav-links">
-                <a href="#features">Features</a>
-                <a href="#screenshots">Screenshots</a>
-                <a href="#support">Support</a>
-                <a href="privacy.html">Privacy</a>
-                <a href="terms.html">Terms</a>
-                <a href="support.html" class="nav-cta">Support URL</a>
-            </div>
-        </div>
-    </nav>
+  <div class="page">
+    <header class="site-header" id="siteHeader">
+      <div class="container nav">
+        <a href="#top" class="wordmark">EpisodePal</a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#story">Story</a>
+          <a href="#features">Features</a>
+          <a href="#screens">Screens</a>
+          <a href="#support">Support</a>
+          <a href="support.html" class="button-ghost">Get support</a>
+        </nav>
+      </div>
+    </header>
 
     <main id="top">
-        <section class="hero">
-            <div class="hero-container">
-                <div class="hero-content">
-                    <div class="eyebrow"><strong>EpisodePal</strong> TV tracking without the clutter</div>
-                    <h1>Never lose track of <span class="accent">what’s next.</span></h1>
-                    <p class="hero-description">EpisodePal helps you keep your shows organized, stay ahead of new releases, and jump back into your watchlist without the usual streaming-service chaos.</p>
-                    <div class="hero-buttons">
-                        <a href="#screenshots" class="btn-primary">See the app</a>
-                        <a href="support.html" class="btn-secondary">Open support page</a>
-                    </div>
-                    <div class="hero-meta">
-                        <div class="meta-pill"><strong>Support URL</strong> ready for App Store listing</div>
-                        <div class="meta-pill"><strong>Privacy-first</strong> with simple account support</div>
-                        <div class="meta-pill"><strong>5 screens</strong> already showcased</div>
-                    </div>
-                </div>
-
-                <div class="hero-visual">
-                    <div class="visual-panel">
-                        <div class="phone-mockup">
-                            <img src="images/episode_pal_store_final_1.png" alt="EpisodePal app screenshot showing the home screen">
-                        </div>
-                    </div>
-                    <div class="floating-card card-1">
-                        <small>What it does</small>
-                        <strong>Track episodes, release dates, and progress</strong>
-                    </div>
-                    <div class="floating-card card-2">
-                        <small>Built for</small>
-                        <strong>People with too many shows and not enough memory</strong>
-                    </div>
-                </div>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <span class="eyebrow">For serious TV watchers</span>
+            <h1 class="display">A better memory for everything you watch.</h1>
+            <p class="lede">EpisodePal keeps your shows, seasons, and next episodes beautifully organized—so you always know where you left off, what just dropped, and what’s worth starting next.</p>
+            <div class="hero-actions">
+              <a href="#screens" class="button">Explore the app</a>
+              <a href="support.html" class="button-ghost">Open support</a>
             </div>
-        </section>
-
-        <section class="section" id="features">
-            <div class="section-shell">
-                <div class="section-header">
-                    <div>
-                        <span class="badge">Core product</span>
-                        <h2>A cleaner way to manage your watchlist</h2>
-                        <p>EpisodePal focuses on the boring part nobody else does well: knowing where you left off, what just dropped, and what’s worth starting next.</p>
-                    </div>
-                </div>
-                <div class="features-grid">
-                    <article class="feature-card">
-                        <div class="feature-icon">📺</div>
-                        <h3>Episode tracking that stays sane</h3>
-                        <p>Keep series, seasons, and episode progress organized in one place instead of scattered across apps and memory.</p>
-                    </article>
-                    <article class="feature-card">
-                        <div class="feature-icon">🔔</div>
-                        <h3>Release reminders</h3>
-                        <p>Get timely nudges for upcoming episodes so new releases stop sneaking past you.</p>
-                    </article>
-                    <article class="feature-card">
-                        <div class="feature-icon">🧭</div>
-                        <h3>Discover without doomscrolling</h3>
-                        <p>Use your viewing habits to find the next series worth your time, not another random suggestion pile.</p>
-                    </article>
-                    <article class="feature-card">
-                        <div class="feature-icon">☁️</div>
-                        <h3>Sync across devices</h3>
-                        <p>Your watchlist and progress stay consistent wherever you open the app.</p>
-                    </article>
-                    <article class="feature-card">
-                        <div class="feature-icon">📊</div>
-                        <h3>Stats you’ll actually read</h3>
-                        <p>See progress, streaks, and watch-time insights without turning the product into spreadsheet cosplay.</p>
-                    </article>
-                    <article class="feature-card">
-                        <div class="feature-icon">🔒</div>
-                        <h3>Privacy first</h3>
-                        <p>No creepy ad-tech vibe. Just the product, your account, and the support you need.</p>
-                    </article>
-                </div>
+            <div class="hero-meta" aria-label="EpisodePal highlights">
+              <span>Track progress without guesswork</span>
+              <span>Catch releases on time</span>
+              <span>Sync across devices</span>
+              <span>Built with privacy in mind</span>
             </div>
-        </section>
+          </div>
 
-        <section class="section" id="screenshots">
-            <div class="section-shell">
-                <div class="section-header">
-                    <div>
-                        <span class="badge">Screenshots</span>
-                        <h2>What EpisodePal looks like in the wild</h2>
-                        <p>A quick look through the current app screens for listing pages, press links, or impatient humans.</p>
-                    </div>
-                    <a href="support.html" class="support-chip">Need help? Open support</a>
-                </div>
-
-                <div class="screens-grid">
-                    <div class="screenshot-shell">
-                        <div class="carousel-wrapper">
-                            <div class="carousel-track" id="carouselTrack">
-                                <div class="carousel-slide"><img src="images/episode_pal_store_final_1.png" alt="EpisodePal home screen"></div>
-                                <div class="carousel-slide"><img src="images/episode_pal_store_final_2.png" alt="EpisodePal show details screen"></div>
-                                <div class="carousel-slide"><img src="images/episode_pal_store_final_3.png" alt="EpisodePal calendar screen"></div>
-                                <div class="carousel-slide"><img src="images/episode_pal_store_final_4.png" alt="EpisodePal statistics screen"></div>
-                                <div class="carousel-slide"><img src="images/episode_pal_store_final_5.png" alt="EpisodePal settings screen"></div>
-                            </div>
-                        </div>
-                        <div class="carousel-toolbar">
-                            <div class="carousel-info" id="carouselInfo">
-                                <h4>Home</h4>
-                                <p>Your watchlist and next episodes at a glance.</p>
-                            </div>
-                            <div class="carousel-controls">
-                                <span class="carousel-counter"><span id="currentSlide">1</span> / 5</span>
-                                <button class="carousel-btn" onclick="prevSlide()" aria-label="Previous screenshot">‹</button>
-                                <button class="carousel-btn" onclick="nextSlide()" aria-label="Next screenshot">›</button>
-                            </div>
-                        </div>
-                        <div class="carousel-dots" id="carouselDots">
-                            <span class="carousel-dot active" onclick="goToSlide(0)"></span>
-                            <span class="carousel-dot" onclick="goToSlide(1)"></span>
-                            <span class="carousel-dot" onclick="goToSlide(2)"></span>
-                            <span class="carousel-dot" onclick="goToSlide(3)"></span>
-                            <span class="carousel-dot" onclick="goToSlide(4)"></span>
-                        </div>
-                    </div>
-
-                    <div class="support-stack" id="support">
-                        <article class="support-card">
-                            <h3>Support URL</h3>
-                            <p>Use this page for your App Store support field:</p>
-                            <a href="support.html">support.html</a>
-                            <a href="support.html" class="support-chip">Open support page</a>
-                        </article>
-                        <article class="support-card">
-                            <h3>Email support</h3>
-                            <p>Questions, bugs, account issues, or feature requests:</p>
-                            <a href="mailto:support@episodepal.app">support@episodepal.app</a>
-                        </article>
-                        <article class="support-card">
-                            <h3>Legal links</h3>
-                            <p>Privacy, terms, and EULA are all linked and ready for store review.</p>
-                            <a href="privacy.html">Privacy Policy</a><br>
-                            <a href="terms.html">Terms of Service</a><br>
-                            <a href="eula.html">EULA</a>
-                        </article>
-                    </div>
-                </div>
+          <div class="hero-visual reveal">
+            <div class="spotlight"></div>
+            <div class="annotation annotation-top">Now tracking<strong>Shows, seasons, and what airs next.</strong></div>
+            <div class="poster-frame">
+              <div class="poster-inner">
+                <img src="images/episode_pal_store_final_1.png" alt="EpisodePal showing your series overview and viewing progress.">
+              </div>
+              <div class="poster-caption">
+                <span>Private screening room</span>
+                <span>EpisodePal / Home view</span>
+              </div>
             </div>
-        </section>
+            <div class="annotation annotation-bottom">Built for the habit<strong>People juggling three shows, a rewatch, and a recommendation from a friend.</strong></div>
+          </div>
+        </div>
+      </section>
 
-        <section class="section">
-            <div class="section-shell">
-                <div class="section-header">
-                    <div>
-                        <span class="badge">Trust & support</span>
-                        <h2>The boring but important stuff is covered too</h2>
-                        <p>If someone lands here from the App Store, they should immediately find support, policy links, and a sane explanation of what the app does.</p>
-                    </div>
-                </div>
-                <div class="trust-grid">
-                    <article class="trust-card">
-                        <h3>Fast support path</h3>
-                        <p>The new support page gives users a direct place to go for troubleshooting, account help, and general contact.</p>
-                    </article>
-                    <article class="trust-card">
-                        <h3>Store-review friendly</h3>
-                        <p>The support URL is now a proper dedicated page, not just a floating mailto link in the footer.</p>
-                    </article>
-                    <article class="trust-card">
-                        <h3>Cleaner brand presentation</h3>
-                        <p>The whole homepage now looks more deliberate, modern, and product-focused instead of template-ish.</p>
-                    </article>
-                </div>
+      <section class="section" id="screens">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <span class="eyebrow">Inside the app</span>
+              <h2 class="display">A calm interface for a very messy habit.</h2>
             </div>
-        </section>
+            <p class="side-note">The app screenshots are doing real work here: dark, focused, and built around the actual problem—remembering what you watch without turning it into admin.</p>
+          </div>
+
+          <div class="gallery-rail reveal" aria-label="EpisodePal screenshot gallery">
+            <article class="rail-card">
+              <figure>
+                <img src="images/episode_pal_store_final_2.png" alt="EpisodePal episode tracking screen.">
+              </figure>
+              <figcaption><span>Episode tracking</span><span>Progress, episode by episode</span></figcaption>
+            </article>
+            <article class="rail-card tall">
+              <figure>
+                <img src="images/episode_pal_store_final_3.png" alt="EpisodePal show details screen.">
+              </figure>
+              <figcaption><span>Show details</span><span>Everything in context</span></figcaption>
+            </article>
+            <article class="rail-card">
+              <figure>
+                <img src="images/episode_pal_store_final_4.png" alt="EpisodePal watchlist screen.">
+              </figure>
+              <figcaption><span>Watchlist</span><span>What to start next</span></figcaption>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="story">
+        <div class="container">
+          <div class="value-block reveal">
+            <div class="value-copy">
+              <span class="eyebrow">Why EpisodePal</span>
+              <h3 class="display">Streaming got messy. Your watchlist doesn’t have to.</h3>
+              <p class="lede">Most apps are great at recommending more things. Very few are good at helping you keep track of what you already care about. EpisodePal is built for the in-between moments: the episode you forgot, the season you paused, the release you meant to catch, the show you were sure you’d finish later.</p>
+            </div>
+            <p class="side-note">It doesn’t try to replace streaming platforms. It makes them easier to live with.</p>
+          </div>
+
+          <div class="value-columns reveal">
+            <article>
+              <h4>Remember</h4>
+              <p>Keep your progress clear across series, seasons, and episodes—even when your watchlist gets slightly ridiculous.</p>
+            </article>
+            <article>
+              <h4>Follow</h4>
+              <p>See what just aired, what lands this week, and what deserves your attention before it slips by.</p>
+            </article>
+            <article>
+              <h4>Return</h4>
+              <p>Jump back into a show without the usual ritual of guessing, scrolling, and trying to remember where you stopped.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <span class="eyebrow">Feature chapters</span>
+              <h2 class="display">Everything you need to stay on top of every series.</h2>
+            </div>
+            <p class="side-note">Not six interchangeable cards. Three clearer chapters around the actual behavior of people who watch a lot of TV.</p>
+          </div>
+
+          <div class="chapters">
+            <article class="chapter reveal">
+              <div class="chapter-media">
+                <div class="chapter-media-inner">
+                  <img src="images/episode_pal_store_final_1.png" alt="EpisodePal showing current series and watch progress.">
+                </div>
+              </div>
+              <div class="chapter-copy">
+                <div class="chapter-number">01</div>
+                <div class="chapter-label">Keep every series in motion</div>
+                <h3>Never wonder where you left off.</h3>
+                <p>See what’s active, what’s caught up, and what’s waiting for you next. EpisodePal gives your watchlist structure without making it feel clinical or overbuilt.</p>
+                <ul>
+                  <li>See what is active this week</li>
+                  <li>Know what is caught up and what is pending</li>
+                  <li>Resume without guesswork</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="chapter reveal">
+              <div class="chapter-media">
+                <div class="chapter-media-inner">
+                  <img src="images/episode_pal_store_final_3.png" alt="EpisodePal show detail view with episode context.">
+                </div>
+              </div>
+              <div class="chapter-copy">
+                <div class="chapter-number">02</div>
+                <div class="chapter-label">Dive in without losing context</div>
+                <h3>Catch new episodes when they actually air.</h3>
+                <p>From show details to episode-level progress, EpisodePal helps you stay current without turning your phone into a siren. You get clarity, not noise.</p>
+                <ul>
+                  <li>Episode-level progress you can actually scan</li>
+                  <li>Season context without clutter</li>
+                  <li>Release reminders that feel useful, not needy</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="chapter reveal">
+              <div class="chapter-media">
+                <div class="chapter-media-inner">
+                  <img src="images/episode_pal_store_final_5.png" alt="EpisodePal statistics and settings screen.">
+                </div>
+              </div>
+              <div class="chapter-copy">
+                <div class="chapter-number">03</div>
+                <div class="chapter-label">Build a watchlist with intent</div>
+                <h3>Your watchlist follows you.</h3>
+                <p>Pick up from your phone, check later on another device, and trust that your progress is still exactly where it should be. Add useful stats and you finally have a watchlist that feels deliberate.</p>
+                <ul>
+                  <li>Plan what to watch next</li>
+                  <li>See habits and watch-time at a glance</li>
+                  <li>Keep casual chaos organized across devices</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <span class="eyebrow">Guided explorer</span>
+              <h2 class="display">A cleaner interface for a dense habit.</h2>
+            </div>
+            <p class="side-note">Instead of an autoplay carousel, this lets people intentionally step through the product and actually understand what each screen is for.</p>
+          </div>
+
+          <div class="explorer reveal">
+            <div class="explorer-menu" role="tablist" aria-label="EpisodePal app areas">
+              <button class="explorer-button active" role="tab" aria-selected="true" aria-controls="explorer-panel" data-index="0">
+                <small>01</small>
+                <strong>My Series</strong>
+                <span>Your current shows and what is waiting next.</span>
+              </button>
+              <button class="explorer-button" role="tab" aria-selected="false" aria-controls="explorer-panel" data-index="1">
+                <small>02</small>
+                <strong>Episode Tracking</strong>
+                <span>Stay precise without turning this into homework.</span>
+              </button>
+              <button class="explorer-button" role="tab" aria-selected="false" aria-controls="explorer-panel" data-index="2">
+                <small>03</small>
+                <strong>Show Details</strong>
+                <span>Episode lists, context, and show-level depth.</span>
+              </button>
+              <button class="explorer-button" role="tab" aria-selected="false" aria-controls="explorer-panel" data-index="3">
+                <small>04</small>
+                <strong>Watchlist</strong>
+                <span>Save what matters and return with intention.</span>
+              </button>
+              <button class="explorer-button" role="tab" aria-selected="false" aria-controls="explorer-panel" data-index="4">
+                <small>05</small>
+                <strong>Stats</strong>
+                <span>Useful viewing patterns without spreadsheet cosplay.</span>
+              </button>
+            </div>
+
+            <div class="explorer-display" id="explorer-panel" role="tabpanel" tabindex="0">
+              <div class="explorer-frame">
+                <div class="explorer-image active"><img src="images/episode_pal_store_final_1.png" alt="EpisodePal My Series screen."></div>
+                <div class="explorer-image"><img src="images/episode_pal_store_final_2.png" alt="EpisodePal episode tracking screen."></div>
+                <div class="explorer-image"><img src="images/episode_pal_store_final_3.png" alt="EpisodePal show details screen."></div>
+                <div class="explorer-image"><img src="images/episode_pal_store_final_4.png" alt="EpisodePal watchlist screen."></div>
+                <div class="explorer-image"><img src="images/episode_pal_store_final_5.png" alt="EpisodePal statistics and settings screen."></div>
+              </div>
+              <div class="explorer-caption">
+                <span id="explorerTitle">My Series — your watchlist and next episodes at a glance.</span>
+                <span id="explorerMeta">Focused, readable, and built for repeat use.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="support">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <span class="eyebrow">Support & trust</span>
+              <h2 class="display">Support, privacy, and legal information are easy to find. As they should be.</h2>
+            </div>
+            <p class="side-note">For App Store support inquiries, use the support page or email <a href="mailto:support@episodepal.app">support@episodepal.app</a>.</p>
+          </div>
+
+          <div class="support-grid reveal">
+            <article class="support-card">
+              <div class="chapter-label">Need help?</div>
+              <h3>Questions, bugs, account issues, or feature requests.</h3>
+              <p>Contact the EpisodePal team for sign-in trouble, sync problems, unexpected app behavior, or ideas that would make the product sharper.</p>
+              <div class="support-actions">
+                <a href="support.html" class="button">Open support page</a>
+                <a href="mailto:support@episodepal.app" class="button-ghost">Email support</a>
+              </div>
+              <p>Direct support contact: <a class="support-email" href="mailto:support@episodepal.app">support@episodepal.app</a></p>
+              <div class="support-list">
+                <div>
+                  <strong>Account help</strong>
+                  <p>Help with sign-in, syncing, app behavior, or anything that feels off.</p>
+                </div>
+                <div>
+                  <strong>Feedback</strong>
+                  <p>Got an idea that would make EpisodePal sharper? We’d love to hear it.</p>
+                </div>
+              </div>
+            </article>
+
+            <aside class="trust-panel">
+              <div class="chapter-label">Review-friendly details</div>
+              <h3>Clear links. Plain HTML. No hide-and-seek.</h3>
+              <p>EpisodePal keeps the boring but important parts obvious: support routes, privacy information, and legal basics are all linked directly from here.</p>
+
+              <div class="trust-row">
+                <div>
+                  <strong>Support URL available</strong>
+                  <p>Dedicated support page for store listing and user help.</p>
+                </div>
+                <a href="support.html">support.html</a>
+              </div>
+              <div class="trust-row">
+                <div>
+                  <strong>Privacy Policy</strong>
+                  <p>Privacy, explained clearly and kept practical.</p>
+                </div>
+                <a href="privacy.html">privacy.html</a>
+              </div>
+              <div class="trust-row">
+                <div>
+                  <strong>Terms & EULA</strong>
+                  <p>The standard protections, plainly stated.</p>
+                </div>
+                <div>
+                  <a href="terms.html">terms.html</a><br>
+                  <a href="eula.html">eula.html</a>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer>
-        <div class="footer-container">
-            <div class="footer-top">
-                <div class="footer-brand">
-                    <a href="#top" class="logo">EpisodePal</a>
-                    <p>Your personal TV episode companion for tracking what you’ve watched, what’s next, and what’s worth starting.</p>
-                </div>
-                <div class="footer-links">
-                    <h4>Product</h4>
-                    <ul>
-                        <li><a href="#features">Features</a></li>
-                        <li><a href="#screenshots">Screenshots</a></li>
-                        <li><a href="support.html">Support</a></li>
-                    </ul>
-                </div>
-                <div class="footer-links">
-                    <h4>Legal</h4>
-                    <ul>
-                        <li><a href="privacy.html">Privacy Policy</a></li>
-                        <li><a href="terms.html">Terms of Service</a></li>
-                        <li><a href="eula.html">EULA</a></li>
-                    </ul>
-                </div>
-                <div class="footer-links">
-                    <h4>Contact</h4>
-                    <ul>
-                        <li><a href="support.html">Support URL</a></li>
-                        <li><a href="mailto:support@episodepal.app">support@episodepal.app</a></li>
-                        <li><a href="mailto:feedback@episodepal.app">feedback@episodepal.app</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>© 2026 EpisodePal. All rights reserved.</p>
-                <p>Made for people whose watchlist got out of hand.</p>
-            </div>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#top" class="wordmark">EpisodePal</a>
+            <p>Built for people who watch a lot of TV and would prefer not to manage it with memory alone.</p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="#story">Story</a></li>
+              <li><a href="#features">Features</a></li>
+              <li><a href="#screens">Screens</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Support</h4>
+            <ul>
+              <li><a href="support.html">Support page</a></li>
+              <li><a href="mailto:support@episodepal.app">support@episodepal.app</a></li>
+              <li><a href="mailto:feedback@episodepal.app">feedback@episodepal.app</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="terms.html">Terms of Service</a></li>
+              <li><a href="eula.html">EULA</a></li>
+            </ul>
+          </div>
         </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 EpisodePal. Operated from Zurich, Switzerland.</span>
+          <span>Support, privacy, and legal pages available at all times.</span>
+        </div>
+      </div>
     </footer>
+  </div>
 
-    <script>
-        const slides = document.querySelectorAll('.carousel-slide');
-        const track = document.getElementById('carouselTrack');
-        const dots = document.querySelectorAll('.carousel-dot');
-        const currentSlideEl = document.getElementById('currentSlide');
-        const infoEl = document.getElementById('carouselInfo');
+  <script>
+    const header = document.getElementById('siteHeader');
+    const revealEls = document.querySelectorAll('.reveal');
+    const explorerButtons = document.querySelectorAll('.explorer-button');
+    const explorerImages = document.querySelectorAll('.explorer-image');
+    const explorerTitle = document.getElementById('explorerTitle');
+    const explorerMeta = document.getElementById('explorerMeta');
 
-        const slideInfo = [
-            { title: 'Home', desc: 'Your watchlist and next episodes at a glance.' },
-            { title: 'Show details', desc: 'Episode progress, seasons, and release context.' },
-            { title: 'Calendar', desc: 'A simple view of what is dropping next.' },
-            { title: 'Stats', desc: 'Watch-time and viewing patterns without nonsense.' },
-            { title: 'Settings', desc: 'Notifications, sync, and account preferences.' }
-        ];
+    const explorerContent = [
+      {
+        title: 'My Series — your watchlist and next episodes at a glance.',
+        meta: 'Focused, readable, and built for repeat use.'
+      },
+      {
+        title: 'Episode Tracking — precise progress without friction.',
+        meta: 'Know exactly what you watched and what is still waiting.'
+      },
+      {
+        title: 'Show Details — episode lists, context, and depth in one place.',
+        meta: 'Useful detail without clutter or trivia overload.'
+      },
+      {
+        title: 'Watchlist — save what matters and come back with intent.',
+        meta: 'A backlog that feels curated instead of abandoned.'
+      },
+      {
+        title: 'Stats — useful viewing patterns, not vanity analytics.',
+        meta: 'See habits, completion, and watch-time at a glance.'
+      }
+    ];
 
-        let currentIndex = 0;
+    function updateHeader() {
+      header.classList.toggle('scrolled', window.scrollY > 16);
+    }
 
-        function updateCarousel() {
-            track.style.transform = `translateX(-${currentIndex * 100}%)`;
-            currentSlideEl.textContent = currentIndex + 1;
-            dots.forEach((dot, i) => dot.classList.toggle('active', i === currentIndex));
-            infoEl.querySelector('h4').textContent = slideInfo[currentIndex].title;
-            infoEl.querySelector('p').textContent = slideInfo[currentIndex].desc;
+    function setExplorer(index) {
+      explorerButtons.forEach((button, i) => {
+        const active = i === index;
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+
+      explorerImages.forEach((image, i) => {
+        image.classList.toggle('active', i === index);
+      });
+
+      explorerTitle.textContent = explorerContent[index].title;
+      explorerMeta.textContent = explorerContent[index].meta;
+    }
+
+    explorerButtons.forEach((button, index) => {
+      button.addEventListener('click', () => setExplorer(index));
+      button.addEventListener('keydown', (event) => {
+        if (event.key === 'ArrowDown') {
+          event.preventDefault();
+          explorerButtons[(index + 1) % explorerButtons.length].focus();
         }
-
-        function nextSlide() {
-            currentIndex = (currentIndex + 1) % slides.length;
-            updateCarousel();
+        if (event.key === 'ArrowUp') {
+          event.preventDefault();
+          explorerButtons[(index - 1 + explorerButtons.length) % explorerButtons.length].focus();
         }
+      });
+    });
 
-        function prevSlide() {
-            currentIndex = (currentIndex - 1 + slides.length) % slides.length;
-            updateCarousel();
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
         }
+      });
+    }, { threshold: 0.15 });
 
-        function goToSlide(index) {
-            currentIndex = index;
-            updateCarousel();
-        }
+    revealEls.forEach((el) => observer.observe(el));
 
-        setInterval(nextSlide, 5000);
-        updateCarousel();
-    </script>
+    updateHeader();
+    window.addEventListener('scroll', updateHeader, { passive: true });
+  </script>
 </body>
 </html>
