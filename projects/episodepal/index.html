@@ -7,7 +7,7 @@
   <meta name="description" content="EpisodePal keeps your shows, seasons, and next episodes beautifully organized—so you always know where you left off, what just dropped, and what’s worth starting next.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #0b0d12;
@@ -85,10 +85,11 @@
     }
 
     .display {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-weight: 600;
-      letter-spacing: -0.03em;
+      font-family: 'DM Serif Display', Georgia, serif;
+      font-weight: 400;
+      letter-spacing: -0.035em;
       line-height: 0.95;
+      text-wrap: balance;
     }
 
     .lede {
@@ -153,7 +154,7 @@
 
     .wordmark {
       text-decoration: none;
-      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-family: 'DM Serif Display', Georgia, serif;
       font-size: 2rem;
       font-weight: 600;
       letter-spacing: -0.03em;
@@ -238,8 +239,8 @@
     }
 
     .hero-copy h1 {
-      font-size: clamp(4rem, 8vw, 7rem);
-      max-width: 8ch;
+      font-size: clamp(4.2rem, 8vw, 7.4rem);
+      max-width: 7.5ch;
       margin: 1rem 0 1.25rem;
     }
 
@@ -300,6 +301,16 @@
       background: linear-gradient(180deg, rgba(243, 239, 230, 0.08), rgba(243, 239, 230, 0.02));
       border: 1px solid rgba(243, 239, 230, 0.12);
       box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .poster-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255,255,255,0.06), transparent 28%, transparent 72%, rgba(103, 215, 196, 0.06));
+      pointer-events: none;
     }
 
     .poster-inner {
@@ -364,12 +375,13 @@
       background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
       border: 1px solid var(--line);
       padding: 0.75rem;
-      transition: transform var(--ease), border-color var(--ease);
+      transition: transform var(--ease), border-color var(--ease), box-shadow var(--ease);
     }
 
     .rail-card:hover {
       transform: translateY(-3px);
       border-color: var(--line-strong);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.24);
     }
 
     .rail-card.tall {
@@ -461,7 +473,7 @@
     }
 
     .chapter-number {
-      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-family: 'DM Serif Display', Georgia, serif;
       font-size: clamp(4.5rem, 8vw, 7rem);
       line-height: 0.8;
       color: rgba(243, 239, 230, 0.18);
@@ -471,7 +483,7 @@
     .chapter-copy h3 {
       font-size: clamp(2rem, 4vw, 3.3rem);
       margin-bottom: 1rem;
-      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-family: 'DM Serif Display', Georgia, serif;
       font-weight: 600;
       line-height: 0.98;
     }
@@ -505,6 +517,16 @@
       border: 1px solid var(--line);
       padding: 1rem;
       box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .chapter-media::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), transparent 24%, transparent 76%, rgba(103, 215, 196, 0.05));
+      pointer-events: none;
     }
 
     .chapter-media-inner {
@@ -623,7 +645,7 @@
 
     .support-card h3,
     .trust-panel h3 {
-      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-family: 'DM Serif Display', Georgia, serif;
       font-size: 2rem;
       margin: 0.6rem 0 0.9rem;
       font-weight: 600;
@@ -1005,7 +1027,7 @@
                 <div class="chapter-number">03</div>
                 <div class="chapter-label">Build a watchlist with intent</div>
                 <h3>Your watchlist follows you.</h3>
-                <p>Pick up from your phone, check later on another device, and trust that your progress is still exactly where it should be. Add useful stats and you finally have a watchlist that feels deliberate.</p>
+                <p>Pick up from your phone, check later on another device, and trust that your progress is still where it should be. Add useful stats and the whole thing starts to feel deliberate.</p>
                 <ul>
                   <li>Plan what to watch next</li>
                   <li>See habits and watch-time at a glance</li>
@@ -1260,4 +1282,6 @@
     window.addEventListener('scroll', updateHeader, { passive: true });
   </script>
 </body>
+</html>
+
 </html>
