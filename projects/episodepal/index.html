@@ -317,6 +317,23 @@
       background: #0f1319;
       border: 1px solid rgba(243, 239, 230, 0.08);
       padding: 0.8rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .poster-inner::before,
+    .rail-card figure::before,
+    .chapter-media-inner::before,
+    .explorer-frame::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 30%;
+      background: linear-gradient(180deg, #103447 0%, #155a64 55%, #1d8b8b 100%);
+      pointer-events: none;
+      z-index: 2;
     }
 
     .poster-caption,
@@ -392,6 +409,8 @@
       background: #0f1319;
       border: 1px solid rgba(243,239,230,0.08);
       padding: 0.5rem;
+      position: relative;
+      overflow: hidden;
     }
 
     .rail-card figcaption {
@@ -533,6 +552,8 @@
       background: #10141b;
       border: 1px solid rgba(243,239,230,0.08);
       padding: 0.75rem;
+      position: relative;
+      overflow: hidden;
     }
 
     .explorer {
@@ -604,6 +625,14 @@
       padding: 0.9rem;
       min-height: 40rem;
       overflow: hidden;
+    }
+
+    .poster-inner img,
+    .rail-card figure img,
+    .chapter-media-inner img,
+    .explorer-image img {
+      position: relative;
+      z-index: 1;
     }
 
     .explorer-image {
