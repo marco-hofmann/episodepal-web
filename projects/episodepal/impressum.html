@@ -22,7 +22,7 @@
     .eyebrow{display:inline-flex;align-items:center;gap:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.18em;font-size:.72rem}.eyebrow::before{content:"";width:2.5rem;height:1px;background:var(--line-strong)}
     h1,h2,h3{font-family:'DM Serif Display', Georgia, serif;font-weight:400;letter-spacing:-.03em;line-height:.98}h1{font-size:clamp(3rem,7vw,5rem);margin:1rem 0 .75rem}h2{font-size:2rem;margin:2rem 0 .8rem}
     p,li{color:var(--muted)} .last-updated,.note{color:var(--muted-2)} ul{margin:.7rem 0 1rem 1.2rem} li{margin-bottom:.45rem}.summary{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--line)} .footer-row{border-top:1px solid var(--line);padding:1.5rem 0 2.5rem;color:var(--muted-2);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-    .flag{display:inline-flex;align-items:center;justify-content:center;width:1.1rem;height:1.1rem;margin-left:.4rem;border-radius:50%;font-size:.78rem;background:rgba(255,255,255,.06);border:1px solid var(--line);vertical-align:middle}
+    .flag{display:inline-flex;align-items:center;justify-content:center;width:1rem;height:1rem;margin-left:.4rem;border-radius:999px;background:#d52b1e;border:1px solid rgba(255,255,255,.16);vertical-align:middle;box-shadow:0 4px 12px rgba(0,0,0,.22);position:relative;overflow:hidden}.flag-cross{position:relative;display:block;width:.56rem;height:.56rem}.flag-cross::before,.flag-cross::after{content:'';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#fff;border-radius:1px}.flag-cross::before{width:.16rem;height:.56rem}.flag-cross::after{width:.56rem;height:.16rem}
     @media (max-width:700px){.container{width:calc(100% - 1.2rem)}.nav,.footer-row{flex-direction:column;align-items:stretch}}
   </style>
 </head>
@@ -33,7 +33,7 @@
       <section class="hero"><span class="eyebrow">Legal</span><h1>Impressum</h1><p class="summary">Publisher and contact information for EpisodePal.</p></section>
       <article class="panel">
         <h2>Publisher</h2>
-        <p><strong>EpisodePal</strong><br>Built in Zurich, Switzerland <span class="flag" aria-label="Swiss flag" title="Swiss flag">🇨🇭</span></p>
+        <p><strong>EpisodePal</strong><br>Built in Zurich, Switzerland <span class="flag" aria-label="Swiss flag" title="Swiss flag" role="img"><span class="flag-cross"></span></span></p>
 
         <h2>Contact</h2>
         <p>General support: <a href="mailto:support@episodepal.app">support@episodepal.app</a><br>
@@ -50,7 +50,7 @@
         <p class="note">If you want a full Swiss/German-style impressum with a named legal entity and postal address, I can drop those details in once you have the exact business/contact information you want public.</p>
       </article>
     </main>
-    <footer class="container footer-row"><span>EpisodePal publisher information.</span><span>Built in Zurich, Switzerland. <span class="flag" aria-label="Swiss flag" title="Swiss flag">🇨🇭</span></span></footer>
+    <footer class="container footer-row"><span>EpisodePal publisher information.</span><span>Built in Zurich, Switzerland. <span class="flag" aria-label="Swiss flag" title="Swiss flag" role="img"><span class="flag-cross"></span></span></span></footer>
   </div>
 </body>
 </html>
