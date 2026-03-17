@@ -1,134 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>End User License Agreement - EpisodePal</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg: #0f0f1a;
-            --bg-card: rgba(255,255,255,0.03);
-            --text: #ffffff;
-            --text-muted: rgba(255,255,255,0.7);
-            --primary: #6366f1;
-            --border: rgba(255,255,255,0.1);
-        }
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: 'Inter', sans-serif;
-            background: var(--bg);
-            color: var(--text);
-            line-height: 1.7;
-            min-height: 100vh;
-        }
-        nav {
-            padding: 1.5rem 2rem;
-            border-bottom: 1px solid var(--border);
-        }
-        .nav-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        .logo {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--primary);
-            text-decoration: none;
-        }
-        .back-link {
-            color: var(--text-muted);
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            transition: color 0.3s;
-        }
-        .back-link:hover { color: var(--text); }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 4rem 2rem;
-        }
-        h1 {
-            font-size: 2.5rem;
-            font-weight: 700;
-            margin-bottom: 1rem;
-            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        .last-updated {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-            margin-bottom: 3rem;
-        }
-        h2 {
-            font-size: 1.5rem;
-            font-weight: 600;
-            margin: 2.5rem 0 1rem;
-            color: var(--primary);
-        }
-        h3 {
-            font-size: 1.2rem;
-            font-weight: 600;
-            margin: 2rem 0 0.75rem;
-        }
-        p {
-            margin-bottom: 1rem;
-            color: var(--text-muted);
-        }
-        ul {
-            margin: 1rem 0 1.5rem 1.5rem;
-            color: var(--text-muted);
-        }
-        li { margin-bottom: 0.5rem; }
-        .highlight-box {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 1.5rem;
-            margin: 1.5rem 0;
-        }
-        .highlight-box h3 {
-            margin-top: 0;
-            color: var(--text);
-        }
-        a {
-            color: var(--primary);
-            text-decoration: none;
-        }
-        a:hover { text-decoration: underline; }
-        footer {
-            text-align: center;
-            padding: 3rem 2rem;
-            border-top: 1px solid var(--border);
-            color: var(--text-muted);
-            font-size: 0.9rem;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>End User License Agreement — EpisodePal</title>
+  <meta name="description" content="EpisodePal End User License Agreement.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#0b0d12; --text:#f3efe6; --muted:#b9b4aa; --muted-2:rgba(243,239,230,.58); --line:rgba(243,239,230,.12); --line-strong:rgba(243,239,230,.2); --mint:#67d7c4; --shadow:0 24px 60px rgba(0,0,0,.35); --max:980px; }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'Inter',system-ui,sans-serif;background:radial-gradient(circle at top center, rgba(103,215,196,.08), transparent 28%), linear-gradient(180deg,#0a0c10 0%,#0b0d12 100%);color:var(--text);line-height:1.75;min-height:100vh}
+    body::before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(rgba(255,255,255,.03) .6px, transparent .6px);background-size:7px 7px;opacity:.12;mix-blend-mode:soft-light}
+    a{color:var(--mint)} .page{position:relative;z-index:1}.container{width:min(var(--max),calc(100% - 2rem));margin:0 auto}
+    .site-header{position:sticky;top:0;background:rgba(11,13,18,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0}.wordmark{text-decoration:none;color:var(--text);font-family:'Cormorant Garamond', Georgia, serif;font-size:2rem;font-weight:600}
+    .nav-links{display:flex;gap:1rem;flex-wrap:wrap;align-items:center}.nav-links a{text-decoration:none;color:var(--muted);text-transform:uppercase;letter-spacing:.14em;font-size:.74rem}.nav-links a:hover{color:var(--text)}
+    .button-ghost{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.9rem 1.2rem;border:1px solid var(--line-strong);border-radius:999px;color:var(--text)!important;text-decoration:none;text-transform:none!important;letter-spacing:normal!important;font-size:1rem!important}
+    main{padding:2rem 0 3rem}.hero,.panel{background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.01));border:1px solid var(--line);box-shadow:var(--shadow)}.hero{padding:2rem;margin-bottom:1.5rem}.panel{padding:2rem}
+    .eyebrow{display:inline-flex;align-items:center;gap:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.18em;font-size:.72rem}.eyebrow::before{content:"";width:2.5rem;height:1px;background:var(--line-strong)}
+    h1,h2,h3{font-family:'Cormorant Garamond', Georgia, serif;font-weight:600;letter-spacing:-.03em;line-height:.98}h1{font-size:clamp(3rem,7vw,5rem);margin:1rem 0 .75rem}h2{font-size:2.1rem;margin:2rem 0 .8rem}h3{font-size:1.5rem;margin:1.3rem 0 .6rem}
+    p,li{color:var(--muted)} .last-updated{color:var(--muted-2)} ul{margin:.7rem 0 1rem 1.2rem} li{margin-bottom:.45rem}.summary{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--line)} .footer-row{border-top:1px solid var(--line);padding:1.5rem 0 2.5rem;color:var(--muted-2);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+    @media (max-width:700px){.container{width:calc(100% - 1.2rem)}.nav,.footer-row{flex-direction:column;align-items:stretch}}
+  </style>
 </head>
 <body>
-    <nav>
-        <div class="nav-container">
-            <a href="index.html" class="logo">EpisodePal</a>
-            <a href="index.html" class="back-link">← Back to Home</a>
-        </div>
-    </nav>
-
-    <div class="container">
-        <h1>End User License Agreement</h1>
-        <p class="last-updated">Last updated: March 14, 2026</p>
-
-        <div class="highlight-box">
-            <h3>IMPORTANT NOTICE</h3>
-            <p>This End-User License Agreement ("Agreement") is a legal agreement between you ("User", "you") and EpisodePal ("we", "our", or "us") governing your use of the EpisodePal mobile application and related software (the "App").</p>
-            <p>By downloading, installing, or using the App, you agree to be bound by this Agreement. If you do not agree to this Agreement, do not install or use the App.</p>
-        </div>
-
+  <div class="page">
+    <header class="site-header"><div class="container nav"><a href="index.html" class="wordmark">EpisodePal</a><nav class="nav-links"><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="index.html#support" class="button-ghost">Back to site</a></nav></div></header>
+    <main class="container">
+      <section class="hero"><span class="eyebrow">Legal</span><h1>End User License Agreement</h1><p class="last-updated">Last updated: March 14, 2026</p><p class="summary">This End-User License Agreement is a legal agreement between you and EpisodePal governing your use of the EpisodePal mobile application and related software.</p></section>
+      <article class="panel">
         <h2>1. License Grant</h2>
         <p>Subject to this Agreement, EpisodePal grants you a limited, non-exclusive, non-transferable, revocable license to download, install, and use the App on devices that you own or control.</p>
         <p>The App is licensed to you for personal, non-commercial use only.</p>
@@ -140,23 +42,11 @@
 
         <h2>3. Restrictions</h2>
         <p>You agree that you will not:</p>
-        <ul>
-            <li>Copy, modify, or create derivative works of the App</li>
-            <li>Reverse engineer, decompile, disassemble, or attempt to extract the source code of the App</li>
-            <li>Remove copyright, trademark, or proprietary notices</li>
-            <li>Distribute, sublicense, rent, lease, lend, or sell the App</li>
-            <li>Use the App in any way that violates applicable laws or regulations</li>
-        </ul>
+        <ul><li>Copy, modify, or create derivative works of the App</li><li>Reverse engineer, decompile, disassemble, or attempt to extract the source code of the App</li><li>Remove copyright, trademark, or proprietary notices</li><li>Distribute, sublicense, rent, lease, lend, or sell the App</li><li>Use the App in any way that violates applicable laws or regulations</li></ul>
 
         <h2>4. Prohibited Uses</h2>
         <p>You may not use the App or service in a way that:</p>
-        <ul>
-            <li>Uses automated systems such as bots, scrapers, or scripts to access the service without permission</li>
-            <li>Attempts to probe, scan, or test vulnerabilities in the service</li>
-            <li>Attempts to bypass authentication mechanisms, security measures, or usage limits</li>
-            <li>Interferes with or disrupts the operation of the service or its infrastructure</li>
-            <li>Collects, harvests, or extracts data from the service for commercial purposes without permission</li>
-        </ul>
+        <ul><li>Uses automated systems such as bots, scrapers, or scripts to access the service without permission</li><li>Attempts to probe, scan, or test vulnerabilities in the service</li><li>Attempts to bypass authentication mechanisms, security measures, or usage limits</li><li>Interferes with or disrupts the operation of the service or its infrastructure</li><li>Collects, harvests, or extracts data from the service for commercial purposes without permission</li></ul>
         <p>We reserve the right to restrict, suspend, or terminate access if such activity is detected.</p>
 
         <h2>5. Usage Limits</h2>
@@ -176,19 +66,12 @@
         <p>This license remains effective until terminated.</p>
         <p>We may suspend or terminate your license if you violate this Agreement.</p>
         <p>Upon termination:</p>
-        <ul>
-            <li>Your right to use the App will immediately cease</li>
-            <li>You must remove the App from your devices</li>
-        </ul>
+        <ul><li>Your right to use the App will immediately cease</li><li>You must remove the App from your devices</li></ul>
 
         <h2>9. Disclaimer of Warranties</h2>
         <p>THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS OR IMPLIED.</p>
         <p>WE DO NOT GUARANTEE THAT:</p>
-        <ul>
-            <li>THE APP WILL BE AVAILABLE AT ALL TIMES</li>
-            <li>THE APP WILL OPERATE WITHOUT INTERRUPTION</li>
-            <li>THE APP WILL BE ERROR-FREE OR SECURE</li>
-        </ul>
+        <ul><li>THE APP WILL BE AVAILABLE AT ALL TIMES</li><li>THE APP WILL OPERATE WITHOUT INTERRUPTION</li><li>THE APP WILL BE ERROR-FREE OR SECURE</li></ul>
         <p>YOUR USE OF THE APP IS AT YOUR OWN RISK.</p>
 
         <h2>10. Data Loss Disclaimer</h2>
@@ -198,20 +81,11 @@
         <h2>11. Limitation of Liability</h2>
         <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, EPISODEPAL SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING FROM YOUR USE OF THE APP.</p>
         <p>NOTHING IN THIS AGREEMENT SHALL EXCLUDE LIABILITY FOR:</p>
-        <ul>
-            <li>INTENTIONAL MISCONDUCT</li>
-            <li>GROSS NEGLIGENCE</li>
-            <li>ANY LIABILITY THAT CANNOT BE EXCLUDED UNDER APPLICABLE LAW</li>
-        </ul>
+        <ul><li>INTENTIONAL MISCONDUCT</li><li>GROSS NEGLIGENCE</li><li>ANY LIABILITY THAT CANNOT BE EXCLUDED UNDER APPLICABLE LAW</li></ul>
 
         <h2>12. App Store Terms</h2>
         <p>If you downloaded the App from the Apple App Store, the following terms apply:</p>
-        <ul>
-            <li>This Agreement is between you and EpisodePal, not Apple Inc.</li>
-            <li>Apple is not responsible for the App or its content</li>
-            <li>Apple has no obligation to provide maintenance or support services for the App</li>
-            <li>Apple is a third-party beneficiary of this Agreement and may enforce its terms</li>
-        </ul>
+        <ul><li>This Agreement is between you and EpisodePal, not Apple Inc.</li><li>Apple is not responsible for the App or its content</li><li>Apple has no obligation to provide maintenance or support services for the App</li><li>Apple is a third-party beneficiary of this Agreement and may enforce its terms</li></ul>
 
         <h2>13. Changes to This Agreement</h2>
         <p>We may update this Agreement from time to time.</p>
@@ -225,10 +99,9 @@
         <h2>15. Contact</h2>
         <p>If you have questions about this Agreement, please contact:</p>
         <p><strong>Email:</strong> <a href="mailto:legal@episodepal.app">legal@episodepal.app</a></p>
-    </div>
-
-    <footer>
-        <p>&copy; 2026 EpisodePal. All rights reserved.</p>
-    </footer>
+      </article>
+    </main>
+    <footer class="container footer-row"><span>EpisodePal app license terms.</span><span>Operated from Zurich, Switzerland.</span></footer>
+  </div>
 </body>
 </html>
