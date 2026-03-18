@@ -614,6 +614,7 @@
       transition: opacity 260ms ease, transform 260ms ease;
       display: grid;
       place-items: center;
+      padding: 0.5rem;
     }
 
     .explorer-image.active {
@@ -733,6 +734,48 @@
       font-size: 0.92rem;
     }
 
+    .flag {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1rem;
+      height: 1rem;
+      margin-left: 0.35rem;
+      vertical-align: -0.08rem;
+      border-radius: 0.16rem;
+      background: #d52b1e;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.12);
+      position: relative;
+    }
+
+    .flag-cross {
+      position: relative;
+      width: 0.5rem;
+      height: 0.5rem;
+      display: block;
+    }
+
+    .flag-cross::before,
+    .flag-cross::after {
+      content: "";
+      position: absolute;
+      background: #fff;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      border-radius: 0.04rem;
+    }
+
+    .flag-cross::before {
+      width: 0.16rem;
+      height: 0.5rem;
+    }
+
+    .flag-cross::after {
+      width: 0.5rem;
+      height: 0.16rem;
+    }
+
     .reveal {
       opacity: 0;
       transform: translateY(18px);
@@ -831,7 +874,7 @@
         scroll-snap-align: center;
       }
       .explorer-frame {
-        min-height: 28rem;
+        min-height: 32rem;
       }
       .explorer-image {
         inset: 0.7rem;
@@ -852,8 +895,8 @@
       <div class="container nav">
         <a href="#top" class="wordmark">EpisodePal</a>
         <nav class="nav-links" aria-label="Primary navigation">
-          <a href="#story">Story</a>
-          <a href="#support">Support</a>
+          <a href="#explorer">Features</a>
+          <a href="privacy.html">Privacy</a>
           <a href="support.html" class="button-ghost">Get support</a>
         </nav>
       </div>
@@ -867,7 +910,7 @@
             <h1 class="display">A better memory for everything you watch.</h1>
             <p class="lede">EpisodePal keeps your shows, seasons, and next episodes beautifully organized—so you always know where you left off, what just dropped, and what’s worth starting next.</p>
             <div class="hero-actions">
-              <a href="#story" class="button">Explore the app</a>
+              <a href="#explorer" class="button">Explore the app</a>
               <a href="support.html" class="button-ghost">Open support</a>
             </div>
             <div class="hero-meta" aria-label="EpisodePal highlights">
@@ -893,42 +936,14 @@
         </div>
       </section>
 
-      <section class="section" id="story">
-        <div class="container">
-          <div class="value-block reveal">
-            <div class="value-copy">
-              <span class="eyebrow">Why EpisodePal</span>
-              <h3 class="display">Streaming got messy. Your watchlist doesn’t have to.</h3>
-              <p class="lede">Most apps are great at recommending more things. Very few are good at helping you keep track of what you already care about. EpisodePal is built for the in-between moments: the episode you forgot, the season you paused, the release you meant to catch, the show you were sure you’d finish later.</p>
-            </div>
-            <p class="side-note">It doesn’t try to replace streaming platforms. It makes them easier to live with.</p>
-          </div>
-
-          <div class="value-columns reveal">
-            <article>
-              <h4>Remember</h4>
-              <p>Keep your progress clear across series, seasons, and episodes—even when your watchlist gets slightly ridiculous.</p>
-            </article>
-            <article>
-              <h4>Follow</h4>
-              <p>See what just aired, what lands this week, and what deserves your attention before it slips by.</p>
-            </article>
-            <article>
-              <h4>Return</h4>
-              <p>Jump back into a show without the usual ritual of guessing, scrolling, and trying to remember where you stopped.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section">
+      <section class="section" id="explorer">
         <div class="container">
           <div class="section-header reveal">
             <div>
               <span class="eyebrow">Guided explorer</span>
               <h2 class="display">Everything you need to stay on top of every series.</h2>
             </div>
-            <p class="side-note">A cleaner, guided walkthrough of the app — clearer than a feature dump and better than an autoplay carousel.</p>
+            <p class="side-note">A quick look at the core parts of the app.</p>
           </div>
 
           <div class="explorer reveal">
@@ -973,40 +988,6 @@
         </div>
       </section>
 
-      <section class="section" id="support">
-        <div class="container">
-          <div class="section-header reveal">
-            <div>
-              <span class="eyebrow">Support & trust</span>
-              <h2 class="display">Support, privacy, and legal information are easy to find. As they should be.</h2>
-            </div>
-            <p class="side-note">For App Store support inquiries, use the support page or email <a href="mailto:support@episodepal.app">support@episodepal.app</a>.</p>
-          </div>
-
-          <div class="support-grid reveal">
-            <article class="support-card">
-              <div class="chapter-label">Need help?</div>
-              <h3>Questions, bugs, account issues, or feature requests.</h3>
-              <p>Contact the EpisodePal team for sign-in trouble, sync problems, unexpected app behavior, or ideas that would make the product sharper.</p>
-              <div class="support-actions">
-                <a href="support.html" class="button">Open support page</a>
-                <a href="mailto:support@episodepal.app" class="button-ghost">Email support</a>
-              </div>
-              <p>Direct support contact: <a class="support-email" href="mailto:support@episodepal.app">support@episodepal.app</a></p>
-              <div class="support-list">
-                <div>
-                  <strong>Account help</strong>
-                  <p>Help with sign-in, syncing, app behavior, or anything that feels off.</p>
-                </div>
-                <div>
-                  <strong>Feedback</strong>
-                  <p>Got an idea that would make EpisodePal sharper? We’d love to hear it.</p>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
     </main>
 
     <footer>
@@ -1019,7 +1000,8 @@
           <div>
             <h4>Explore</h4>
             <ul>
-              <li><a href="#story">Story</a></li>
+              <li><a href="#explorer">Features</a></li>
+              <li><a href="support.html">Support</a></li>
             </ul>
           </div>
           <div>
@@ -1035,7 +1017,7 @@
 
         <div class="footer-bottom">
           <span>© 2026 EpisodePal. Built in Zurich, Switzerland. <span class="flag" aria-label="Swiss flag" title="Swiss flag" role="img"><span class="flag-cross"></span></span></span>
-          <span>Support and legal pages available at all times.</span>
+          <span>Support and legal pages.</span>
         </div>
       </div>
     </footer>
@@ -1119,3 +1101,69 @@
 </html>
 
 </html>
+l>
+>
+
+</html>
+l>
+ader.classList.toggle('scrolled', window.scrollY > 16);
+    }
+
+    function setExplorer(index) {
+      explorerButtons.forEach((button, i) => {
+        const active = i === index;
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+
+      explorerImages.forEach((image, i) => {
+        image.classList.toggle('active', i === index);
+      });
+
+    }
+
+    explorerButtons.forEach((button, index) => {
+      button.addEventListener('click', () => setExplorer(index));
+      button.addEventListener('keydown', (event) => {
+        if (event.key === 'ArrowDown') {
+          event.preventDefault();
+          explorerButtons[(index + 1) % explorerButtons.length].focus();
+        }
+        if (event.key === 'ArrowUp') {
+          event.preventDefault();
+          explorerButtons[(index - 1 + explorerButtons.length) % explorerButtons.length].focus();
+        }
+      });
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    revealEls.forEach((el) => observer.observe(el));
+
+    updateHeader();
+    window.addEventListener('scroll', updateHeader, { passive: true });
+  </script>
+</body>
+</html>
+
+</html>
+l>
+);
+
+    revealEls.forEach((el) => observer.observe(el));
+
+    updateHeader();
+    window.addEventListener('scroll', updateHeader, { passive: true });
+  </script>
+</body>
+</html>
+
+</html>
+l>
