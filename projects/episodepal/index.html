@@ -738,10 +738,12 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      flex: 0 0 auto;
       width: 1rem;
       height: 1rem;
-      margin-left: 0.35rem;
-      vertical-align: -0.08rem;
+      margin-left: 0.05rem;
+      vertical-align: middle;
+      transform: translateY(-0.15rem);
       border-radius: 0.16rem;
       background: #d52b1e;
       box-shadow: inset 0 0 0 1px rgba(255,255,255,0.12);
@@ -1016,7 +1018,7 @@
         </div>
 
         <div class="footer-bottom">
-          <span>© 2026 EpisodePal. Built in Zurich, Switzerland. <span class="flag" aria-label="Swiss flag" title="Swiss flag" role="img"><span class="flag-cross"></span></span></span>
+          <span class="footer-location">© 2026 EpisodePal. Built in Zurich, Switzerland.<span class="flag" aria-label="Swiss flag" title="Swiss flag" role="img"><span class="flag-cross"></span></span></span>
           <span>Support and legal pages.</span>
         </div>
       </div>
@@ -1093,6 +1095,13 @@
     }, { threshold: 0.15 });
 
     revealEls.forEach((el) => observer.observe(el));
+
+    updateHeader();
+    window.addEventListener('scroll', updateHeader, { passive: true });
+  </script>
+</body>
+</html>
+
 
     updateHeader();
     window.addEventListener('scroll', updateHeader, { passive: true });
