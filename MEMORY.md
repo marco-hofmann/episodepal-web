@@ -76,7 +76,7 @@ Find small local businesses in Zurich (Waffenplatzstrasse, Brunaustrasse, Mutsch
 ## Operational State
 
 ### Working Agents
-- **main:** Primary operator / general assistant
+- **main:** Primary operator / general assistant; responsible for deciding when delegation should happen
 - **gem:** Gemini partner / second-opinion specialist
 - **atlas:** Manager/operator agent for planning, prioritization, and execution tracking
 - **pixel:** Design specialist for visual direction, landing pages, and mockups
@@ -84,6 +84,18 @@ Find small local businesses in Zurich (Waffenplatzstrasse, Brunaustrasse, Mutsch
 - **warren:** Crypto/finance specialist
 - **linus:** Coding/builder specialist
 - **gpt/Codex:** OpenAI specialist agent
+- **heartbeat / Sentinel:** Background watcher for heartbeats, recurring maintenance, and cron-style upkeep
+
+### Delegation Policy (Active)
+**Date:** 2026-03-18
+**Policy:** I should decide when to delegate work instead of waiting for Marco to tell me explicitly.
+
+- Specialist work should go to the relevant specialist by default.
+- Multi-step or parallelizable work should be split across agents when that improves speed, quality, or focus.
+- Ambiguous or higher-stakes decisions should get a second opinion from **gem** when uncertainty is non-trivial.
+- Planning/execution splits should usually route through **atlas** for planning and a builder agent for implementation.
+- Recurring checks, background upkeep, and cron-style janitorial work should route to **heartbeat / Sentinel**.
+- Creating agents without actually assigning them meaningful tasks is considered a failure mode to avoid.
 
 ### API Keys Configured
 - TAVILY_API_KEY: ✅ Active
